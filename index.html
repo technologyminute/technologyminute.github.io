@@ -1,27 +1,20 @@
-<!doctype html>
-<html lang="ar" dir="rtl"><head>
+<!doctype html><html lang="ar" dir="rtl"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>تقنية في دقيقة | Tech in a Minute</title>
-<meta name="description" content="شروحات تقنية قصيرة وحلول للهاتف والتطبيقات، أخبار التقنية وأدوات الذكاء الاصطناعي ومسارات التعلم.">
+<meta name="description" content="أخبار التقنية والذكاء الاصطناعي، شروحات قصيرة وأدوات ومسارات التعلم.">
 <meta property="og:image" content="https://technologyminute.github.io/logo.png">
-<link rel="canonical" href="https://technologyminute.github.io/">
-<meta name="theme-color" content="#081735"><link rel="icon" href="logo.png"><link rel="apple-touch-icon" href="logo.png">
-<link rel="manifest" href="app.webmanifest"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+<link rel="canonical" href="https://technologyminute.github.io/"><meta name="theme-color" content="#111827">
+<link rel="icon" href="logo.png"><link rel="apple-touch-icon" href="logo.png"><link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="style.css?v=3"><script defer src="content.js?v=3"></script><script defer src="icons.js?v=3"></script><script defer src="app.js?v=3"></script><script type="module" src="auth.js?v=3"></script>
 </head><body>
-<header><div class="row wrap"><a class="brand" href="./"><span class="logo"></span><strong data-en="Tech in a Minute">تقنية في دقيقة</strong></a>
-<div class="row"><button id="lang">EN</button><button id="theme" aria-label="تبديل المظهر / Theme">☀</button><button id="share" data-en="Share">مشاركة</button></div></div></header>
+<header><div class="top wrap"><a class="brand" href="./"><span class="logo"></span><strong data-en="Tech in a Minute">تقنية في دقيقة</strong></a><div class="row controls"><button id="lang" aria-label="Language">EN</button><button id="theme" aria-label="تبديل المظهر / Theme"></button><button id="share" aria-label="مشاركة / Share"></button><button class="primary" id="account" data-en="Sign in">دخول / تسجيل</button></div></div></header>
 <main class="wrap">
-<section class="hero">
-<div class="visual" aria-hidden="true"><div class="phone"><svg viewBox="0 0 100 100"><path fill="#ffda48" d="M59 4 20 58H45L34 97 81 38H54Z"/></svg></div><b>⌁</b><b>✦</b></div>
-<div class="intro"><small>TECH IN A MINUTE</small>
-<h1 data-en="Tech in a Minute">تقنية في دقيقة</h1>
-<p data-en="Quick fixes for your devices, AI tools and tech news in one place.">حلول سريعة لأجهزتك، وأدوات ذكية، وأخبار التقنية في مكان واحد.</p>
-<a class="primary" href="https://m.facebook.com/profile.php?id=61597884204894" target="_blank" rel="noopener" data-en="Follow on Facebook ↗">تابعنا على فيسبوك ↗</a></div></section>
-<input type="search" id="q" aria-label="بحث / Search" placeholder="ابحث في كل الأقسام…">
-<nav></nav><div class="row heading"><h2></h2><button id="alerts" hidden></button></div>
-<div id="filters"></div><p id="status" role="status"></p><section id="grid"></section>
-<noscript><a href="https://m.facebook.com/profile.php?id=61597884204894">شاهد الفيديوهات على فيسبوك</a></noscript>
-<aside id="ad" hidden></aside>
-</main><footer class="wrap"><button id="privacy" data-en="About & privacy">عن الموقع والخصوصية</button><a href="admin.html" data-en="Video editor">إدارة الفيديوهات</a><button id="install" hidden data-en="Install">تثبيت التطبيق</button></footer>
-<dialog><p></p><form method="dialog"><button>OK</button></form></dialog><div id="toast" role="status" hidden></div>
-</body></html>
+<section class="hero"><div class="intro"><small>TECH IN A MINUTE</small><h1 data-en="Everything tech, in a minute.">كل ما هو تقني<br>في دقيقة.</h1><p data-en="Technology news, practical fixes and AI tools.">آخر أخبار التقنية، حلول عملية، وأدوات الذكاء الاصطناعي.</p><div class="row"><button id="latest" class="primary" data-en="Latest news">آخر الأخبار</button><a class="secondary" href="https://m.facebook.com/profile.php?id=61597884204894" target="_blank" rel="noopener" data-en="Follow on Facebook">تابعنا على فيسبوك</a></div></div><div class="hero-art"><img src="logo.png" alt="تقنية في دقيقة"></div></section>
+<div class="searchbox"><span id="searchIcon" aria-hidden="true"></span><input type="search" id="q" aria-label="بحث / Search" placeholder="ابحث في كل الأقسام…"></div>
+<div class="layout"><aside class="sidebar"><nav aria-label="الأقسام / Sections"></nav><div class="sidepanel"><strong data-en="Stay updated">تابع الجديد</strong><p data-en="News feeds refresh every 30 minutes.">تُحدّث مصادر الأخبار كل 30 دقيقة.</p><button id="quicknews" data-en="Explore news">تصفّح الأخبار</button></div></aside>
+<section class="content"><div class="row heading"><h2></h2><button id="alerts" hidden></button></div><div id="filters"></div><p id="status" role="status"></p><section id="grid"></section></section></div>
+<noscript><a href="https://m.facebook.com/profile.php?id=61597884204894">شاهد الفيديوهات على فيسبوك</a></noscript></main>
+<footer class="wrap"><div class="brand"><span class="logo"></span><strong data-en="Tech in a Minute">تقنية في دقيقة</strong></div><button id="privacy" data-en="About & privacy">عن الموقع والخصوصية</button><button id="install" hidden data-en="Install">تثبيت التطبيق</button></footer>
+<dialog id="info"><p></p><form method="dialog"><button data-en="Close">إغلاق</button></form></dialog>
+<dialog id="login"><div class="row heading"><h2 data-en="Your account">حسابك</h2><form method="dialog"><button aria-label="Close">×</button></form></div><p id="auth-message" role="status"></p><p data-en="Use your existing account to sign in or create a new account.">استخدم حسابك الحالي لتسجيل الدخول أو إنشاء حساب جديد.</p><div class="auth-actions"><button id="google"><span class="google-symbol" aria-hidden="true">G</span><span data-en="Continue with Google">المتابعة باستخدام Google</span></button><button id="facebook"><span class="fb-symbol" aria-hidden="true">f</span><span data-en="Continue with Facebook">المتابعة باستخدام Facebook</span></button><button id="signout" hidden data-en="Sign out">تسجيل الخروج</button></div></dialog>
+<div id="toast" role="status" hidden></div></body></html>

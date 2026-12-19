@@ -1,11 +1,11 @@
 const $=s=>document.querySelector(s);
 function get(k,f){try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}}
 function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{toast(t('الحفظ غير متاح','Storage unavailable'))}}
-let en=get('en',false),dark=get('dark',true),saved=get('saved',[]),tab='videos',cat='all',news=get('news',[]),videos=[],notify=get('notify',false);
+let en=get('en',false),dark=get('dark',true),saved=get('saved',[]),tab=new URLSearchParams(location.search).get('section')==='news'?'news':'videos',cat='all',news=get('news',[]),videos=[],notify=get('notify',false);
 const t=(a,b)=>en?b:a;
 const sections={videos:['الفيديوهات','Videos'],news:['الأخبار','News'],ai:['أدوات الذكاء','AI tools'],prompts:['أوامر جاهزة','Prompts'],tips:['نصائح','Tips'],learn:['التعلّم','Learn'],saved:['المفضلة','Saved']};
 const labels={all:['الكل','All'],phone:['الهاتف','Phone'],photo:['الصور','Photos'],security:['الأمان','Security'],apps:['التطبيقات','Apps'],tech:['تقنية','Tech'],ml:['ذكاء اصطناعي','AI']};
-const icons={
+const legacyIcons={
 phone:'M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M10 5h4m-3 14h2',
 photo:'M3 5h18v14H3zM3 16l6-6 5 5 3-3 4 4M16 8h.1',
 security:'M12 2l9 4v6q-1 7-9 10-8-3-9-10V6zM8 12l3 3 5-6',
@@ -42,20 +42,21 @@ function catalog(){
  for(const [type,entries] of Object.entries(data))entries.forEach(([title,url,a,b])=>list.push({title,url,desc:t(a,b),ar:a,en:b,type,id:type+title}));
  return list.concat(news.map(n=>({...n,type:'news',id:n.url,category:/الذكاء الاصطناعي|ذكاء اصطناعي|OpenAI|GPT|Gemini|Claude|\bAI\b|Anthropic/i.test(n.title)?'ml':'tech'})))
 }
+function readerLink(v){return 'article.html?id='+encodeURIComponent(v.article_id||v.url)}
 function card(v){
  let node=el('article');
  if(v.type==='videos'){
  let a=link('',v.url,'cover');a.setAttribute('aria-label',v.title);a.style.setProperty('--h',({phone:216,security:170,photo:270,apps:193})[v.category]);
- a.innerHTML='<svg viewBox="0 0 24 24"><path d="'+icons[v.category]+'"/></svg>';node.append(a)
+ a.append(makeIcon(v.category));node.append(a)
  }
- let tag=el('span',v.source||t(...(labels[v.category]||sections[v.type])),'tag');
- let h=el('h3');h.dir='auto';h.append(v.url?link(v.title,v.url):v.title);
+ let tag=iconText(el('span','','tag'),v.type,v.source||t(...(labels[v.category]||sections[v.type])));
+ let h=el('h3');h.dir='auto';h.append(v.url?link(v.title,v.type==='news'?readerLink(v):v.url):v.title);
  node.append(tag,h);
- if(v.desc)node.append(el('p',v.desc));
+ if(v.type==='news'){const summary=el('p',v.summary||t('اقرأ تفاصيل الخبر ومصدره.','Read article details and source.'));summary.dir='auto';node.append(summary)}else if(v.desc)node.append(el('p',v.desc));
  if(v.ts)node.append(el('time',new Date(v.ts*1000).toLocaleString(en?'en-GB':'ar-QA',{dateStyle:'medium',timeStyle:'short'})));
  let row=el('div','','row'),has=saved.some(s=>s.id===v.id);
  row.append(btn(has?t('★ محفوظ','★ Saved'):t('☆ حفظ','☆ Save'),()=>{saved=has?saved.filter(s=>s.id!==v.id):[v,...saved];put('saved',saved);render()}));
- if(v.url)row.append(link(v.type==='videos'?t('شاهد الفيديو ↗','Watch ↗'):t('فتح ↗','Open ↗'),v.url));
+ if(v.url)row.append(link(v.type==='news'?t('اقرأ الخبر ←','Read story →'):v.type==='videos'?t('شاهد الفيديو','Watch'):t('فتح','Open'),v.type==='news'?readerLink(v):v.url,'read'));
  if(v.type==='prompts')row.append(btn(t('نسخ','Copy'),()=>copy(v.desc)));
  node.append(row);return node
 }
@@ -63,14 +64,14 @@ function select(key){tab=key;cat='all';$('#q').value='';render()}
 function render(){
  document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.documentElement.classList.toggle('light',!dark);
  document.querySelectorAll('[data-en]').forEach(n=>{n.dataset.ar??=n.textContent;n.textContent=t(n.dataset.ar,n.dataset.en)});
- $('#lang').textContent=t('EN','عربي');$('#theme').textContent=dark?'☀':'☾';$('#q').placeholder=t('ابحث في كل الأقسام…','Search all sections…');
+ $('#lang').textContent=t('EN','عربي');iconText($('#theme'),dark?'sun':'moon','');$('#q').placeholder=t('ابحث في كل الأقسام…','Search all sections…');
  let q=$('#q').value.trim().toLowerCase(),all=catalog();
- $('nav').replaceChildren(...Object.entries(sections).map(([k,n])=>btn(t(...n),()=>select(k),!q&&tab===k)));
+ $('nav').replaceChildren(...Object.entries(sections).map(([k,n])=>iconText(btn('',()=>select(k),!q&&tab===k),k,t(...n))));
  $('h2').textContent=q?t('نتائج البحث','Results'):t(...sections[tab]);
  let cats=q?[]:tab==='videos'?['all','phone','photo','security','apps']:tab==='news'?['all','tech','ml']:[];
  $('#filters').replaceChildren(...cats.map(k=>btn(t(...labels[k]),()=>{cat=k;render()},cat===k)));
- let arr=q?all.filter(v=>[v.title,v.ar,v.en,v.source,...(labels[v.category]||[]),...sections[v.type]].join(' ').toLowerCase().includes(q)):tab==='saved'?saved.map(v=>all.find(x=>x.id===v.id)||v):all.filter(v=>v.type===tab&&(cat==='all'||v.category===cat));
- $('#alerts').hidden=!!q||tab!=='news';$('#alerts').textContent=notify?t('إيقاف التنبيهات','Mute alerts'):t('تنبيه أثناء التصفح','Alerts while open');
+ let arr=q?all.filter(v=>[v.title,v.ar,v.en,v.source,v.summary,...(labels[v.category]||[]),...sections[v.type]].join(' ').toLowerCase().includes(q)):tab==='saved'?saved.map(v=>all.find(x=>x.id===v.id)||v):all.filter(v=>v.type===tab&&(cat==='all'||v.category===cat));
+ $('#alerts').hidden=!!q||tab!=='news';iconText($('#alerts'),'bell',notify?t('إيقاف التنبيهات','Mute alerts'):t('التنبيهات','Alerts'));
  $('#status').textContent=arr.length?'':!q&&tab==='saved'?t('اضغط على ☆ حفظ لإضافة محتوى هنا.','Use ☆ Save to collect items here.'):t('لا توجد نتائج','No results');
  if(!q&&tab==='news'&&!news.length){
  $('#status').textContent=t('العناوين غير متاحة حاليًا. تصفّح المصادر مباشرةً ','Headlines unavailable. Visit sources directly ');
@@ -80,9 +81,7 @@ function render(){
 }
 async function refresh(){
  try{
- let r=await fetch('https://raw.githubusercontent.com/technologyminute/technologyminute.github.io/main/news.json',{cache:'no-store',signal:AbortSignal.timeout(12000)});
- if(!r.ok)throw Error();
- let items=(await r.json()).filter(x=>/^https:\/\/(www\.)?(aitnews\.com|tech-wd\.com|techcrunch\.com|theverge\.com)\//.test(x.url));
+ let items=(await loadContent('news.json')).filter(x=>/^https:\/\/(www\.)?(aitnews\.com|tech-wd\.com|techcrunch\.com|theverge\.com)\//.test(x.url));
  if(!items.length)return;
  if(notify&&news.length&&items[0].ts>news[0].ts){
  toast(items[0].title);
@@ -96,9 +95,11 @@ $('#q').oninput=render;
 $('#lang').onclick=()=>{en=!en;put('en',en);render()};
 $('#theme').onclick=()=>{dark=!dark;put('dark',dark);render()};
 $('#share').onclick=async()=>{try{await navigator.share({title:document.title,url:location.href})}catch(e){if(e.name!=='AbortError')copy(location.href)}};
-$('#privacy').onclick=()=>{$('dialog p').textContent=t('تقنية في دقيقة موقع تعليمي. تُحفظ المفضلة والتفضيلات وآخر الأخبار في متصفحك. تُجلب العناوين من GitHub وتفتح الروابط مواقع خارجية تخضع لسياساتها. التنبيهات تعمل أثناء فتح الموقع.','Tech in a Minute is an educational site. Preferences, saved items and headlines stay in this browser. Headlines load from GitHub. External links have their own policies. Alerts work while the site is open.');$('dialog').showModal()};
+$('#privacy').onclick=()=>{$('#info p').textContent=t('تقنية في دقيقة موقع تعليمي. تُحفظ المفضلة والتفضيلات وآخر الأخبار في متصفحك. تُعرض مقتطفات الأخبار مع ذكر المصدر. قد تُحمّل نافذة القراءة المصدر الخارجي عند طلبك. عند تفعيل الدخول، يعالج مزود المصادقة بيانات حسابك الأساسية. المفضلة محلية والتنبيهات أثناء فتح الموقع.','Tech in a Minute is an educational site. Preferences, saved items and headlines stay in this browser. News excerpts credit their sources. The reader can load the external source when requested. Once enabled, the authentication provider processes your basic profile. Saved items stay local and alerts work while the site is open.');$('#info').showModal()};
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();$('#install').hidden=false;$('#install').onclick=()=>{e.prompt();$('#install').hidden=true}});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js');
+iconText($('#share'),'share','');iconText($('#searchIcon'),'search','');$('#latest').onclick=$('#quicknews').onclick=()=>{select('news');$('.layout').scrollIntoView({behavior:'smooth'})};
 render();
-fetch('videos.json').then(r=>r.json()).then(v=>{videos=v;render()}).catch(()=>$('#status').textContent=t('تعذر تحميل الفيديوهات','Could not load videos'));
+loadContent('videos.json').then(v=>{videos=v;render()}).catch(()=>$('#status').textContent=t('تعذر تحميل الفيديوهات','Could not load videos'));
 refresh();setInterval(refresh,1800000);
+

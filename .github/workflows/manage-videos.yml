@@ -1,0 +1,46 @@
+name: إدارة فيديوهات الموقع
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Add or edit by reel URL, or delete
+        required: true
+        type: choice
+        options: [upsert, delete]
+      reel:
+        description: Facebook Reel URL
+        required: true
+        type: string
+      title_ar:
+        description: Arabic title (required for upsert)
+        type: string
+      title_en:
+        description: English title (required for upsert)
+        type: string
+      category:
+        description: Category
+        type: choice
+        options: [phone, apps, photo, security]
+permissions:
+  contents: write
+concurrency: minute-content
+jobs:
+  manage:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and update videos
+        env:
+          OPERATION: ${{ inputs.operation }}
+          REEL: ${{ inputs.reel }}
+          TITLE_AR: ${{ inputs.title_ar }}
+          TITLE_EN: ${{ inputs.title_en }}
+          CATEGORY: ${{ inputs.category }}
+        run: python manage_videos.py
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add videos.json
+          git diff --cached --quiet || (git commit -m "Manage video catalog" && git pull --rebase && git push)
