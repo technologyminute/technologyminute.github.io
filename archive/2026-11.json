@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+    "title": "Do inconsistent docs hurt AI coding agents?",
+    "source": "devblogs.microsoft.com",
+    "ts": 1795607166,
+    "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a…",
+    "article_id": "6211107a3b6607b372c5",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://devblogs.microsoft.com/blog/is-sort-by-impact-just-vibes/",
+    "title": "Is “sort by impact” just vibes?",
+    "source": "devblogs.microsoft.com",
+    "ts": 1795533793,
+    "summary": "You ask an agent for your top five, sorted by impact, and it hands you a confident list. But you never said what impact means,…",
+    "article_id": "741fcd8b2d9b09ab7137",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
+    "title": "Do AI coding agents struggle with non-REST APIs?",
+    "source": "devblogs.microsoft.com",
+    "ts": 1795429528,
+    "summary": "Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs…",
+    "article_id": "891ebef0cad9f3885dca",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-care-about-semver/",
+    "title": "Do AI coding agents care about SemVer?",
+    "source": "devblogs.microsoft.com",
+    "ts": 1794240063,
+    "summary": "We gave AI coding agents the same breaking upgrade twice. Labeled 2.0.0, Claude Sonnet 5.5 checked it in all 10 runs. Labeled 1.4.3, it checked…",
+    "article_id": "57db6c18b4579be47e37",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://devblogs.microsoft.com/blog/your-best-ax-fixes-are-hiding-in-agent-trajectories/",
+    "title": "Your best AX fixes are hiding in agent trajectories",
+    "source": "devblogs.microsoft.com",
+    "ts": 1793893249,
+    "summary": "All five agent runs produced a working script, and nothing in the eval score looked wrong. The trajectories told a different story. Every run read…",
+    "article_id": "f96e957d20b3235dbc1f",
+    "lang": "en",
+    "kind": "official"
+  }
+]

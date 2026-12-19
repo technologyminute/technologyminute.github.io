@@ -31,3 +31,10 @@
 
 
 [خارطة التطوير والبنية المعتمدة](ROADMAP.md) · [RSS](https://technologyminute.github.io/feed.xml)
+
+
+## V7 Global Edition
+
+- [Private write-authorized advertising management](https://github.com/technologyminute/technologyminute.github.io/actions/workflows/manage-ads.yml)
+- [V7 operations guide](V7-OPERATIONS.md)
+- [Site](https://technologyminute.github.io/)

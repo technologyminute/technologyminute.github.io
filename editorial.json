@@ -1,1 +1,14 @@
-{}
+{
+  "b03454e5fd7a5ebb999f": {
+    "ar": {"title":"سامسونج تدرس تغيير معالج Galaxy S28","what":"بحسب تقرير عالم التقنية، تدرس سامسونج الاعتماد على Exynos 2800 في نسخ Galaxy S28 المتوقعة في 2028. لم يصدر تأكيد نهائي في المقتطف.","why":"قد يتغير اختيار المعالج وخصائص الأداء بين أجيال الهواتف، لكن القرار لا يزال غير محسوم.","action":"انتظر إعلان سامسونج والاختبارات المستقلة قبل اتخاذ قرار شراء."},
+    "en": {"title":"Samsung considers a chipset change for Galaxy S28","what":"TechWD reports that Samsung is considering Exynos 2800 for Galaxy S28 models expected in 2028. The excerpt does not confirm a final decision.","why":"A chipset choice may affect performance and product strategy, but the decision is not settled.","action":"Wait for Samsung’s announcement and independent testing before making a purchase decision."}
+  },
+  "0c54b24aa4c642fb8891": {
+    "ar": {"title":"تحديث أمان ديسمبر لأجهزة Galaxy Tab","what":"يفيد تقرير عالم التقنية بأن سامسونج بدأت نشر تحديث أمني لأجهزة Galaxy Tab S9 وTab S12؛ يشير المقتطف إلى إصلاح 49 ثغرة.","why":"تحديثات الأمان مهمة لحماية الأجهزة من الثغرات المعروفة، وقد يختلف موعد توفرها حسب المنطقة والطراز.","action":"افحص صفحة تحديث البرامج في جهازك واتبع تعليمات سامسونج."},
+    "en": {"title":"December security update for Galaxy Tab devices","what":"TechWD reports that Samsung began rolling out a security update to the Galaxy Tab S9 and Tab S12; its excerpt mentions 49 vulnerability fixes.","why":"Security updates help address known vulnerabilities; availability may vary by model and region.","action":"Check your device’s software update settings and follow Samsung’s instructions."}
+  },
+  "25becf849cd36dac2557": {
+    "ar": {"title":"تزايد المخاوف من الهجمات السيبرانية المدعومة بالذكاء الاصطناعي","what":"يتناول تقرير TechCrunch مخاوف مسؤولي الأمن نتيجة تنامي هجمات يستخدم فيها الذكاء الاصطناعي، بحسب مقتطف المصدر.","why":"تحتاج فرق الأمن إلى تقييم قدرتها على مواكبة أساليب الهجوم المتغيرة.","action":"راجع إجراءات الرصد والاستجابة والتحديث والتدريب بانتظام."},
+    "en": {"title":"Security leaders face growing concern over AI-enabled attacks","what":"TechCrunch reports concern among security leaders over a rise in AI-driven cyberattacks, according to its excerpt.","why":"Security teams need to assess their ability to respond to evolving attack methods.","action":"Review monitoring, incident response, patching and staff training regularly."}
+  }
+}

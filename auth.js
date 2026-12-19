@@ -1,3 +1,4 @@
+import {getClient} from './community.js?v=7';
 import {authConfig} from './auth-config.js?v=4';
 const $=s=>document.querySelector(s),account=$('#account'),dialog=$('#login'),msg=$('#auth-message');
 const t=(ar,en)=>document.documentElement.lang==='en'?en:ar;
@@ -5,9 +6,8 @@ let client=null,user=null,providers={},state='loading';
 let initializing;
 const enabled=provider=>state==='ready'&&!!client&&providers[provider]===true;
 function setAccount(){
-  account.dataset.ar=user?'حسابي':'دخول / تسجيل';
-  account.dataset.en=user?'My account':'Sign in';
-  account.textContent=t(account.dataset.ar,account.dataset.en);
+  account.removeAttribute('data-en');account.removeAttribute('data-ar');
+  if(window.iconText)iconText(account,'user',user?t('حسابي','My account'):t('دخول','Sign in'));else account.textContent=t('دخول','Sign in');
   for(const provider of ['google','facebook']){
     $('#'+provider).hidden=!!user;
     $('#'+provider).disabled=!enabled(provider);
@@ -26,8 +26,7 @@ async function initialize(){
    const settings=await r.json();
    providers=settings.external||{};
    if(!client){
-    const {createClient}=await import('https://esm.sh/@supabase/supabase-js@2.95.3');
-    client=createClient(authConfig.url,authConfig.publishableKey,{auth:{flowType:'pkce',persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+    client=await getClient();
     client.auth.onAuthStateChange((_event,session)=>{user=session?.user||null;setAccount()});
     const {data,error}=await client.auth.getUser();
     if(!error)user=data?.user||null;
@@ -49,4 +48,5 @@ async function signIn(provider){
 }
 $('#google').onclick=()=>signIn('google');$('#facebook').onclick=()=>signIn('facebook');
 $('#signout').onclick=async()=>{if(!client)return;try{const {error}=await client.auth.signOut();if(error)throw error;user=null;setAccount()}catch{msg.textContent=t('تعذّر تسجيل الخروج','Could not sign out')}};
-setAccount();initialize();
+window.minuteAccount={refreshLabel:setAccount};setAccount();initialize();
+

@@ -62,5 +62,21 @@
     "name_en": "Microsoft (official)",
     "lang": "en",
     "kind": "official"
+  },
+  {
+    "domain": "cisa.gov",
+    "feed": "https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml",
+    "name_ar": "CISA (تنبيهات رسمية)",
+    "name_en": "CISA (official advisories)",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "domain": "bleepingcomputer.com",
+    "feed": "https://www.bleepingcomputer.com/feed/",
+    "name_ar": "BleepingComputer",
+    "name_en": "BleepingComputer",
+    "lang": "en",
+    "kind": "media"
   }
 ]

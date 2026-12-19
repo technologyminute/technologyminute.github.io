@@ -21,6 +21,12 @@ on:
         description: Category
         type: choice
         options: [phone, apps, photo, security]
+      mp4:
+        description: Optional local MP4 path in media/
+        type: string
+      poster:
+        description: Optional local poster path in media/
+        type: string
 permissions:
   contents: write
 concurrency: minute-content
@@ -37,6 +43,8 @@ jobs:
           TITLE_AR: ${{ inputs.title_ar }}
           TITLE_EN: ${{ inputs.title_en }}
           CATEGORY: ${{ inputs.category }}
+          MP4: ${{ inputs.mp4 }}
+          POSTER: ${{ inputs.poster }}
         run: python manage_videos.py
       - name: Save changes
         run: |
@@ -44,3 +52,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add videos.json
           git diff --cached --quiet || (git commit -m "Manage video catalog" && git pull --rebase && git push)
+

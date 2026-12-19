@@ -1,0 +1,21 @@
+name: Verify Technology Minute
+on:
+  push:
+    branches: [main]
+    paths: ['*.js', '*.html', '*.py', '*.json', 'tests/**', '.github/workflows/verify-site.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          for script in app.js article.js community.js auth.js ads.js sw.js; do node --check "$script"; done
+          python -m unittest discover -s tests
+          python -m py_compile news.py manage_ads.py

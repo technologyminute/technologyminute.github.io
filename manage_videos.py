@@ -18,11 +18,18 @@ elif op=='upsert':
     if not ar or not en or len(ar)>160 or len(en)>160 or category not in ('phone','apps','photo','security'):
         raise SystemExit('Valid Arabic and English titles and category required')
     v=dict(url=url,ar=ar,en=en,category=category)
+    for field,ext in [('mp4',r'mp4'),('poster',r'png|jpe?g|webp')]:
+        val=os.getenv(field.upper(),'').strip()
+        if val:
+            if not re.fullmatch(r'media/[A-Za-z0-9][A-Za-z0-9_./-]*\.(?:'+ext+r')',val,re.I) or '..' in val.split('/') or not Path(val).is_file():
+                raise SystemExit('Upload valid media file before assigning it')
+            v[field]=val
     index=next((i for i,old in enumerate(videos) if old['url']==url),None)
     if index is None:
         videos.insert(0,v)
     else:
-        videos[index]=v
+        videos[index]={**videos[index],**v}
 else:
     raise SystemExit('Invalid operation')
 p.write_text(json.dumps(videos,ensure_ascii=False,indent=2)+'\n')
+

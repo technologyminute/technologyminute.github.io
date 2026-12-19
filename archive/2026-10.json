@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://devblogs.microsoft.com/blog/does-eval-in-the-workspace-path-change-what-your-agent-does/",
+    "title": "Does ‘eval’ in the workspace path change what your agent does?",
+    "source": "devblogs.microsoft.com",
+    "ts": 1793364554,
+    "summary": "Your eval might be telling the agent it’s a test before the agent reads a single instruction. Eval tools need a fresh folder for every…",
+    "article_id": "d6802ac164b210a41bcf",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://devblogs.microsoft.com/blog/trusted-publishing-visual-studio-marketplace/",
+    "title": "Publish Visual Studio Marketplace extensions securely with Trusted Publishing",
+    "source": "devblogs.microsoft.com",
+    "ts": 1793206740,
+    "summary": "Publish Visual Studio Code and Visual Studio extensions from GitHub Actions or Azure Pipelines without storing a long-lived personal access token. The post Publish Visual…",
+    "article_id": "4aeaa8472780d0b602b2",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://devblogs.microsoft.com/blog/postgresql-like-a-pro-vscode/",
+    "title": "PostgreSQL Like A Pro: Build, query, and troubleshoot without leaving VS Code",
+    "source": "devblogs.microsoft.com",
+    "ts": 1793027112,
+    "summary": "Build, query, and troubleshoot without leaving VS Code. The post PostgreSQL Like A Pro: Build, query, and troubleshoot without leaving VS Code appeared first on…",
+    "article_id": "41de2a71b391307fb839",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://devblogs.microsoft.com/blog/can-a-local-git-remote-replace-github-in-your-agent-eval/",
+    "title": "Can a local git remote replace GitHub in your agent eval?",
+    "source": "devblogs.microsoft.com",
+    "ts": 1792508007,
+    "summary": "We swapped GitHub for a local git remote in our agent evals. Rebasing and pushing on request were unaffected, but the agent pushed on its…",
+    "article_id": "5e5f2403446d1e3e9591",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://devblogs.microsoft.com/blog/introducing-the-agent-experience-ax-practitioner-playbook/",
+    "title": "Introducing the Agent Experience (AX) Practitioner Playbook",
+    "source": "devblogs.microsoft.com",
+    "ts": 1791539065,
+    "summary": "AI coding agents now pick the SDK, the version, and the pattern for your developers. The AX Practitioner Playbook is our method for finding out…",
+    "article_id": "be5e504cf45b3d8c7226",
+    "lang": "en",
+    "kind": "official"
+  }
+]

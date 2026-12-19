@@ -44,6 +44,7 @@ for domain, source in sources.items():
                 continue
             url = (link.get('href') or link.text or '').strip()
             title = (entry.findtext('{*}title') or '').strip()
+            url = urllib.parse.urljoin(source['feed'], url)
             parsed = urllib.parse.urlparse(url)
             if parsed.scheme != 'https' or parsed.hostname not in (domain, 'www.'+domain) or not title:
                 continue
@@ -57,6 +58,8 @@ for domain, source in sources.items():
                 continue
             raw = entry.findtext('description') or entry.findtext('{*}summary') or entry.findtext('{*}content') or ''
             summary = excerpt(raw)
+            parsed = parsed._replace(fragment='',query=urllib.parse.urlencode([(k,v) for k,v in urllib.parse.parse_qsl(parsed.query,keep_blank_values=True) if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid')]))
+            url=urllib.parse.urlunparse(parsed)
             items[url] = dict(url=url, title=title[:220], source=domain, ts=ts,
                               summary=summary or items.get(url, {}).get('summary', ''),
                               article_id=hashlib.sha256(url.encode()).hexdigest()[:20])
@@ -69,14 +72,34 @@ for domain, source in sources.items():
         print(domain, str(exc))
 if not found:
     raise RuntimeError('No valid feed entries')
-news = sorted(items.values(), key=lambda v:-v['ts'])
-out = [v for d in sources for v in [x for x in news if x['source']==d][:50]]
-for item in out:
+news = sorted([x for x in items.values() if x.get('source') in sources], key=lambda v:-v['ts'])
+for item in news:
     item.setdefault('article_id', hashlib.sha256(item['url'].encode()).hexdigest()[:20])
     item.setdefault('summary', '')
     item['lang'] = sources[item['source']]['lang']
     item['kind'] = sources[item['source']]['kind']
-path.write_text(json.dumps(sorted(out,key=lambda v:-v['ts']), ensure_ascii=False, indent=2))
+# Preserve old article IDs and monthly shards before limiting the live listing.
+archive=pathlib.Path('archive');archive.mkdir(exist_ok=True)
+index_path=pathlib.Path('archive-index.json')
+archive_index=json.loads(index_path.read_text()) if index_path.exists() else {}
+months={}
+for item in news:
+    key=datetime.datetime.fromtimestamp(item['ts'],datetime.timezone.utc).strftime('%Y-%m')
+    months.setdefault(key,[]).append(item)
+    archive_index[item['article_id']]=key
+for key, rows in months.items():
+    shard=archive/(key+'.json')
+    stored={x['article_id']:x for x in json.loads(shard.read_text())} if shard.exists() else {}
+    stored.update({x['article_id']:x for x in rows})
+    shard.write_text(json.dumps(sorted(stored.values(),key=lambda v:-v['ts']),ensure_ascii=False,indent=2))
+index_path.write_text(json.dumps(archive_index,ensure_ascii=False,sort_keys=True))
+out=[];seen=set();counts={}
+for item in news:
+    normalized=re.sub(r'[^\w]+',' ',item['title'].casefold()).strip()
+    key=(item['lang'],normalized)
+    if key in seen or counts.get(item['source'],0)>=50:continue
+    seen.add(key);counts[item['source']]=counts.get(item['source'],0)+1;out.append(item)
+path.write_text(json.dumps(out,ensure_ascii=False,indent=2))
 
 
 
@@ -86,3 +109,4 @@ entries=[]
 for item in sorted(out,key=lambda v:-v['ts'])[:40]:
     entries.append('<item><title>'+escape(item['title'])+'</title><link>'+base+'article.html?id='+item['article_id']+'</link><guid>'+base+'article.html?id='+item['article_id']+'</guid><pubDate>'+formatdate(item['ts'],usegmt=True)+'</pubDate><description>'+escape(item['source']+' — '+item.get('summary',''))+'</description></item>')
 pathlib.Path('feed.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Technology Minute</title><link>'+base+'</link><description>Technology news feed</description>'+''.join(entries)+'</channel></rss>')
+
