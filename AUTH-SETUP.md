@@ -11,3 +11,16 @@
 7. احفظ الملف على main، ثم اختبر تسجيل حساب جديد بواسطة كل مزود، إعادة تحميل الصفحة، وتسجيل الخروج. بيانات الحساب الأساسية في Supabase والمفضلة في المتصفح.
 
 [Google OAuth](https://supabase.com/docs/guides/auth/social-login/auth-google) · [Facebook OAuth](https://supabase.com/docs/guides/auth/social-login/auth-facebook)
+
+
+## مشروع الإنتاج
+
+- المشروع: Technology Minute (cglbrluknvjrmgdfoajm)
+- [إعدادات إعادة التوجيه](https://supabase.com/dashboard/project/cglbrluknvjrmgdfoajm/auth/url-configuration)
+- [مزودو المصادقة](https://supabase.com/dashboard/project/cglbrluknvjrmgdfoajm/auth/providers)
+- Callback: https://cglbrluknvjrmgdfoajm.supabase.co/auth/v1/callback
+- Site URL: https://technologyminute.github.io/
+- Redirect URL: https://technologyminute.github.io/index.html
+- Privacy policy / deletion instructions: https://technologyminute.github.io/privacy.html
+
+تم ربط URL والمفتاح العام. يتم قراءة حالة المزودين مباشرة من Auth settings. بعد حفظ اعتماد Google وFacebook في Supabase، تظهر الأزرار تلقائيًا عند الاتصال بالخدمة. لا حاجة لحفظ أي Client Secret في المستودع أو تعديل auth-config.js مرة أخرى.

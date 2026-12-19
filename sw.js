@@ -1,5 +1,5 @@
-const version='minute-v3-1';
-const assets=['/','/index.html','/article.html','/app.js','/article.js','/style.css','/icons.js','/content.js','/videos.json','/news.json','/editorial.json','/logo.png','/icon.svg','/app.webmanifest','/auth.js','/auth-config.js'];
+const version='minute-v3-2';
+const assets=['/','/index.html','/article.html','/app.js','/article.js','/style.css','/icons.js','/content.js','/videos.json','/news.json','/editorial.json','/logo.png','/icon.svg','/app.webmanifest','/auth.js','/auth-config.js','/privacy.html'];
 self.oninstall=e=>e.waitUntil(caches.open(version).then(c=>c.addAll(assets)).then(()=>self.skipWaiting()));
 self.onactivate=e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('minute-')&&k!==version).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
 self.onfetch=e=>{

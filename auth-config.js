@@ -1,2 +1,2 @@
-// Public Supabase connection settings only. Never place OAuth client secrets here.
-export const authConfig={url:'',publishableKey:'',google:false,facebook:false};
+// Only public connection settings. Secrets remain in the Supabase dashboard.
+export const authConfig={"url":"https://cglbrluknvjrmgdfoajm.supabase.co","publishableKey":"sb_publishable_Rb5bU95YKNjsvIzXSRDcdw_PcQSvZqo"};
