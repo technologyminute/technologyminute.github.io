@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a",
+    "title": "Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite",
+    "source": "cisa.gov",
+    "ts": 1784660882,
+    "summary": "Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite Executive summary A group of Russian state-supported cyber actors has been targeting…",
+    "article_id": "eadd4f6a45de452805b3",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a",
+    "title": "Improve Router Hygiene to Protect Against Russian State-Sponsored Targeting",
+    "source": "cisa.gov",
+    "ts": 1783536229,
+    "summary": "Russian Government-Sponsored Activity Targets Poorly Configured and Vulnerable Devices Across Critical Sectors Executive summary Russian Federal Security Service (FSB) Center 16 cyber actors continue to…",
+    "article_id": "aea6069174fd1a4cd04e",
+    "lang": "en",
+    "kind": "official"
+  }
+]

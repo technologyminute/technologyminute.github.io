@@ -1,11 +1,71 @@
 [
   {
+    "url": "https://www.tech-wd.com/wd/2026/12/19/%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d8%a8%d8%af%d8%a3-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-hyperos-4-1-beta-%d9%84%d8%b9%d8%b4%d8%b1%d8%a9-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a8%d9%85/",
+    "title": "شاومي تبدأ اختبارات HyperOS 4.1 Beta لعشرة أجهزة بميزات أمان وتحكم صوتي جديدة",
+    "source": "tech-wd.com",
+    "ts": 1797701723,
+    "summary": "شاومي تطرح HyperOS 4.1 Beta لعشرة أجهزة بميزات تحكم صوتي منفصل، دعم Passkey من تطبيقات الطرف الثالث، وتحسينات ضخمة في الأمان وتجربة المستخدم، مع بدء…",
+    "article_id": "25921b673be84316e94f",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/19/%d8%b4%d8%a7%d8%b4%d8%a9-7-%d8%a8%d9%88%d8%b5%d8%a9-%d8%a8%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-185hz-%d9%81%d9%8a-%d9%87%d8%a7%d8%aa%d9%81-redmi-turbo-6-pro-max-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%b8%d8%b1/",
+    "title": "شاشة 7 بوصة بتحديث 185Hz في هاتف REDMI Turbo 6 Pro Max المنتظر",
+    "source": "tech-wd.com",
+    "ts": 1797701520,
+    "summary": "تسريب: REDMI Turbo 6 Pro Max قد يأتي بشاشة 7 بوصات 2K و185 هرتز وبطارية ضخمة 10,000 مللي أمبير، بلا تأكيد رسمي حول المواصفات أو…",
+    "article_id": "67d868a6c8eaa56cec73",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/19/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-%d8%b4%d8%a7%d8%b4%d8%a9-oled-%d8%a8%d9%85%d8%b9%d8%af%d9%84-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-120-%d9%87%d8%b1%d8%aa%d8%b2-%d9%81%d9%8a-%d9%87/",
+    "title": "تسريب جديد: شاشة OLED بمعدل تحديث 120 هرتز في هاتف REDMI Note 18 Pro المرتقب",
+    "source": "tech-wd.com",
+    "ts": 1797701273,
+    "summary": "تسريب يكشف أن REDMI Note 18 Pro سيأتي بشاشة OLED بحجم 6.83 بوصة ومعدل تحديث 120Hz، مع غياب تفاصيل رسمية حول باقي المواصفات حتى الآن.…",
+    "article_id": "5cd9d92c24c5801b81a6",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+    "title": "The best gadgets to make traveling easier this holiday season",
+    "source": "techcrunch.com",
+    "ts": 1797700998,
+    "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and…",
+    "article_id": "146442813d8136eca6ef",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "source": "bleepingcomputer.com",
+    "ts": 1797693992,
+    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments…",
+    "article_id": "69409391dcca332bda76",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
     "title": "The Verge’s 2026 holiday gift guide for kids",
     "source": "theverge.com",
     "ts": 1797693724,
     "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far…",
     "article_id": "6646cf908f01007540e2",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "source": "bleepingcomputer.com",
+    "ts": 1797693454,
+    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+    "article_id": "6ef2aa8a40362a04aa78",
     "lang": "en",
     "kind": "media"
   },
@@ -120,6 +180,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "source": "bleepingcomputer.com",
+    "ts": 1797633687,
+    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million…",
+    "article_id": "d457d4f47937b0f77f31",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
     "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
     "source": "theverge.com",
@@ -156,6 +226,16 @@
     "ts": 1797631171,
     "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
     "article_id": "fe4cbae8cf994029532b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "source": "bleepingcomputer.com",
+    "ts": 1797628291,
+    "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for…",
+    "article_id": "a9d9c2845c9fdb0b41b5",
     "lang": "en",
     "kind": "media"
   },
@@ -200,12 +280,32 @@
     "kind": "media"
   },
   {
+    "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "source": "bleepingcomputer.com",
+    "ts": 1797624729,
+    "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+    "article_id": "a0648b0097d0a2f4db70",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
     "title": "Our favorite Installer things of 2026",
     "source": "theverge.com",
     "ts": 1797623989,
     "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm,…",
     "article_id": "b90502634573b200514b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "source": "bleepingcomputer.com",
+    "ts": 1797623691,
+    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users…",
+    "article_id": "534a0c47b29588de0557",
     "lang": "en",
     "kind": "media"
   },
@@ -360,6 +460,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "source": "bleepingcomputer.com",
+    "ts": 1797606010,
+    "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated…",
+    "article_id": "7ee42d518a191b45d042",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
     "title": "The first live-action Zelda movie footage is coming next week",
     "source": "theverge.com",
@@ -388,6 +498,46 @@
     "article_id": "88f5bfc0a828ea1a25fb",
     "lang": "en",
     "kind": "official"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "source": "bleepingcomputer.com",
+    "ts": 1797593088,
+    "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+    "article_id": "f9a8b23a89fb60bde628",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "source": "bleepingcomputer.com",
+    "ts": 1797589240,
+    "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September…",
+    "article_id": "9081b49b64df400b36bd",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "source": "bleepingcomputer.com",
+    "ts": 1797585392,
+    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "article_id": "397dab330672dc330fbf",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "title": "1Password links November security breach to fake job interview",
+    "source": "bleepingcomputer.com",
+    "ts": 1797581631,
+    "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job…",
+    "article_id": "e164c92de51000c36500",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -476,6 +626,16 @@
     "ts": 1797548145,
     "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
     "article_id": "92a3a67a6a2dcc051846",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "source": "bleepingcomputer.com",
+    "ts": 1797538763,
+    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+    "article_id": "bcd2b6e5002fddf87108",
     "lang": "en",
     "kind": "media"
   },

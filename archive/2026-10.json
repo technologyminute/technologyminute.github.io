@@ -40,12 +40,32 @@
     "kind": "official"
   },
   {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a",
+    "title": "#StopRansomware: SafePay Ransomware",
+    "source": "cisa.gov",
+    "ts": 1792437487,
+    "summary": "Advisory at a Glance Title #StopRansomware: SafePay Ransomware Original Publication October 20, 2026 Executive Summary This advisory details recent activity by the SafePay ransomware group.…",
+    "article_id": "552cbee8ac3d9b61c1e6",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
     "url": "https://devblogs.microsoft.com/blog/introducing-the-agent-experience-ax-practitioner-playbook/",
     "title": "Introducing the Agent Experience (AX) Practitioner Playbook",
     "source": "devblogs.microsoft.com",
     "ts": 1791539065,
     "summary": "AI coding agents now pick the SDK, the version, and the pattern for your developers. The AX Practitioner Playbook is our method for finding out…",
     "article_id": "be5e504cf45b3d8c7226",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a",
+    "title": "Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data",
+    "source": "cisa.gov",
+    "ts": 1791303773,
+    "summary": "Advisory at a Glance Title Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data Original Publication October 8, 2026…",
+    "article_id": "bf1d7ae18b6dedeccb84",
     "lang": "en",
     "kind": "official"
   }

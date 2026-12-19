@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797701811,
+  "updated_at": 1797701890,
   "sources": [
     {
       "domain": "aitnews.com",
@@ -40,6 +40,16 @@
       "domain": "devblogs.microsoft.com",
       "status": "ok",
       "entries": 10
+    },
+    {
+      "domain": "cisa.gov",
+      "status": "ok",
+      "entries": 10
+    },
+    {
+      "domain": "bleepingcomputer.com",
+      "status": "ok",
+      "entries": 12
     }
   ]
 }

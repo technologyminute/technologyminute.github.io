@@ -40,12 +40,32 @@
     "kind": "media"
   },
   {
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "source": "bleepingcomputer.com",
+    "ts": 1797693992,
+    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments…",
+    "article_id": "69409391dcca332bda76",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
     "title": "The Verge’s 2026 holiday gift guide for kids",
     "source": "theverge.com",
     "ts": 1797693724,
     "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far…",
     "article_id": "6646cf908f01007540e2",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "source": "bleepingcomputer.com",
+    "ts": 1797693454,
+    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+    "article_id": "6ef2aa8a40362a04aa78",
     "lang": "en",
     "kind": "media"
   },
@@ -160,6 +180,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "source": "bleepingcomputer.com",
+    "ts": 1797633687,
+    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million…",
+    "article_id": "d457d4f47937b0f77f31",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
     "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
     "source": "theverge.com",
@@ -196,6 +226,16 @@
     "ts": 1797631171,
     "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
     "article_id": "fe4cbae8cf994029532b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "source": "bleepingcomputer.com",
+    "ts": 1797628291,
+    "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for…",
+    "article_id": "a9d9c2845c9fdb0b41b5",
     "lang": "en",
     "kind": "media"
   },
@@ -240,12 +280,32 @@
     "kind": "media"
   },
   {
+    "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "source": "bleepingcomputer.com",
+    "ts": 1797624729,
+    "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+    "article_id": "a0648b0097d0a2f4db70",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
     "title": "Our favorite Installer things of 2026",
     "source": "theverge.com",
     "ts": 1797623989,
     "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm,…",
     "article_id": "b90502634573b200514b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "source": "bleepingcomputer.com",
+    "ts": 1797623691,
+    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users…",
+    "article_id": "534a0c47b29588de0557",
     "lang": "en",
     "kind": "media"
   },
@@ -400,6 +460,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "source": "bleepingcomputer.com",
+    "ts": 1797606010,
+    "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated…",
+    "article_id": "7ee42d518a191b45d042",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
     "title": "The first live-action Zelda movie footage is coming next week",
     "source": "theverge.com",
@@ -428,6 +498,46 @@
     "article_id": "88f5bfc0a828ea1a25fb",
     "lang": "en",
     "kind": "official"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "source": "bleepingcomputer.com",
+    "ts": 1797593088,
+    "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+    "article_id": "f9a8b23a89fb60bde628",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "source": "bleepingcomputer.com",
+    "ts": 1797589240,
+    "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September…",
+    "article_id": "9081b49b64df400b36bd",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "source": "bleepingcomputer.com",
+    "ts": 1797585392,
+    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "article_id": "397dab330672dc330fbf",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "title": "1Password links November security breach to fake job interview",
+    "source": "bleepingcomputer.com",
+    "ts": 1797581631,
+    "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job…",
+    "article_id": "e164c92de51000c36500",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -516,6 +626,16 @@
     "ts": 1797548145,
     "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
     "article_id": "92a3a67a6a2dcc051846",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "source": "bleepingcomputer.com",
+    "ts": 1797538763,
+    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+    "article_id": "bcd2b6e5002fddf87108",
     "lang": "en",
     "kind": "media"
   },
@@ -990,12 +1110,112 @@
     "kind": "official"
   },
   {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a",
+    "title": "#StopRansomware: SafePay Ransomware",
+    "source": "cisa.gov",
+    "ts": 1792437487,
+    "summary": "Advisory at a Glance Title #StopRansomware: SafePay Ransomware Original Publication October 20, 2026 Executive Summary This advisory details recent activity by the SafePay ransomware group.…",
+    "article_id": "552cbee8ac3d9b61c1e6",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
     "url": "https://devblogs.microsoft.com/blog/introducing-the-agent-experience-ax-practitioner-playbook/",
     "title": "Introducing the Agent Experience (AX) Practitioner Playbook",
     "source": "devblogs.microsoft.com",
     "ts": 1791539065,
     "summary": "AI coding agents now pick the SDK, the version, and the pattern for your developers. The AX Practitioner Playbook is our method for finding out…",
     "article_id": "be5e504cf45b3d8c7226",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a",
+    "title": "Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data",
+    "source": "cisa.gov",
+    "ts": 1791303773,
+    "summary": "Advisory at a Glance Title Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data Original Publication October 8, 2026…",
+    "article_id": "bf1d7ae18b6dedeccb84",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+    "title": "China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies",
+    "source": "cisa.gov",
+    "ts": 1788538348,
+    "summary": "Executive summary China-based artificial intelligence (AI) companies are conducting systematic extraction of proprietary functionalities and capabilities of U.S. AI companies’ models through industrial-scale knowledge distillation…",
+    "article_id": "cffee32c5fe965c9b5f8",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-237a",
+    "title": "A Tale of Two SOCs: Insights From Two Red Team Assessments",
+    "source": "cisa.gov",
+    "ts": 1787243534,
+    "summary": "Advisory at a Glance Title A Tale of Two SOCs: Insights From Two Red Team Assessments Original Publication August 25, 2026 Executive Summary The Cybersecurity…",
+    "article_id": "f728a38d182fe1516702",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a",
+    "title": "Defending Against an Active Threat to Siemens S7 Series PLCs",
+    "source": "cisa.gov",
+    "ts": 1786737963,
+    "summary": "Executive summary Note: This advisory relates to an active threat to Siemens S7 Series programmable logic controllers (PLCs). However, ongoing PLC targeting activity is broader…",
+    "article_id": "95cffd3568d060e41c43",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-222a",
+    "title": "#StopRansomware: Gunra Ransomware",
+    "source": "cisa.gov",
+    "ts": 1785932876,
+    "summary": "Advisory at a Glance Title #StopRansomware: Gunra Ransomware Original Publication August 10, 2026 Executive Summary Gunra is a ransomware-as-a-service (RaaS) used by affiliates to target…",
+    "article_id": "582c10ab4e3263d75995",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a",
+    "title": "Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite",
+    "source": "cisa.gov",
+    "ts": 1784660882,
+    "summary": "Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite Executive summary A group of Russian state-supported cyber actors has been targeting…",
+    "article_id": "eadd4f6a45de452805b3",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a",
+    "title": "Improve Router Hygiene to Protect Against Russian State-Sponsored Targeting",
+    "source": "cisa.gov",
+    "ts": 1783536229,
+    "summary": "Russian Government-Sponsored Activity Targets Poorly Configured and Vulnerable Devices Across Critical Sectors Executive summary Russian Federal Security Service (FSB) Center 16 cyber actors continue to…",
+    "article_id": "aea6069174fd1a4cd04e",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-113a",
+    "title": "Defending Against China-Nexus Covert Networks of Compromised Devices",
+    "source": "cisa.gov",
+    "ts": 1776784357,
+    "summary": "Defending against china-nexus covert networks of compromised devices executive summary Defending against China-nexus covert networks of compromised devices Explaining the widespread shift in tactics, techniques…",
+    "article_id": "861574e5f5aed6af9a6e",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a",
+    "title": "Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure",
+    "source": "cisa.gov",
+    "ts": 1775473438,
+    "summary": "Advisory at a Glance Title Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure Original Publication April 7, 2026 Last Update July 22,…",
+    "article_id": "86c9855e7c5c5ddfffec",
     "lang": "en",
     "kind": "official"
   }
