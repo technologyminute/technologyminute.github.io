@@ -6,6 +6,8 @@
 | --- | --- |
 | إضافة أو تعديل أو حذف فيديو | [تشغيل إدارة الفيديوهات](https://github.com/technologyminute/technologyminute.github.io/actions/workflows/manage-videos.yml) |
 | تعديل قائمة الفيديوهات يدويًا | [videos.json](https://github.com/technologyminute/technologyminute.github.io/edit/main/videos.json) |
+| إدارة المصادر | [sources.json](https://github.com/technologyminute/technologyminute.github.io/edit/main/sources.json) |
+| متابعة حالة المصادر | [news-status.json](https://github.com/technologyminute/technologyminute.github.io/blob/main/news-status.json) |
 | تحديث الأخبار الآن | [News workflow](https://github.com/technologyminute/technologyminute.github.io/actions/workflows/news.yml) |
 | كتابة مقال تحريري أصلي | [editorial.json](https://github.com/technologyminute/technologyminute.github.io/edit/main/editorial.json) |
 | مراجعة نشر الموقع | [Actions](https://github.com/technologyminute/technologyminute.github.io/actions) |
@@ -26,3 +28,6 @@
 ## ملاحظة
 
 لا توجد لوحة تعديل عامة على الموقع. مفاتيح OAuth السرية تبقى لدى مزود المصادقة ولا تُحفظ هنا.
+
+
+[خارطة التطوير والبنية المعتمدة](ROADMAP.md) · [RSS](https://technologyminute.github.io/feed.xml)

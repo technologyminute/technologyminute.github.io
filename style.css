@@ -78,3 +78,10 @@ dialog p{margin:12px 0;color:var(--sub)}
 @media(max-width:1050px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.top{min-height:65px}.brand{font-size:15px}.logo{width:35px;height:35px}.controls{gap:5px}.controls button{padding:8px;font-size:12px}.controls .ico{width:18px;height:18px}#share{display:none}.hero{padding:18px;min-height:215px;margin-top:14px;gap:10px}.hero-art{width:30%;border-radius:12px}.hero h1{font-size:26px}.hero p{font-size:14px}.hero .row{gap:6px}.hero .row>*{font-size:12px;padding:7px}.layout{display:block}.sidebar nav{flex-direction:row;overflow:auto;padding:6px;position:relative}.sidebar nav button{padding:9px;font-size:13px;flex:none}.sidepanel{display:none}.heading{margin-top:16px}#grid{gap:10px}article{padding:12px}article h3{font-size:15px}.cover{height:95px}}
 @media(max-width:410px){#grid{grid-template-columns:1fr}.hero-art{width:27%}.brand{font-size:13px}.controls button{padding:6px}.hero h1{font-size:24px}}
+
+
+#news-options{margin:14px 0}
+#news-options .row{flex-wrap:wrap}
+select{background:var(--panel);color:var(--fg);border:1px solid var(--line);font:inherit;border-radius:10px;max-width:100%;padding:8px}
+#news-metrics{color:var(--sub);font-size:13px;margin:10px 0}
+#more{margin:20px auto;display:flex}

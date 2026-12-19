@@ -1,0 +1,10 @@
+[
+ {"domain":"aitnews.com","feed":"https://aitnews.com/feed/","name_ar":"البوابة العربية للأخبار التقنية","name_en":"AITnews","lang":"ar","kind":"media"},
+ {"domain":"tech-wd.com","feed":"https://tech-wd.com/wd/feed/","name_ar":"عالم التقنية","name_en":"TechWD","lang":"ar","kind":"media"},
+ {"domain":"techcrunch.com","feed":"https://techcrunch.com/feed/","name_ar":"TechCrunch","name_en":"TechCrunch","lang":"en","kind":"media"},
+ {"domain":"theverge.com","feed":"https://www.theverge.com/rss/index.xml","name_ar":"The Verge","name_en":"The Verge","lang":"en","kind":"media"},
+ {"domain":"openai.com","feed":"https://openai.com/news/rss.xml","name_ar":"OpenAI (رسمي)","name_en":"OpenAI (official)","lang":"en","kind":"official"},
+ {"domain":"blog.google","feed":"https://blog.google/feed/","name_ar":"Google (رسمي)","name_en":"Google (official)","lang":"en","kind":"official"},
+ {"domain":"arstechnica.com","feed":"https://feeds.arstechnica.com/arstechnica/index","name_ar":"Ars Technica","name_en":"Ars Technica","lang":"en","kind":"media"},
+ {"domain":"blogs.microsoft.com","feed":"https://blogs.microsoft.com/blog/feed/","name_ar":"Microsoft (رسمي)","name_en":"Microsoft (official)","lang":"en","kind":"official"}
+]

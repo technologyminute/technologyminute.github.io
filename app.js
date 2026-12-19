@@ -1,8 +1,9 @@
 const $=s=>document.querySelector(s);
 function get(k,f){try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}}
 function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{toast(t('الحفظ غير متاح','Storage unavailable'))}}
-let en=get('en',false),dark=get('dark',true),saved=get('saved',[]),tab=new URLSearchParams(location.search).get('section')==='news'?'news':'videos',cat='all',news=get('news',[]),videos=[],notify=get('notify',false);
+let en=get('en',false),dark=get('dark',true),saved=get('saved',[]),tab=new URLSearchParams(location.search).get('section')==='videos'?'videos':'news',cat='all',news=get('news',[]),videos=[],notify=get('notify',false);
 const t=(a,b)=>en?b:a;
+let newsLanguage='all',newsSource='all',sourceCatalog=[],sourceStatus=null,newsLimit=24;
 const sections={videos:['الفيديوهات','Videos'],news:['الأخبار','News'],ai:['أدوات الذكاء','AI tools'],prompts:['أوامر جاهزة','Prompts'],tips:['نصائح','Tips'],learn:['التعلّم','Learn'],saved:['المفضلة','Saved']};
 const labels={all:['الكل','All'],phone:['الهاتف','Phone'],photo:['الصور','Photos'],security:['الأمان','Security'],apps:['التطبيقات','Apps'],tech:['تقنية','Tech'],ml:['ذكاء اصطناعي','AI']};
 const legacyIcons={
@@ -60,7 +61,7 @@ function card(v){
  if(v.type==='prompts')row.append(btn(t('نسخ','Copy'),()=>copy(v.desc)));
  node.append(row);return node
 }
-function select(key){tab=key;cat='all';$('#q').value='';render()}
+function select(key){tab=key;cat='all';newsLimit=24;$('#q').value='';render()}
 function render(){
  document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.documentElement.classList.toggle('light',!dark);
  document.querySelectorAll('[data-en]').forEach(n=>{n.dataset.ar??=n.textContent;n.textContent=t(n.dataset.ar,n.dataset.en)});
@@ -69,19 +70,33 @@ function render(){
  $('nav').replaceChildren(...Object.entries(sections).map(([k,n])=>iconText(btn('',()=>select(k),!q&&tab===k),k,t(...n))));
  $('h2').textContent=q?t('نتائج البحث','Results'):t(...sections[tab]);
  let cats=q?[]:tab==='videos'?['all','phone','photo','security','apps']:tab==='news'?['all','tech','ml']:[];
- $('#filters').replaceChildren(...cats.map(k=>btn(t(...labels[k]),()=>{cat=k;render()},cat===k)));
+ $('#filters').replaceChildren(...cats.map(k=>btn(t(...labels[k]),()=>{cat=k;newsLimit=24;render()},cat===k)));
  let arr=q?all.filter(v=>[v.title,v.ar,v.en,v.source,v.summary,...(labels[v.category]||[]),...sections[v.type]].join(' ').toLowerCase().includes(q)):tab==='saved'?saved.map(v=>all.find(x=>x.id===v.id)||v):all.filter(v=>v.type===tab&&(cat==='all'||v.category===cat));
+ const filterPanel=$('#news-options');
+ filterPanel.hidden=!!q||tab!=='news';
+ if(!filterPanel.hidden){
+   $('#news-language').replaceChildren(...[['all',t('جميع اللغات','All languages')],['ar',t('العربية','Arabic')],['en',t('English','English')]].map(([v,label])=>new Option(label,v)));
+   $('#news-language').value=newsLanguage;
+   const available=[...new Set(news.map(n=>n.source))];
+   $('#news-source').replaceChildren(new Option(t('جميع المصادر','All sources'),'all'),...available.map(d=>{let s=sourceCatalog.find(x=>x.domain===d);return new Option(s?t(s.name_ar,s.name_en):d,d)}));
+   $('#news-source').value=newsSource;
+   arr=arr.filter(n=>(newsLanguage==='all'||(n.lang||(/[\u0600-\u06ff]/.test(n.title)?'ar':'en'))===newsLanguage)&&(newsSource==='all'||n.source===newsSource));
+   let time=sourceStatus?.updated_at?new Date(sourceStatus.updated_at*1000).toLocaleString(en?'en-GB':'ar-QA'):'';
+   $('#news-metrics').textContent=t('عدد الأخبار','Stories')+' '+arr.length+' · '+t('المصادر المتاحة','Available sources')+' '+available.length+(time?' · '+t('آخر تحديث ','Updated ')+time:'');
+ }
  $('#alerts').hidden=!!q||tab!=='news';iconText($('#alerts'),'bell',notify?t('إيقاف التنبيهات','Mute alerts'):t('التنبيهات','Alerts'));
  $('#status').textContent=arr.length?'':!q&&tab==='saved'?t('اضغط على ☆ حفظ لإضافة محتوى هنا.','Use ☆ Save to collect items here.'):t('لا توجد نتائج','No results');
  if(!q&&tab==='news'&&!news.length){
  $('#status').textContent=t('العناوين غير متاحة حاليًا. تصفّح المصادر مباشرةً ','Headlines unavailable. Visit sources directly ');
  for(let d of ['aitnews.com','techcrunch.com'])$('#status').append(link(d+' ↗ ','https://'+d))
  }
- $('#grid').replaceChildren(...arr.map(card))
+ const page=!q&&tab==='news'?arr.slice(0,newsLimit):arr;
+ $('#grid').replaceChildren(...page.map(card));
+ $('#more').hidden=page.length===arr.length;
 }
 async function refresh(){
  try{
- let items=(await loadContent('news.json')).filter(x=>/^https:\/\/(www\.)?(aitnews\.com|tech-wd\.com|techcrunch\.com|theverge\.com)\//.test(x.url));
+ let items=(await loadContent('news.json')).filter(x=>safeNewsUrl(x.url));
  if(!items.length)return;
  if(notify&&news.length&&items[0].ts>news[0].ts){
  toast(items[0].title);
@@ -91,6 +106,10 @@ async function refresh(){
  }catch{if(!news.length)try{news=await (await fetch('news.json')).json();render()}catch{}}
 }
 $('#alerts').onclick=async()=>{notify=!notify;put('notify',notify);render();if(notify&&'Notification'in window&&Notification.permission==='default')await Notification.requestPermission()};
+$('#news-language').onchange=()=>{newsLanguage=$('#news-language').value;newsLimit=24;render()};
+$('#news-source').onchange=()=>{newsSource=$('#news-source').value;newsLimit=24;render()};
+$('#more').onclick=()=>{newsLimit+=24;render()};
+Promise.allSettled([loadContent('sources.json').then(v=>sourceCatalog=v),loadContent('news-status.json').then(v=>sourceStatus=v)]).then(render);
 $('#q').oninput=render;
 $('#lang').onclick=()=>{en=!en;put('en',en);render()};
 $('#theme').onclick=()=>{dark=!dark;put('dark',dark);render()};
@@ -102,4 +121,5 @@ iconText($('#share'),'share','');iconText($('#searchIcon'),'search','');$('#late
 render();
 loadContent('videos.json').then(v=>{videos=v;render()}).catch(()=>$('#status').textContent=t('تعذر تحميل الفيديوهات','Could not load videos'));
 refresh();setInterval(refresh,1800000);
+
 

@@ -5,7 +5,9 @@
     "source": "techcrunch.com",
     "ts": 1797648300,
     "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some…",
-    "article_id": "25becf849cd36dac2557"
+    "article_id": "25becf849cd36dac2557",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
@@ -13,7 +15,9 @@
     "source": "techcrunch.com",
     "ts": 1797642618,
     "summary": "The dire wolf story is coming apart.",
-    "article_id": "3dc5165d151c1d7d15c8"
+    "article_id": "3dc5165d151c1d7d15c8",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
@@ -21,7 +25,9 @@
     "source": "theverge.com",
     "ts": 1797637662,
     "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this…",
-    "article_id": "1169268bea83ed9d7ca3"
+    "article_id": "1169268bea83ed9d7ca3",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -29,7 +35,9 @@
     "source": "techcrunch.com",
     "ts": 1797637407,
     "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare…",
-    "article_id": "d28fc1877bc1c49fc87a"
+    "article_id": "d28fc1877bc1c49fc87a",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
@@ -37,7 +45,9 @@
     "source": "theverge.com",
     "ts": 1797635048,
     "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for…",
-    "article_id": "a6e5a764e5dc6f4a235d"
+    "article_id": "a6e5a764e5dc6f4a235d",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
@@ -45,7 +55,9 @@
     "source": "theverge.com",
     "ts": 1797633453,
     "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of…",
-    "article_id": "459b9f1e320ff2ad340c"
+    "article_id": "459b9f1e320ff2ad340c",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
@@ -53,7 +65,9 @@
     "source": "techcrunch.com",
     "ts": 1797633013,
     "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-    "article_id": "d8616a9e6f8ca6203f6d"
+    "article_id": "d8616a9e6f8ca6203f6d",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -61,7 +75,9 @@
     "source": "techcrunch.com",
     "ts": 1797632384,
     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "article_id": "5600f3c41c060f453b48"
+    "article_id": "5600f3c41c060f453b48",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
@@ -69,7 +85,9 @@
     "source": "techcrunch.com",
     "ts": 1797626906,
     "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of…",
-    "article_id": "f7a0e2eee2b39cf8f707"
+    "article_id": "f7a0e2eee2b39cf8f707",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
@@ -77,7 +95,9 @@
     "source": "theverge.com",
     "ts": 1797625098,
     "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out…",
-    "article_id": "667e456de529f2908b55"
+    "article_id": "667e456de529f2908b55",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
@@ -85,7 +105,9 @@
     "source": "techcrunch.com",
     "ts": 1797622150,
     "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in…",
-    "article_id": "badbccc828437647c400"
+    "article_id": "badbccc828437647c400",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
@@ -93,7 +115,9 @@
     "source": "theverge.com",
     "ts": 1797618370,
     "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out…",
-    "article_id": "d2998be2b517b3404a60"
+    "article_id": "d2998be2b517b3404a60",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
@@ -101,7 +125,9 @@
     "source": "techcrunch.com",
     "ts": 1797613455,
     "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-    "article_id": "12f0df82160800b3acf6"
+    "article_id": "12f0df82160800b3acf6",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -109,7 +135,9 @@
     "source": "techcrunch.com",
     "ts": 1797609600,
     "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "article_id": "89e5ed66400dbe232190"
+    "article_id": "89e5ed66400dbe232190",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
@@ -117,7 +145,9 @@
     "source": "theverge.com",
     "ts": 1797608556,
     "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30.…",
-    "article_id": "92bf8ea1facb9747b488"
+    "article_id": "92bf8ea1facb9747b488",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
@@ -125,7 +155,9 @@
     "source": "theverge.com",
     "ts": 1797607352,
     "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many…",
-    "article_id": "78a985cb4048d1083dc3"
+    "article_id": "78a985cb4048d1083dc3",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
@@ -133,7 +165,9 @@
     "source": "theverge.com",
     "ts": 1797605699,
     "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this…",
-    "article_id": "ecface114b8dc26f237b"
+    "article_id": "ecface114b8dc26f237b",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
@@ -141,7 +175,9 @@
     "source": "theverge.com",
     "ts": 1797603508,
     "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a…",
-    "article_id": "3bbb431df6768a53f9ec"
+    "article_id": "3bbb431df6768a53f9ec",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -149,7 +185,9 @@
     "source": "techcrunch.com",
     "ts": 1797557545,
     "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-    "article_id": "7746de6878ba81a6a938"
+    "article_id": "7746de6878ba81a6a938",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
@@ -157,7 +195,9 @@
     "source": "techcrunch.com",
     "ts": 1797555720,
     "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "article_id": "19a6b5fb8cba925f38d1"
+    "article_id": "19a6b5fb8cba925f38d1",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
@@ -165,7 +205,9 @@
     "source": "techcrunch.com",
     "ts": 1797548145,
     "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-    "article_id": "92a3a67a6a2dcc051846"
+    "article_id": "92a3a67a6a2dcc051846",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
@@ -173,7 +215,9 @@
     "source": "theverge.com",
     "ts": 1797535818,
     "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry…",
-    "article_id": "68a4127689e19081c6a4"
+    "article_id": "68a4127689e19081c6a4",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a7%d8%b3%d8%aa%d8%a8%d8%b9%d8%a7%d8%af-snapdragon-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-s28-%d9%81%d9%8a-2028/",
@@ -181,7 +225,9 @@
     "source": "tech-wd.com",
     "ts": 1797519053,
     "summary": "سامسونج تتجه لاعتماد معالج Exynos 2800 حصريًا في جميع نسخ Galaxy S28 حول العالم؛ القرار بانتظار الأداء النهائي للمعالج والتأكيد الرسمي. التدوينة سامسونج تدرس استبعاد…",
-    "article_id": "b03454e5fd7a5ebb999f"
+    "article_id": "b03454e5fd7a5ebb999f",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%b7%d9%84%d9%82-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a3%d9%85%d8%a7%d9%86-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-2026-%d9%84%d8%a3%d8%ac%d9%87%d8%b2/",
@@ -189,7 +235,9 @@
     "source": "tech-wd.com",
     "ts": 1797518290,
     "summary": "سامسونج تبدأ في طرح تحديث أمان ديسمبر 2026 لأجهزة Galaxy Tab S9 وTab S12، مع إصلاحات لـ49 ثغرة أمنية. التدوينة سامسونج تطلق تحديث أمان ديسمبر…",
-    "article_id": "0c54b24aa4c642fb8891"
+    "article_id": "0c54b24aa4c642fb8891",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a3%d8%b1%d8%a8%d8%b9%d8%a9-%d9%81%d9%84%d8%a7%d8%aa%d8%b1-%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%aa%d8%b5%d9%88/",
@@ -197,7 +245,9 @@
     "source": "tech-wd.com",
     "ts": 1797517140,
     "summary": "One UI 9.5 من سامسونج سيجلب 4 فلاتر جديدة للفيديو البورتريه وخيار تسجيل سينمائي بـ24fps، بجانب ميزات جديدة لتسجيل الصوت المجدول. التدوينة تسريب: أربعة فلاتر…",
-    "article_id": "405b652ccfbdd0921042"
+    "article_id": "405b652ccfbdd0921042",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%b7%d9%88%d8%b1-%d9%85%d9%8a%d8%b2%d8%a9-deep-erase-%d9%84%d9%85%d8%ad%d9%88-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%b3%d8%a7%d8%b9%d8%a7%d8%aa-gal/",
@@ -205,7 +255,9 @@
     "source": "tech-wd.com",
     "ts": 1797516732,
     "summary": "سامسونج تختبر ميزة \"Deep Erase\" لحذف كل البيانات الشخصية نهائياً من ساعات Galaxy Watch عند إعادة البيع أو الإهداء. التدوينة سامسونج تطور ميزة Deep Erase…",
-    "article_id": "ebe29b33b43abce81b53"
+    "article_id": "ebe29b33b43abce81b53",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/17/%d9%84%d8%a3%d9%88%d9%84-%d9%85%d8%b1%d8%a9-%d9%85%d9%86%d8%b0-2013-%d8%b4%d8%ad%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d9%87/",
@@ -213,7 +265,9 @@
     "source": "tech-wd.com",
     "ts": 1797516399,
     "summary": "تتجه شحنات الهواتف الذكية العالمية للانخفاض دون المليار وحدة سنوياً عام 2027 لأول مرة منذ أكثر من 10 سنوات، في ظل ارتفاع تكلفة المكونات وزيادة…",
-    "article_id": "fe7c566779731c6a541b"
+    "article_id": "fe7c566779731c6a541b",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://aitnews.com/2026/12/17/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab/",
@@ -221,7 +275,9 @@
     "source": "aitnews.com",
     "ts": 1797516393,
     "summary": "منصة Lean4Human تتيح لوكلاء الذكاء الاصطناعي العمل على أكثر من 5300 مسألة في الرياضيات وفيزياء الكم وعلوم الحاسوب. نُشر المقال معهد أوميغا يطلق منصة للبحث…",
-    "article_id": "0d2a4d9b022068f12d94"
+    "article_id": "0d2a4d9b022068f12d94",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
@@ -229,7 +285,9 @@
     "source": "aitnews.com",
     "ts": 1797508611,
     "summary": "فيوز فاينانس تحصل على موافقة المصرف المركزي الإماراتي لخدمات الدفع للتجزئة وموافقة مبدئية من سلطة دبي للخدمات المالية لتحويل الأموال. نُشر المقال فيوز فاينانس تحصل…",
-    "article_id": "bfbb1c07d45d0445fa7e"
+    "article_id": "bfbb1c07d45d0445fa7e",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%aa/",
@@ -237,7 +295,9 @@
     "source": "aitnews.com",
     "ts": 1797505310,
     "summary": "تستعرض هونر إمكانات هاتف Magic9 Pro Max لصناع المحتوى، مع أربعة ميكروفونات وملحقي تقريب اختياريين ببعدين بؤريين مكافئين يبلغـان 200 و500 ملم. نُشر المقال هونر…",
-    "article_id": "0812511e833c8aeabf4e"
+    "article_id": "0812511e833c8aeabf4e",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://aitnews.com/2026/12/17/%d8%ae%d8%b2%d9%86%d8%a9-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa/",
@@ -245,7 +305,9 @@
     "source": "aitnews.com",
     "ts": 1797504725,
     "summary": "خزنة تستكمل الإغلاق المالي لصفقتين لتمويل مشروعي مراكز بيانات في أبوظبي وعجمان بقيمة إجمالية تصل إلى 4.9 مليارات درهم. نُشر المقال خزنة تستكمل تمويلًا يصل…",
-    "article_id": "38ca26378f7fb037e9db"
+    "article_id": "38ca26378f7fb037e9db",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://aitnews.com/2026/12/17/%d9%83%d9%8a%d9%88%d9%83%d8%b3%d9%8a%d8%a7-%d8%a3%d9%82%d8%b1%d8%a7%d8%b5-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9/",
@@ -253,7 +315,9 @@
     "source": "aitnews.com",
     "ts": 1797504578,
     "summary": "كيوكسيا تطوّر أقراص EG8 بواجهة PCIe 5.0 وذاكرة QLC من الجيل الثامن، مع توقع شحن الحواسيب المزودة بها في الربع الأول من 2027. نُشر المقال…",
-    "article_id": "db07b45560726c6c2455"
+    "article_id": "db07b45560726c6c2455",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a-%d8%af%d8%a8%d9%8a/",
@@ -261,7 +325,9 @@
     "source": "aitnews.com",
     "ts": 1797504071,
     "summary": "استعرضت هونر قدرات التصوير السينمائي لهاتف Magic9 Pro Max المطوّر بالتعاون مع ARRI، مع إتاحة الطلب المسبق في الإمارات بسعر يبدأ من 4,499 درهمًا. نُشر…",
-    "article_id": "b175889240534170f625"
+    "article_id": "b175889240534170f625",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://aitnews.com/2026/12/17/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d9%84%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1%d9%8a%d8%a9/",
@@ -269,7 +335,9 @@
     "source": "aitnews.com",
     "ts": 1797502375,
     "summary": "الهلال للمشاريع الابتكارية تقود جولة تمويل توينتي وتدعم توسع كامي في الإمارات ضمن برنامج استثماري بقيمة 250 مليون درهم. نُشر المقال الهلال للمشاريع الابتكارية تستثمر…",
-    "article_id": "ffab252cf981cead3ad2"
+    "article_id": "ffab252cf981cead3ad2",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://aitnews.com/2026/12/17/%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a9/",
@@ -277,7 +345,9 @@
     "source": "aitnews.com",
     "ts": 1797501684,
     "summary": "تيك توك تعلن حذف أكثر من 16 مليون فيديو في ثماني دول عربية خلال الربع الثاني من 2026، وبلوغ معدل الإزالة الاستباقية عالميًا 99.5%. نُشر…",
-    "article_id": "c8beff521bc9020bbbc3"
+    "article_id": "c8beff521bc9020bbbc3",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://aitnews.com/2026/12/17/%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8%d8%a7%d8%aa-2027/",
@@ -285,7 +355,9 @@
     "source": "aitnews.com",
     "ts": 1797500788,
     "summary": "شراكة بين روبلوكس ومؤسسة الرياضات الإلكترونية تتيح للاعبي رايفلز التنافس على تمثيل بلدانهم في كأس المنتخبات 2027، مع تصفيات مخصصة للشرق الأوسط. نُشر المقال روبلوكس…",
-    "article_id": "49eafefb8517e36ee76d"
+    "article_id": "49eafefb8517e36ee76d",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-redmi-pad-3-%d8%b4%d8%a7%d8%b4%d8%a9-11-%d8%a8%d9%88%d8%b5%d8%a9-2-5k-%d9%88%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a/",
@@ -293,7 +365,9 @@
     "source": "tech-wd.com",
     "ts": 1797433681,
     "summary": "REDMI Pad 3 من شاومي يأتي بشاشة 11 بوصة 2.5K وسطوع 600 شمعة وبطارية 10,000mAh تصمد حتى 13 ساعة للفيديو، مع أدوات تعليمية متقدمة، بينما…",
-    "article_id": "0b4f72d08aae8074105f"
+    "article_id": "0b4f72d08aae8074105f",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b1%d8%b5%d8%af-%d9%86%d8%b3%d8%ae%d8%a9-su7l-%d9%85%d9%86-%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d9%85%d8%b9-%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%b9%d8%ac%d9%84%d8%a7%d8%aa-%d8%a3%d8%b7%d9%88%d9%84/",
@@ -301,7 +375,9 @@
     "source": "tech-wd.com",
     "ts": 1797431438,
     "summary": "ظهور مزعوم لسيارة Xiaomi SU7 طويلة القاعدة تدعم التوجيه بالعجلات الخلفية في بكين، وسط تكهنات باسم SU9 LUX، ولا تعليقات أو تفاصيل رسمية حتى اللحظة.…",
-    "article_id": "745b7b3f4e3f83926c96"
+    "article_id": "745b7b3f4e3f83926c96",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b3%d9%84%d8%b3%d9%84%d8%a9-redmi-note-18-%d8%aa%d8%b5%d9%84-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%b1%d9%8a%d8%a8%d8%a7%d9%8b-%d9%85%d8%b9-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-%d8%b6%d8%ae%d9%85/",
@@ -309,7 +385,9 @@
     "source": "tech-wd.com",
     "ts": 1797430572,
     "summary": "شاومي تفتح الحجز المسبق لسلسلة REDMI Note 18 وتحدد 22 ديسمبر موعدًا للإطلاق في الصين؛ المواصفات الكاملة والأسعار ما زالت غير معلنة. التدوينة سلسلة REDMI…",
-    "article_id": "fe54de9e8a2ec3f7a104"
+    "article_id": "fe54de9e8a2ec3f7a104",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad/",
@@ -317,7 +395,9 @@
     "source": "aitnews.com",
     "ts": 1797401781,
     "summary": "توسّع تحديثات آبل 27.3 مهام «Siri AI» وتضيف دعمًا للغات وأجهزة جديدة، مع إعادة تصميم تطبيق الصحة وأدوات إضافية في سفاري. وتشمل التحديثات خيارات لآيفون…",
-    "article_id": "e845e8dfc17cc63860a7"
+    "article_id": "e845e8dfc17cc63860a7",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/15/google-gemini-%d9%8a%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d9%8a-%d9%84%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%87%d8%a7/",
@@ -325,7 +405,9 @@
     "source": "tech-wd.com",
     "ts": 1797328339,
     "summary": "جوجل تطلق وكيل Gemini الذكي على آيفون ليقوم بالتسوق، الاتصال بالشركات، تنظيم الأولويات، والعمل مع خدمات Google وكل ذلك في الخلفية، عبر أمان افتراضي وخصوصية…",
-    "article_id": "67bb442102b8ae6596ba"
+    "article_id": "67bb442102b8ae6596ba",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/15/claude-%d9%8a%d8%aa%d9%8a%d8%ad-%d8%a5%d9%86%d8%b4%d8%a7%d8%a1-%d9%88%d9%8a%d8%af%d8%ac%d8%aa-%d9%85%d8%ae%d8%b5%d8%b5%d8%a9-%d9%84%d9%84%d8%a2%d9%8a%d9%81%d9%88%d9%86-%d9%88%d8%a7%d9%84%d8%a2%d9%8a/",
@@ -333,7 +415,9 @@
     "source": "tech-wd.com",
     "ts": 1797328070,
     "summary": "أتاحت Anthropic لمستخدمي Claude إنشاء ويدجت مخصصة على شاشة آيفون وآيباد الرئيسية باستخدام اللغة الطبيعية، لعرض الاجتماعات أو العد التنازلي للأحداث أو متابعة النتائج الرياضية…",
-    "article_id": "7270e1857c8ba5504376"
+    "article_id": "7270e1857c8ba5504376",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/15/openai-%d8%aa%d8%b7%d9%84%d9%82-skydive-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d9%86%d9%81%d8%b0-%d8%a3%d9%88%d8%a7%d9%85%d8%b1%d9%83-%d9%81%d9%88%d8%b1%d9%8a/",
@@ -341,7 +425,9 @@
     "source": "tech-wd.com",
     "ts": 1797327779,
     "summary": "أطلقت OpenAI ميزة \"Skydive\" لتطبيق ChatGPT على Mac، لتتيح تحكمًا مباشرًا بالكمبيوتر بالصوت أو الكتابة، بسرعة غير مسبوقة مع حماية خصوصية البيانات، ومراقبة كاملة من…",
-    "article_id": "b13e478906c63621f8bd"
+    "article_id": "b13e478906c63621f8bd",
+    "lang": "ar",
+    "kind": "media"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/15/%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a3%d8%a8%d8%b1%d8%b2-%d9%85%d8%b2%d8%a7%d9%8a%d8%a7-ios-27-3-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab%d8%a7%d8%aa-%d9%83%d8%a8%d8%b1%d9%89-%d9%84%d8%b3%d9%8a/",
@@ -349,6 +435,8 @@
     "source": "tech-wd.com",
     "ts": 1797327134,
     "summary": "أطلقت آبل تحديث iOS 27.3 مع قدرات جديدة لسيري AI، واجهة صحية محسنة تماماً، ميزات حصرية لمستخدمي iPhone Duo، وقيود استخدام جديدة لخدمات الذكاء الاصطناعي،…",
-    "article_id": "793af6a4d8564a0f2184"
+    "article_id": "793af6a4d8564a0f2184",
+    "lang": "ar",
+    "kind": "media"
   }
 ]

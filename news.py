@@ -1,6 +1,8 @@
 import json, pathlib, urllib.request, urllib.parse, email.utils, datetime, time
 from html.parser import HTMLParser
 import re, hashlib
+from xml.sax.saxutils import escape
+from email.utils import formatdate
 from xml.etree import ElementTree as ET
 
 class TextOnly(HTMLParser):
@@ -25,13 +27,15 @@ def excerpt(raw):
     words = text.split()
     return ' '.join(words[:25]) + ('…' if len(words) > 25 else '')
 
-sources = {'aitnews.com':'feed/', 'tech-wd.com':'wd/feed/', 'techcrunch.com':'feed/', 'theverge.com':'rss/index.xml'}
+sources = {s['domain']:s for s in json.loads(pathlib.Path('sources.json').read_text())}
+health = []
 path = pathlib.Path('news.json')
 items = {v['url']: v for v in json.loads(path.read_text())} if path.exists() else {}
 found = 0
-for domain, feed in sources.items():
+for domain, source in sources.items():
+    count = 0
     try:
-        req = urllib.request.Request('https://' + domain + '/' + feed, headers={'User-Agent':'TechnologyMinute/2.0 (+https://technologyminute.github.io/)'})
+        req = urllib.request.Request(source['feed'], headers={'User-Agent':'TechnologyMinute/2.0 (+https://technologyminute.github.io/)'})
         with urllib.request.urlopen(req, timeout=16) as res:
             root = ET.fromstring(res.read(6000000))
         for entry in (root.findall('.//item') or root.findall('{*}entry'))[:12]:
@@ -57,8 +61,11 @@ for domain, feed in sources.items():
                               summary=summary or items.get(url, {}).get('summary', ''),
                               article_id=hashlib.sha256(url.encode()).hexdigest()[:20])
             found += 1
-        print(domain, found)
+            count += 1
+        health.append({'domain':domain,'status':'ok' if count else 'empty','entries':count})
+        print(domain, count)
     except Exception as exc:
+        health.append({'domain':domain,'status':'error','entries':0})
         print(domain, str(exc))
 if not found:
     raise RuntimeError('No valid feed entries')
@@ -67,5 +74,15 @@ out = [v for d in sources for v in [x for x in news if x['source']==d][:50]]
 for item in out:
     item.setdefault('article_id', hashlib.sha256(item['url'].encode()).hexdigest()[:20])
     item.setdefault('summary', '')
+    item['lang'] = sources[item['source']]['lang']
+    item['kind'] = sources[item['source']]['kind']
 path.write_text(json.dumps(sorted(out,key=lambda v:-v['ts']), ensure_ascii=False, indent=2))
 
+
+
+pathlib.Path('news-status.json').write_text(json.dumps({'updated_at':int(time.time()),'sources':health},ensure_ascii=False,indent=2))
+base='https://technologyminute.github.io/'
+entries=[]
+for item in sorted(out,key=lambda v:-v['ts'])[:40]:
+    entries.append('<item><title>'+escape(item['title'])+'</title><link>'+base+'article.html?id='+item['article_id']+'</link><guid>'+base+'article.html?id='+item['article_id']+'</guid><pubDate>'+formatdate(item['ts'],usegmt=True)+'</pubDate><description>'+escape(item['source']+' — '+item.get('summary',''))+'</description></item>')
+pathlib.Path('feed.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Technology Minute</title><link>'+base+'</link><description>Technology news feed</description>'+''.join(entries)+'</channel></rss>')

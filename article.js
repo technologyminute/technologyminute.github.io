@@ -5,7 +5,7 @@ document.documentElement.dir=en?'ltr':'rtl';document.documentElement.lang=en?'en
 $('#brand').textContent=t('تقنية في دقيقة','Tech in a Minute');$('#back').textContent=t('العودة للأخبار','Back to news');$('#status').textContent=t('جارٍ تحميل الخبر…','Loading story…');$('#embed').textContent=t('عرض الخبر كاملاً هنا','View full source here');$('#original').textContent=t('المصدر الأصلي ↗','Original source ↗');$('#share').textContent=t('مشاركة','Share');$('#notice').textContent=t('المقتطف من موجز المصدر. بعض الناشرين يمنعون عرض صفحاتهم داخل المواقع الأخرى. إذا لم يظهر الخبر كاملاً، افتح المصدر الأصلي.','Excerpt from the source feed. Some publishers block embedding. If the full story does not load, open the original source.');
 const requested=new URLSearchParams(location.search).get('id');
 const matches=n=>n.article_id===requested||n.url===requested;
-const safe=n=>n&&typeof n.title==='string'&&/^https:\/\/(www\.)?(aitnews\.com|tech-wd\.com|techcrunch\.com|theverge\.com)\//.test(n.url);
+const safe=n=>n&&typeof n.title==='string'&&safeNewsUrl(n.url);
 async function load(){
  let n=null;
  try{n=(await loadContent('news.json')).find(matches)}catch{}
@@ -20,3 +20,4 @@ async function load(){
  try{let entries=await loadContent('editorial.json');{let item=entries[n.article_id];if(item&&Array.isArray(item.paragraphs)){for(let text of item.paragraphs){if(typeof text==='string'){let p=document.createElement('p');p.textContent=text;$('#editorial').append(p)}}}}}catch{}
 }
 load();
+
