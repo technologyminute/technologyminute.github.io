@@ -4,6 +4,12 @@ const $=s=>document.querySelector(s),account=$('#account'),dialog=$('#login'),ms
 const t=(ar,en)=>document.documentElement.lang==='en'?en:ar;
 let client=null,user=null,providers={},state='loading';
 let initializing;
+const signInRequest=new URLSearchParams(location.search);
+const requestedArticle=signInRequest.get('article');
+const validArticle=id=>typeof id==='string'&&/^[a-f0-9]{20}$/.test(id);
+const returnKey='minute-auth-return-article';
+function rememberReturn(){try{if(validArticle(requestedArticle))sessionStorage.setItem(returnKey,requestedArticle);else sessionStorage.removeItem(returnKey)}catch{}}
+function returnToArticle(){if(!user)return;try{let id=sessionStorage.getItem(returnKey);sessionStorage.removeItem(returnKey);if(validArticle(id))location.replace('article.html?id='+id)}catch{}}
 const enabled=provider=>state==='ready'&&!!client&&providers[provider]===true;
 function setAccount(){
   account.removeAttribute('data-en');account.removeAttribute('data-ar');
@@ -27,11 +33,11 @@ async function initialize(){
    providers=settings.external||{};
    if(!client){
     client=await getClient();
-    client.auth.onAuthStateChange((_event,session)=>{user=session?.user||null;setAccount()});
+    client.auth.onAuthStateChange((_event,session)=>{user=session?.user||null;setAccount();if(user)setTimeout(returnToArticle,0)});
     const {data,error}=await client.auth.getUser();
     if(!error)user=data?.user||null;
    }
-   state='ready';
+   state='ready';returnToArticle();
   }catch{state='error';providers={}}
   finally{initializing=null;setAccount()}
  })();
@@ -40,7 +46,7 @@ async function initialize(){
 account.onclick=()=>{setAccount();dialog.showModal();if(!user)initialize()};
 async function signIn(provider){
  if(!enabled(provider))return;
- msg.textContent=t('جارٍ الاتصال بالمزود…','Connecting…');
+ rememberReturn();msg.textContent=t('جارٍ الاتصال بالمزود…','Connecting…');
  try{
   const {error}=await client.auth.signInWithOAuth({provider,options:{redirectTo:callback}});
   if(error)throw error;
@@ -48,5 +54,5 @@ async function signIn(provider){
 }
 $('#google').onclick=()=>signIn('google');$('#facebook').onclick=()=>signIn('facebook');
 $('#signout').onclick=async()=>{if(!client)return;try{const {error}=await client.auth.signOut();if(error)throw error;user=null;setAccount()}catch{msg.textContent=t('تعذّر تسجيل الخروج','Could not sign out')}};
-window.minuteAccount={refreshLabel:setAccount};setAccount();initialize();
+window.minuteAccount={refreshLabel:setAccount};setAccount();initialize();if(signInRequest.get('signin')==='1')dialog.showModal();
 

@@ -2,7 +2,7 @@ name: Verify Technology Minute
 on:
   push:
     branches: [main]
-    paths: ['*.js', '*.html', '*.py', '*.json', 'tests/**', '.github/workflows/verify-site.yml']
+    paths: ['*.js', '*.css', '*.webmanifest', '*.html', '*.py', '*.json', 'tests/**', '.github/workflows/verify-site.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,6 +16,18 @@ jobs:
         with:
           node-version: '22'
       - run: |
-          for script in app.js article.js community.js auth.js ads.js sw.js; do node --check "$script"; done
+          for script in app.js article.js community.js auth.js ads.js data.js sw.js; do node --check "$script"; done
+          node --test tests/test_public_data.cjs
           python -m unittest discover -s tests
           python -m py_compile news.py manage_ads.py
+  browser-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts playwright@1.62.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser-smoke.cjs

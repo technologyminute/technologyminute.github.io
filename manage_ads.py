@@ -20,7 +20,7 @@ def edit(ads, inputs):
         if not old:raise ValueError("Ad not found")
         old["enabled"]=op=="resume"
         return ads
-    if op!="upsert":raise ValueError("Unknown operation")
+    if op not in ("upsert","validate"):raise ValueError("Unknown operation")
     title=inputs.get("TITLE","").strip()
     sponsor=inputs.get("SPONSOR","").strip()
     desc=inputs.get("DESCRIPTION","").strip()
@@ -40,5 +40,8 @@ def edit(ads, inputs):
 if __name__=="__main__":
     ads=json.loads(PATH.read_text(encoding="utf-8"))
     updated=edit(ads,os.environ)
-    PATH.write_text(json.dumps(updated,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print("Catalog updated; entries:",len(updated))
+    if os.environ.get("OPERATION")=="validate":
+        print("Validation passed: no changes saved")
+    else:
+        PATH.write_text(json.dumps(updated,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        print("Catalog updated; entries:",len(updated))

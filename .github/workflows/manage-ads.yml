@@ -3,10 +3,10 @@ on:
   workflow_dispatch:
     inputs:
       operation:
-        description: إضافة/تعديل، إيقاف، استئناف أو حذف
+        description: تحقق دون نشر، إضافة/تعديل، إيقاف، استئناف أو حذف
         required: true
         type: choice
-        options: [upsert, pause, resume, delete]
+        options: [validate, upsert, pause, resume, delete]
       ad_id:
         description: معرف ثابت مثل sponsor-01
         required: true
@@ -60,6 +60,7 @@ jobs:
           END_DATE: ${{ inputs.end_date }}
         run: python manage_ads.py
       - name: Save public creatives only
+        if: inputs.operation != 'validate'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
