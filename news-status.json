@@ -1,1 +1,45 @@
-{"updated_at": null, "sources": []}
+{
+  "updated_at": 1797673028,
+  "sources": [
+    {
+      "domain": "aitnews.com",
+      "status": "ok",
+      "entries": 10
+    },
+    {
+      "domain": "tech-wd.com",
+      "status": "ok",
+      "entries": 12
+    },
+    {
+      "domain": "techcrunch.com",
+      "status": "ok",
+      "entries": 12
+    },
+    {
+      "domain": "theverge.com",
+      "status": "ok",
+      "entries": 10
+    },
+    {
+      "domain": "openai.com",
+      "status": "ok",
+      "entries": 12
+    },
+    {
+      "domain": "blog.google",
+      "status": "error",
+      "entries": 0
+    },
+    {
+      "domain": "arstechnica.com",
+      "status": "ok",
+      "entries": 12
+    },
+    {
+      "domain": "blogs.microsoft.com",
+      "status": "error",
+      "entries": 0
+    }
+  ]
+}

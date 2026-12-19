@@ -40,12 +40,32 @@
     "kind": "media"
   },
   {
+    "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+    "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+    "source": "arstechnica.com",
+    "ts": 1797636182,
+    "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+    "article_id": "5a4aabd9d1c060c314d8",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
     "title": "ChatGPT’s Skydive voice control is now on Windows",
     "source": "theverge.com",
     "ts": 1797635048,
     "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for…",
     "article_id": "a6e5a764e5dc6f4a235d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+    "source": "arstechnica.com",
+    "ts": 1797634508,
+    "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+    "article_id": "a24cd2b82a0086e6cd40",
     "lang": "en",
     "kind": "media"
   },
@@ -80,6 +100,36 @@
     "kind": "media"
   },
   {
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "source": "arstechnica.com",
+    "ts": 1797631171,
+    "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+    "article_id": "fe4cbae8cf994029532b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+    "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+    "source": "arstechnica.com",
+    "ts": 1797628004,
+    "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+    "article_id": "2e4fa935b2851ec2a123",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+    "title": "State Department takes systems offline amid cybersecurity investigation",
+    "source": "arstechnica.com",
+    "ts": 1797626939,
+    "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+    "article_id": "712927d025db74dd1f1b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
     "source": "techcrunch.com",
@@ -100,12 +150,32 @@
     "kind": "media"
   },
   {
+    "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+    "title": "Foxfire is the key to this wooden necklace's green glow",
+    "source": "arstechnica.com",
+    "ts": 1797622803,
+    "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+    "article_id": "a61e93944664ea591fad",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
     "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
     "source": "techcrunch.com",
     "ts": 1797622150,
     "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in…",
     "article_id": "badbccc828437647c400",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+    "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+    "source": "arstechnica.com",
+    "ts": 1797619314,
+    "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+    "article_id": "8938ba185c47231cdbdd",
     "lang": "en",
     "kind": "media"
   },
@@ -120,12 +190,62 @@
     "kind": "media"
   },
   {
+    "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+    "source": "arstechnica.com",
+    "ts": 1797616772,
+    "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+    "article_id": "7006916e2d14286c238a",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+    "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+    "source": "arstechnica.com",
+    "ts": 1797615932,
+    "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+    "article_id": "0b36b43c7ba8af461b73",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+    "source": "arstechnica.com",
+    "ts": 1797614632,
+    "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+    "article_id": "1afaa5f070ef643bd410",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
     "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
     "source": "techcrunch.com",
     "ts": 1797613455,
     "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
     "article_id": "12f0df82160800b3acf6",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+    "source": "arstechnica.com",
+    "ts": 1797613222,
+    "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+    "article_id": "fac4abea06e12d06f2c6",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+    "title": "Edible \"battery noodles\" used to power implants",
+    "source": "arstechnica.com",
+    "ts": 1797613217,
+    "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+    "article_id": "6ccbd78e87bbc27d93b7",
     "lang": "en",
     "kind": "media"
   },
@@ -180,6 +300,36 @@
     "kind": "media"
   },
   {
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "source": "openai.com",
+    "ts": 1797593400,
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "article_id": "88f5bfc0a828ea1a25fb",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "source": "openai.com",
+    "ts": 1797580800,
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "article_id": "88243b2551bd3a7bd598",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "source": "openai.com",
+    "ts": 1797580800,
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "article_id": "59a3bc9939b05d6be576",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "title": "Thinking Machines launches its real-time AI model in limited preview",
     "source": "techcrunch.com",
@@ -200,6 +350,46 @@
     "kind": "media"
   },
   {
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "source": "openai.com",
+    "ts": 1797552000,
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "article_id": "5bd559d3620895a8d14f",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "source": "openai.com",
+    "ts": 1797552000,
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "article_id": "cafa28babd98a68fd2cb",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "title": "Market beyond your means",
+    "source": "openai.com",
+    "ts": 1797552000,
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "article_id": "d83a856607b58afde171",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "title": "From better models to faster inference with Etched",
+    "source": "openai.com",
+    "ts": 1797552000,
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance…",
+    "article_id": "30bc467cf00aa22895aa",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
     "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
     "source": "techcrunch.com",
@@ -218,6 +408,16 @@
     "article_id": "68a4127689e19081c6a4",
     "lang": "en",
     "kind": "media"
+  },
+  {
+    "url": "https://openai.com/index/global-post-election-report",
+    "title": "Global post-election report",
+    "source": "openai.com",
+    "ts": 1797526800,
+    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "article_id": "87588e29dd0215bb9508",
+    "lang": "en",
+    "kind": "official"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a7%d8%b3%d8%aa%d8%a8%d8%b9%d8%a7%d8%af-snapdragon-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-s28-%d9%81%d9%8a-2028/",
@@ -360,6 +560,16 @@
     "kind": "media"
   },
   {
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "source": "openai.com",
+    "ts": 1797465600,
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "article_id": "a9e79e8ade0e86345d99",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
     "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-redmi-pad-3-%d8%b4%d8%a7%d8%b4%d8%a9-11-%d8%a8%d9%88%d8%b5%d8%a9-2-5k-%d9%88%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a/",
     "title": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
     "source": "tech-wd.com",
@@ -398,6 +608,36 @@
     "article_id": "e845e8dfc17cc63860a7",
     "lang": "ar",
     "kind": "media"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "source": "openai.com",
+    "ts": 1797379200,
+    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "article_id": "b9e09e746230010f2793",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "source": "openai.com",
+    "ts": 1797379200,
+    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "article_id": "620dd4cd8a62a45fc010",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "Dynamic Weird Machine Programming",
+    "source": "openai.com",
+    "ts": 1797357600,
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "article_id": "e86aae62215a24bc76a7",
+    "lang": "en",
+    "kind": "official"
   },
   {
     "url": "https://www.tech-wd.com/wd/2026/12/15/google-gemini-%d9%8a%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d9%8a-%d9%84%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%87%d8%a7/",
