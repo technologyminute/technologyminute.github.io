@@ -1,0 +1,104 @@
+const $=s=>document.querySelector(s);
+function get(k,f){try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}}
+function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{toast(t('الحفظ غير متاح','Storage unavailable'))}}
+let en=get('en',false),dark=get('dark',true),saved=get('saved',[]),tab='videos',cat='all',news=get('news',[]),videos=[],notify=get('notify',false);
+const t=(a,b)=>en?b:a;
+const sections={videos:['الفيديوهات','Videos'],news:['الأخبار','News'],ai:['أدوات الذكاء','AI tools'],prompts:['أوامر جاهزة','Prompts'],tips:['نصائح','Tips'],learn:['التعلّم','Learn'],saved:['المفضلة','Saved']};
+const labels={all:['الكل','All'],phone:['الهاتف','Phone'],photo:['الصور','Photos'],security:['الأمان','Security'],apps:['التطبيقات','Apps'],tech:['تقنية','Tech'],ml:['ذكاء اصطناعي','AI']};
+const icons={
+phone:'M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M10 5h4m-3 14h2',
+photo:'M3 5h18v14H3zM3 16l6-6 5 5 3-3 4 4M16 8h.1',
+security:'M12 2l9 4v6q-1 7-9 10-8-3-9-10V6zM8 12l3 3 5-6',
+apps:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z'};
+const data={
+ai:[
+['ChatGPT','https://chatgpt.com/','للكتابة وتحليل الملفات والبرمجة','Writing, file analysis and coding'],
+['Gemini','https://gemini.google.com/','للبحث وفهم الصور','Research and image understanding'],
+['Claude','https://claude.ai/','لقراءة المستندات وتحرير النصوص','Review documents and edit drafts'],
+['Adobe Firefly','https://firefly.adobe.com/','لإنشاء الصور وتحريرها','Generate and edit images'],
+['Runway','https://runwayml.com/','لإنشاء مقاطع الفيديو','Create video clips'],
+['NotebookLM','https://notebooklm.google.com/','للدراسة من مصادرك','Study with your sources']],
+learn:[
+['Microsoft Learn','https://learn.microsoft.com/training/','مسارات مجانية في الحوسبة السحابية والذكاء الاصطناعي','Free cloud and AI training'],
+['Cisco Skills for All','https://skillsforall.com/','دورات الشبكات والأمن السيبراني','Networking and cybersecurity courses'],
+['freeCodeCamp','https://www.freecodecamp.org/learn/','تعلّم البرمجة وأنجز مشاريع لشهادات مجانية','Build projects for free programming certificates'],
+['IBM SkillsBuild','https://skillsbuild.org/','مهارات رقمية وشارات تعليمية','Digital skills and learning badges']],
+tips:[
+['Android','','لإيقاف إشعارات تطبيق واحد، اضغط مطوّلًا على إشعاره، ثم اختر إعدادات الإشعارات وحدّد الفئات التي تريدها.','Hold a notification, open notification settings and choose the categories you want.'],
+['iPhone','','لمراجعة المساحة، افتح الإعدادات ← عام ← مساحة تخزين iPhone. راجع أكبر التطبيقات قبل حذف أي ملف.','Open Settings → General → iPhone Storage. Review large apps before deleting files.'],
+['Windows','','اضغط Windows + Shift + S وحدد الجزء المطلوب من الشاشة، ثم الصقه باستخدام Ctrl + V.','Press Windows + Shift + S, select an area and paste it with Ctrl + V.']],
+prompts:[
+['01','','اشرح لي [الموضوع] بمثال من الحياة اليومية، ثم اسألني ثلاثة أسئلة وانتظر إجابتي قبل التصحيح.','Explain [topic] with an everyday example. Ask three questions and wait for my answers before giving feedback.'],
+['02','','حوّل [النص] إلى رسالة عمل موجزة. حافظ على الأرقام والأسماء واختم بطلب واضح.','Turn [text] into a short business email. Keep numbers and names intact and end with a clear request.'],
+['03','','اكتب سيناريو فيديو مدته دقيقة عن [المشكلة]. ابدأ بسؤال واعرض ثلاث خطوات مع وصف اللقطة لكل خطوة.','Write a one-minute video script about [problem]. Start with a question and show three steps with a shot description for each.']]
+};
+const el=(tag,str,cls)=>{let n=document.createElement(tag);if(str)n.textContent=str;if(cls)n.className=cls;return n};
+function btn(label,action,active){let b=el('button',label,active?'active':'');b.onclick=action;return b}
+function link(str,url,cls){let a=el('a',str,cls);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
+function toast(msg){$('#toast').textContent=msg;$('#toast').hidden=false;clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('#toast').hidden=true,2600)}
+async function copy(s){try{await navigator.clipboard.writeText(s);toast(t('تم النسخ','Copied'))}catch{prompt(t('انسخ النص','Copy text'),s)}}
+function catalog(){
+ let list=videos.map(v=>({...v,title:t(v.ar,v.en),type:'videos',id:v.url}));
+ for(const [type,entries] of Object.entries(data))entries.forEach(([title,url,a,b])=>list.push({title,url,desc:t(a,b),ar:a,en:b,type,id:type+title}));
+ return list.concat(news.map(n=>({...n,type:'news',id:n.url,category:/الذكاء الاصطناعي|ذكاء اصطناعي|OpenAI|GPT|Gemini|Claude|\bAI\b|Anthropic/i.test(n.title)?'ml':'tech'})))
+}
+function card(v){
+ let node=el('article');
+ if(v.type==='videos'){
+ let a=link('',v.url,'cover');a.setAttribute('aria-label',v.title);a.style.setProperty('--h',({phone:216,security:170,photo:270,apps:193})[v.category]);
+ a.innerHTML='<svg viewBox="0 0 24 24"><path d="'+icons[v.category]+'"/></svg>';node.append(a)
+ }
+ let tag=el('span',v.source||t(...(labels[v.category]||sections[v.type])),'tag');
+ let h=el('h3');h.dir='auto';h.append(v.url?link(v.title,v.url):v.title);
+ node.append(tag,h);
+ if(v.desc)node.append(el('p',v.desc));
+ if(v.ts)node.append(el('time',new Date(v.ts*1000).toLocaleString(en?'en-GB':'ar-QA',{dateStyle:'medium',timeStyle:'short'})));
+ let row=el('div','','row'),has=saved.some(s=>s.id===v.id);
+ row.append(btn(has?t('★ محفوظ','★ Saved'):t('☆ حفظ','☆ Save'),()=>{saved=has?saved.filter(s=>s.id!==v.id):[v,...saved];put('saved',saved);render()}));
+ if(v.url)row.append(link(v.type==='videos'?t('شاهد الفيديو ↗','Watch ↗'):t('فتح ↗','Open ↗'),v.url));
+ if(v.type==='prompts')row.append(btn(t('نسخ','Copy'),()=>copy(v.desc)));
+ node.append(row);return node
+}
+function select(key){tab=key;cat='all';$('#q').value='';render()}
+function render(){
+ document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.documentElement.classList.toggle('light',!dark);
+ document.querySelectorAll('[data-en]').forEach(n=>{n.dataset.ar??=n.textContent;n.textContent=t(n.dataset.ar,n.dataset.en)});
+ $('#lang').textContent=t('EN','عربي');$('#theme').textContent=dark?'☀':'☾';$('#q').placeholder=t('ابحث في كل الأقسام…','Search all sections…');
+ let q=$('#q').value.trim().toLowerCase(),all=catalog();
+ $('nav').replaceChildren(...Object.entries(sections).map(([k,n])=>btn(t(...n),()=>select(k),!q&&tab===k)));
+ $('h2').textContent=q?t('نتائج البحث','Results'):t(...sections[tab]);
+ let cats=q?[]:tab==='videos'?['all','phone','photo','security','apps']:tab==='news'?['all','tech','ml']:[];
+ $('#filters').replaceChildren(...cats.map(k=>btn(t(...labels[k]),()=>{cat=k;render()},cat===k)));
+ let arr=q?all.filter(v=>[v.title,v.ar,v.en,v.source,...(labels[v.category]||[]),...sections[v.type]].join(' ').toLowerCase().includes(q)):tab==='saved'?saved.map(v=>all.find(x=>x.id===v.id)||v):all.filter(v=>v.type===tab&&(cat==='all'||v.category===cat));
+ $('#alerts').hidden=!!q||tab!=='news';$('#alerts').textContent=notify?t('إيقاف التنبيهات','Mute alerts'):t('تنبيه أثناء التصفح','Alerts while open');
+ $('#status').textContent=arr.length?'':!q&&tab==='saved'?t('اضغط على ☆ حفظ لإضافة محتوى هنا.','Use ☆ Save to collect items here.'):t('لا توجد نتائج','No results');
+ if(!q&&tab==='news'&&!news.length){
+ $('#status').textContent=t('العناوين غير متاحة حاليًا. تصفّح المصادر مباشرةً ','Headlines unavailable. Visit sources directly ');
+ for(let d of ['aitnews.com','techcrunch.com'])$('#status').append(link(d+' ↗ ','https://'+d))
+ }
+ $('#grid').replaceChildren(...arr.map(card))
+}
+async function refresh(){
+ try{
+ let r=await fetch('https://raw.githubusercontent.com/technologyminute/technologyminute.github.io/main/news.json',{cache:'no-store',signal:AbortSignal.timeout(12000)});
+ if(!r.ok)throw Error();
+ let items=(await r.json()).filter(x=>/^https:\/\/(www\.)?(aitnews\.com|tech-wd\.com|techcrunch\.com|theverge\.com)\//.test(x.url));
+ if(!items.length)return;
+ if(notify&&news.length&&items[0].ts>news[0].ts){
+ toast(items[0].title);
+ if('Notification'in window&&Notification.permission==='granted'&&navigator.serviceWorker)navigator.serviceWorker.ready.then(reg=>reg.showNotification(items[0].source,{body:items[0].title,icon:'logo.png'}))
+ }
+ news=items;put('news',news);render()
+ }catch{if(!news.length)try{news=await (await fetch('news.json')).json();render()}catch{}}
+}
+$('#alerts').onclick=async()=>{notify=!notify;put('notify',notify);render();if(notify&&'Notification'in window&&Notification.permission==='default')await Notification.requestPermission()};
+$('#q').oninput=render;
+$('#lang').onclick=()=>{en=!en;put('en',en);render()};
+$('#theme').onclick=()=>{dark=!dark;put('dark',dark);render()};
+$('#share').onclick=async()=>{try{await navigator.share({title:document.title,url:location.href})}catch(e){if(e.name!=='AbortError')copy(location.href)}};
+$('#privacy').onclick=()=>{$('dialog p').textContent=t('تقنية في دقيقة موقع تعليمي. تُحفظ المفضلة والتفضيلات وآخر الأخبار في متصفحك. تُجلب العناوين من GitHub وتفتح الروابط مواقع خارجية تخضع لسياساتها. التنبيهات تعمل أثناء فتح الموقع.','Tech in a Minute is an educational site. Preferences, saved items and headlines stay in this browser. Headlines load from GitHub. External links have their own policies. Alerts work while the site is open.');$('dialog').showModal()};
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();$('#install').hidden=false;$('#install').onclick=()=>{e.prompt();$('#install').hidden=true}});
+if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js');
+render();
+fetch('videos.json').then(r=>r.json()).then(v=>{videos=v;render()}).catch(()=>$('#status').textContent=t('تعذر تحميل الفيديوهات','Could not load videos'));
+refresh();setInterval(refresh,1800000);
