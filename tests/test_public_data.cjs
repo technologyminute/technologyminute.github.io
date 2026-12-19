@@ -13,7 +13,7 @@ test('new raw public content is cached and available offline, paths allowlisted'
  assert.equal(result[0].title,'fresh');
  context.navigator.onLine=false;
  assert.equal((await context.window.minuteData.load('news.json'))[0].title,'fresh');
- assert.equal(count,1);
+ assert.equal(count,1);assert.equal(context.window.minuteData.isCached('news.json'),true);
  await assert.rejects(context.window.minuteData.load('auth-config.js'));
  await assert.rejects(context.window.minuteData.load('ads.json'));
 });

@@ -1,6 +1,7 @@
 /* Cached public content only; never cache member data or adverts. */
 (() => {
   const cacheName = 'minute-data-v1';
+  const cachedPaths = new Set();
   const paths = /^(news\.json|news-status\.json|videos\.json|sources\.json|editorial\.json|archive-index\.json|archive\/\d{4}-\d{2}\.json)$/;
   const raw = 'https://raw.githubusercontent.com/technologyminute/technologyminute.github.io/main/';
   const valid = (path, value) => ['news.json','videos.json','sources.json'].includes(path) || path.startsWith('archive/') ? Array.isArray(value) : !!value && typeof value === 'object' && !Array.isArray(value);
@@ -22,12 +23,12 @@
       return value;
     }
     if (navigator.onLine !== false) {
-      try { return await network(raw + path); } catch {}
+      try { const value=await network(raw + path); cachedPaths.delete(path); return value; } catch {}
     }
     const previous = await saved();
-    if (previous !== undefined) return previous;
-    try { return await network(key); } catch {}
+    if (previous !== undefined) { cachedPaths.add(path); return previous; }
+    try { const value=await network(key); cachedPaths.delete(path); return value; } catch {}
     throw Error('Public content unavailable');
   }
-  window.minuteData = { load };
+  window.minuteData = { load, isCached:path=>cachedPaths.has(path) };
 })();
