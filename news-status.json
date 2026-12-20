@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797745192,
+  "updated_at": 1797747098,
   "sources": [
     {
       "domain": "aitnews.com",
@@ -8,8 +8,8 @@
     },
     {
       "domain": "tech-wd.com",
-      "status": "ok",
-      "entries": 12
+      "status": "error",
+      "entries": 0
     },
     {
       "domain": "techcrunch.com",
