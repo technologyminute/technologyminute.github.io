@@ -1,5 +1,55 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "source": "bleepingcomputer.com",
+    "ts": 1797868881,
+    "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+    "article_id": "70e7cc9552d3c1ac57bd",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+    "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+    "source": "arstechnica.com",
+    "ts": 1797868833,
+    "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+    "article_id": "103d175ecc33b4d177b9",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+    "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+    "source": "theverge.com",
+    "ts": 1797867926,
+    "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to…",
+    "article_id": "0f09c722e1f112c86f39",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+    "title": "The AirPods Max 2 are still down to their lowest price",
+    "source": "theverge.com",
+    "ts": 1797867744,
+    "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in…",
+    "article_id": "9563db2297d84edd732e",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+    "title": "Coinbase data breach exposes customer KYC verification information",
+    "source": "bleepingcomputer.com",
+    "ts": 1797866815,
+    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know…",
+    "article_id": "5a3717a4d30f89e08ca3",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
     "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
     "source": "theverge.com",
