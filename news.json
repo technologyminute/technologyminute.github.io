@@ -1,5 +1,55 @@
 [
   {
+    "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d8%aa%d9%82%d8%a7%d8%b7-%d9%85%d8%b9%d8%b2%d8%b2-%d8%a7%d9%84%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/",
+    "title": "سبيس إكس تلتقط معزّز «سوبر هيفي» من الجيل الثالث للمرة الأولى",
+    "source": "aitnews.com",
+    "ts": 1797894356,
+    "summary": "التقطت سبيس إكس معزّز «سوبر هيفي» من الجيل الثالث لأول مرة، وأكملت «ستارشيب» نشر 24 قمرًا لشبكة «ستارلينك» واجتازت أول فحص في المدار. نُشر المقال…",
+    "article_id": "dde46328c14c03d18535",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/22/%d8%a5%d8%aa%d8%a7%d8%ad%d8%a9-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a7%d9%84%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a/",
+    "title": "OpenAI تتيح نموذج GPT-6.2 Cyber لمؤسسات مختارة بموافقة خاصة",
+    "source": "aitnews.com",
+    "ts": 1797894294,
+    "summary": "تشترط OpenAI موافقة إضافية لاستخدام GPT-6.2 Cyber حتى للمؤسسات المنضمّة إلى برنامجها الأمني. وتقول إن النموذج يستطيع اختبار الإصلاحات دون الحاجة إلى الشيفرة المصدرية. نُشر…",
+    "article_id": "fc00a3f37aa7559c58a6",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%88%d9%82%d9%8a%d9%88%d8%af-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
+    "title": "الكونغرس يقرّ قيودًا على تصدير رقاقات الذكاء الاصطناعي واستخدامها عبر السحابة",
+    "source": "aitnews.com",
+    "ts": 1797894216,
+    "summary": "وافق مجلس النواب الأمريكي بأغلبية 331 صوتًا مقابل صفر على مشروع يقيّد شحنات الرقاقات إلى الصين ويمتد إلى استخدام قدراتها عبر السحابة. وينتظر المشروع توقيع…",
+    "article_id": "381c09df239b30a4ceb0",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "source": "bleepingcomputer.com",
+    "ts": 1797894016,
+    "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+    "article_id": "c5e761caf55380e212b8",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+    "title": "Congress approves warrantless surveillance — but swears change is coming",
+    "source": "theverge.com",
+    "ts": 1797892910,
+    "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying…",
+    "article_id": "8e9a121d2cb8f843fad9",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
     "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
     "source": "arstechnica.com",
@@ -11,7 +61,7 @@
   },
   {
     "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
     "source": "techcrunch.com",
     "ts": 1797890148,
     "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in…",
@@ -124,7 +174,7 @@
     "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
     "source": "techcrunch.com",
     "ts": 1797888669,
-    "summary": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which…",
+    "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in…",
     "article_id": "4b23715598a5dd837cb3",
     "lang": "en",
     "kind": "media"
@@ -171,7 +221,7 @@
   },
   {
     "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-    "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
     "source": "bleepingcomputer.com",
     "ts": 1797886975,
     "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and…",
@@ -384,7 +434,7 @@
     "title": "Earendil releases Pi Roam, an open source agentic operating system",
     "source": "techcrunch.com",
     "ts": 1797872400,
-    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
     "article_id": "8523379bf222734e630c",
     "lang": "en",
     "kind": "media"
