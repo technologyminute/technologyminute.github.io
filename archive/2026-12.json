@@ -1,5 +1,75 @@
 [
   {
+    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "source": "theverge.com",
+    "ts": 1797866378,
+    "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other…",
+    "article_id": "50cb8b93fdd07ac47096",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+    "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+    "source": "arstechnica.com",
+    "ts": 1797866350,
+    "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
+    "article_id": "fb3ed392f9ffda6902e4",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+    "source": "bleepingcomputer.com",
+    "ts": 1797865271,
+    "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials…",
+    "article_id": "656b04257dac10fd5b0d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+    "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+    "source": "techcrunch.com",
+    "ts": 1797865000,
+    "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+    "article_id": "03963270d9a83bc98c71",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "source": "techcrunch.com",
+    "ts": 1797864756,
+    "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+    "article_id": "2284c5388eab7a5b64d2",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+    "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+    "source": "arstechnica.com",
+    "ts": 1797864067,
+    "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
+    "article_id": "5d5b229ad01fe96a3027",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+    "source": "techcrunch.com",
+    "ts": 1797863650,
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "article_id": "5a897c624745392118bd",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%82%d9%85%d8%a9-aifod-%d8%a8%d9%86%d9%8a%d8%b1%d9%88%d8%a8%d9%8a/",
     "title": "وزراء ومسؤولون من أفريقيا والجنوب العالمي يناقشون فرص استثمار الذكاء الاصطناعي في قمة AIFOD بنيروبي",
     "source": "tech-wd.com",
