@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+    "source": "arstechnica.com",
+    "ts": 1797854451,
+    "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+    "article_id": "d38cc4fdf18feafc4e4f",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+    "title": "We’re getting a Halo movie and Warcraft TV series",
+    "source": "theverge.com",
+    "ts": 1797854039,
+    "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership…",
+    "article_id": "e5f8765ed684959f46e5",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "title": "European railway operator Eurostar discloses data breach",
+    "source": "bleepingcomputer.com",
+    "ts": 1797853082,
+    "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number…",
+    "article_id": "bc5697cd3cf6469ea80d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://aitnews.com/2026/12/21/%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%8a%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b7%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%b7%d8%a7%d8%a6%d8%b1%d8%a7%d8%aa/",
     "title": "أبوظبي تستعد لإطلاق خدمة نقل العينات الطبية بالطائرات المسيّرة في 2027",
     "source": "aitnews.com",
@@ -486,6 +516,16 @@
     "ts": 1797641116,
     "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto…",
     "article_id": "b17f2fbfd07a386d2c3c",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "title": "When we look at AI all we see is ourselves",
+    "source": "theverge.com",
+    "ts": 1797640986,
+    "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal…",
+    "article_id": "07551904032323b22f38",
     "lang": "en",
     "kind": "media"
   },
