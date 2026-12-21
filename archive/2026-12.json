@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+    "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+    "source": "arstechnica.com",
+    "ts": 1797880278,
+    "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+    "article_id": "3949b015f5d0fba34502",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+    "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+    "source": "arstechnica.com",
+    "ts": 1797880084,
+    "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
+    "article_id": "ca91afae2c586c19c11d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+    "source": "bleepingcomputer.com",
+    "ts": 1797879779,
+    "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+    "article_id": "64d0ad083c16361eb640",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "source": "theverge.com",
+    "ts": 1797878537,
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding…",
+    "article_id": "48563e6cfd429872f555",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
     "title": "Another AI employee leaves Google over frontier pacing concerns",
     "source": "techcrunch.com",
@@ -121,7 +161,7 @@
   },
   {
     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-    "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
     "source": "techcrunch.com",
     "ts": 1797872400,
     "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
@@ -206,6 +246,16 @@
     "ts": 1797866815,
     "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know…",
     "article_id": "5a3717a4d30f89e08ca3",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+    "source": "bleepingcomputer.com",
+    "ts": 1797866815,
+    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know…",
+    "article_id": "caa805b824a98fa821f8",
     "lang": "en",
     "kind": "media"
   },
