@@ -1,5 +1,125 @@
 [
   {
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "source": "techcrunch.com",
+    "ts": 1797876817,
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety…",
+    "article_id": "d750636f42c297e10119",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "source": "techcrunch.com",
+    "ts": 1797876335,
+    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "article_id": "81af4077ca019f918755",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/21/%d8%af%d8%b9%d9%85-%d8%a3%d9%88%d8%a7%d9%85%d8%b1-chatgpt-%d8%a7%d9%84%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%82%d8%a7%d8%af%d9%85-%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86/",
+    "title": "دعم أوامر ChatGPT الصوتية قادم لهواتف سامسونج جالاكسي… متى يصل؟",
+    "source": "tech-wd.com",
+    "ts": 1797876281,
+    "summary": "يبدو أن مستخدمي هواتف سامسونج جالكسي على موعد قريب مع ميزة تتيح لهم تشغيل ChatGPT عبر أمر صوتي بسيط: “Hey ChatGPT”. ووفقًا لتسريبات ظهرت في…",
+    "article_id": "fef068685597a6d1a652",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%85%d8%b9%d8%a7%d9%84%d8%ac-snapdragon-8-elite-extreme-gen-7-%d9%82%d8%af-%d9%8a%d8%ae%d9%8a%d8%a8-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a%d9%86/",
+    "title": "معالج Snapdragon 8 Elite Extreme Gen 7 قد يخيب توقعات المستخدمين في أداء الذاكرة",
+    "source": "tech-wd.com",
+    "ts": 1797876047,
+    "summary": "أشارت مصادر تقنية إلى أن معالج كوالكوم الرائد القادم، والذي يُتوقع أن يحمل اسم Snapdragon 8 Elite Extreme Gen 7، قد يصدر دون ترقية منتظرة…",
+    "article_id": "280297380912d4d07650",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+    "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+    "source": "theverge.com",
+    "ts": 1797875849,
+    "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite…",
+    "article_id": "0c0730cd14b6c1c4aba5",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b7%d8%b1%d8%ad-mate-x8-collectors-edition-%d8%a8%d8%b3%d8%b9%d8%a9-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-2-%d8%aa%d9%8a%d8%b1%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa/",
+    "title": "هواوي تطرح Mate X8 Collector’s Edition بسعة تخزين 2 تيرابايت في الصين",
+    "source": "tech-wd.com",
+    "ts": 1797875626,
+    "summary": "هواوي تطرح Mate X8 Collector’s Edition بذاكرة تخزين 2 تيرابايت ومعالج Kirin 9050 Pro، ليكون الأعلى مواصفات ضمن هواتفها القابلة للطي. التدوينة هواوي تطرح Mate…",
+    "article_id": "6a47e14dafd2aa0b4a52",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d9%8f%d8%ae%d8%b7%d8%b7-%d9%84%d8%a5%d8%b7%d9%84%d8%a7%d9%82-pura-100-air-%d8%a8%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d9%81%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d9%86%d8%ad/",
+    "title": "هواوي تُخطط لإطلاق Pura 100 Air بتصميم فائق النحافة في 2027",
+    "source": "tech-wd.com",
+    "ts": 1797875385,
+    "summary": "تسريبات تشير إلى استعداد هواوي لإطلاق Pura 100 Air بتصميم نحيف ومزايا كاميرا متطورة ضمن سلسلة الهواتف الرائدة في 2027. التدوينة هواوي تُخطط لإطلاق Pura…",
+    "article_id": "7a9ec22657af12cbf119",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "source": "techcrunch.com",
+    "ts": 1797874949,
+    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "article_id": "44145d9c26ab8ecac83f",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+    "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+    "source": "theverge.com",
+    "ts": 1797873736,
+    "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is…",
+    "article_id": "d451c32c28c12e602a5c",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%87%d9%88%d9%86%d8%b1-%d8%aa%d8%b9%d9%84%d9%86-%d9%82%d8%b1%d8%a8-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-x10-note-%d8%a7%d9%84%d9%84%d9%88%d8%ad%d9%8a-%d9%85%d8%b9-%d8%aa%d8%ad%d8%b3%d9%8a%d9%86%d8%a7/",
+    "title": "هونر تعلن قرب إطلاق X10 Note اللوحي مع تحسينات لكبار السن",
+    "source": "tech-wd.com",
+    "ts": 1797873193,
+    "summary": "هونر تؤكد أن جهاز X10 Note اللوحي سيصل مع نمط استخدام بسيط ومزايا صوتية وبصرية تسهّل التفاعل اليومي خاصة لكبار السن. التدوينة هونر تعلن قرب…",
+    "article_id": "c704be75ef01caf41fd3",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%87%d9%88%d8%a7%d9%88%d9%8a-mate-x8-%d9%8a%d8%af%d8%b9%d9%85-%d8%b9%d8%af%d8%b3%d8%a9-z10-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d8%aa%d8%b5%d9%88%d9%8a/",
+    "title": "هواوي Mate X8 يدعم عدسة Z10 الجديدة لتجربة تصوير فائقة",
+    "source": "tech-wd.com",
+    "ts": 1797872949,
+    "summary": "هواوي تطرح لأول مرة حزمة عدسات تصوير احترافية لهاتف Mate X8 القابل للطي بتكبير يصل إلى 10x ومستشعر 50 ميجابكسل. التدوينة هواوي Mate X8 يدعم…",
+    "article_id": "cf47b3cfaf59209a4c2d",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/21/honor-%d8%aa%d8%b7%d9%84%d9%82-play-11m-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-7500mah-%d9%88%d8%b4%d8%ad%d9%86-%d8%b3%d8%b1%d9%8a%d8%b9-%d9%88%d9%85%d8%b9%d8%a7%d9%84%d8%ac-snapdragon/",
+    "title": "Honor تطلق Play 11m ببطارية 7500mAh وشحن سريع ومعالج Snapdragon",
+    "source": "tech-wd.com",
+    "ts": 1797872780,
+    "summary": "هونر تعلن عن Play 11m ببطارية قوية 7500 ميلي أمبير ومعالج Snapdragon متطور وشاشة 120 هرتز وتصميم مقاوم للعوامل الخارجية. التدوينة Honor تطلق Play 11m…",
+    "article_id": "ddb239b88b64cda1f0d5",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
     "title": "Earendil releases Pi Roam, an open-source agentic operating system",
     "source": "techcrunch.com",
