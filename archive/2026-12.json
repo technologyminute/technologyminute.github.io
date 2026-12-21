@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+    "source": "techcrunch.com",
+    "ts": 1797872400,
+    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+    "article_id": "8523379bf222734e630c",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+    "title": "Spot market shifts faster with Google Trends in Ask Advisor.",
+    "source": "blog.google",
+    "ts": 1797872400,
+    "summary": "Spot market shifts using Google Trends in Ask Advisor in Google Analytics to analyze search interest metrics. See what's new.",
+    "article_id": "d622394c5bd0913408dd",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+    "title": "We may have spotted a cluster of the Universe's first stars",
+    "source": "arstechnica.com",
+    "ts": 1797872071,
+    "summary": "The earliest stars were built with little beyond hydrogen and helium.",
+    "article_id": "3a291070e24369600646",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+    "source": "techcrunch.com",
+    "ts": 1797871331,
+    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as…",
+    "article_id": "b7ae0ce2c9fb739e5aa3",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
     "title": "LastPass warns of new phishing attacks targeting master passwords",
     "source": "bleepingcomputer.com",
@@ -494,7 +534,7 @@
     "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
     "source": "arstechnica.com",
     "ts": 1797716790,
-    "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+    "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.",
     "article_id": "0c3f8b3731467d2c4d15",
     "lang": "en",
     "kind": "media"
