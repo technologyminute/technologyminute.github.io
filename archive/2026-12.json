@@ -1,5 +1,75 @@
 [
   {
+    "url": "https://aitnews.com/2026/12/22/%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab-%d9%88%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1/",
+    "title": "OpenAI تطلق برنامج Voyager وتتيح نموذج GPT-Ada بدعوات خاصة",
+    "source": "aitnews.com",
+    "ts": 1797887491,
+    "summary": "استعان مهندس في OpenAI بنحو 70 وكيلًا يعملون بنموذج GPT-Ada لتطوير محرك جافا سكريبت في يومين. فما الذي يتيحه برنامج Voyager للشركات والباحثين، ومن يستطيع…",
+    "article_id": "7797892cfd700cb6eb8c",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+    "title": "When AI can outthink us, what still makes humans special?",
+    "source": "arstechnica.com",
+    "ts": 1797887283,
+    "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+    "article_id": "32295bde6758c43119c9",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+    "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+    "source": "bleepingcomputer.com",
+    "ts": 1797886975,
+    "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and…",
+    "article_id": "6bbd18f9053e9eff3f20",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+    "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+    "source": "theverge.com",
+    "ts": 1797886241,
+    "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images…",
+    "article_id": "bb9753572b722e640dbc",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "source": "theverge.com",
+    "ts": 1797885321,
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding…",
+    "article_id": "48563e6cfd429872f555",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+    "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+    "source": "theverge.com",
+    "ts": 1797885030,
+    "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is…",
+    "article_id": "d451c32c28c12e602a5c",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+    "title": "Robots build solar farms as US solar power growth faces labor shortage",
+    "source": "arstechnica.com",
+    "ts": 1797884999,
+    "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+    "article_id": "6bd8d134b36516b1a812",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
     "source": "techcrunch.com",
@@ -10,14 +80,14 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "title": "Anthropic debuts new models with controversial restrictions on AI research",
-    "source": "theverge.com",
-    "ts": 1797883928,
-    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding…",
-    "article_id": "48563e6cfd429872f555",
+    "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+    "title": "Azure Functions Hosted Skills, Meet The Squish",
+    "source": "devblogs.microsoft.com",
+    "ts": 1797883200,
+    "summary": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. The post Azure Functions Hosted Skills, Meet The Squish appeared…",
+    "article_id": "5a7ca9fa0856a71f3e9d",
     "lang": "en",
-    "kind": "media"
+    "kind": "official"
   },
   {
     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
@@ -140,16 +210,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-    "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-    "source": "theverge.com",
-    "ts": 1797873736,
-    "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is…",
-    "article_id": "d451c32c28c12e602a5c",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%87%d9%88%d9%86%d8%b1-%d8%aa%d8%b9%d9%84%d9%86-%d9%82%d8%b1%d8%a8-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-x10-note-%d8%a7%d9%84%d9%84%d9%88%d8%ad%d9%8a-%d9%85%d8%b9-%d8%aa%d8%ad%d8%b3%d9%8a%d9%86%d8%a7/",
     "title": "هونر تعلن قرب إطلاق X10 Note اللوحي مع تحسينات لكبار السن",
     "source": "tech-wd.com",
@@ -238,6 +298,16 @@
     "article_id": "103d175ecc33b4d177b9",
     "lang": "en",
     "kind": "media"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "source": "blog.google",
+    "ts": 1797868800,
+    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "article_id": "71e961dcc15b7cd5546b",
+    "lang": "en",
+    "kind": "official"
   },
   {
     "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
@@ -538,6 +608,16 @@
     "article_id": "1502e7ab6d6947452fcf",
     "lang": "en",
     "kind": "media"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "source": "openai.com",
+    "ts": 1797811200,
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "article_id": "7bcfd617ed679f324479",
+    "lang": "en",
+    "kind": "official"
   },
   {
     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
