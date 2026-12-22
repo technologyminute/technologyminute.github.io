@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+    "source": "theverge.com",
+    "ts": 1797974832,
+    "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices,…",
+    "article_id": "ba9cbd0d1dabc4cfcc98",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "source": "bleepingcomputer.com",
+    "ts": 1797974712,
+    "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several…",
+    "article_id": "f3f81b378d71d086fc07",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "source": "techcrunch.com",
+    "ts": 1797974010,
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "article_id": "d65a5b447cc5d71c7cfc",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+    "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+    "source": "arstechnica.com",
+    "ts": 1797972868,
+    "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+    "article_id": "a13fa100bb54b4081f29",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
     "title": "AI agents are asking questions about their consciousness",
     "source": "techcrunch.com",
@@ -106,16 +146,6 @@
     "ts": 1797964966,
     "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School,…",
     "article_id": "2857d9c06c04854bcce6",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-    "source": "theverge.com",
-    "ts": 1797963454,
-    "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices,…",
-    "article_id": "ba9cbd0d1dabc4cfcc98",
     "lang": "en",
     "kind": "media"
   },
