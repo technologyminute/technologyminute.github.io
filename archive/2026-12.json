@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "source": "theverge.com",
+    "ts": 1797946899,
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud…",
+    "article_id": "2167129a8f63685250a0",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "source": "techcrunch.com",
+    "ts": 1797946398,
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "article_id": "fd11a2c641581e401db4",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+    "title": "Xbox is down, stopping users from signing in and playing games",
+    "source": "theverge.com",
+    "ts": 1797944853,
+    "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported…",
+    "article_id": "b2cc23a48d7bd792f219",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
     "title": "Archetyp dark web marketplace admin gets nine years in prison",
     "source": "bleepingcomputer.com",
@@ -87,6 +117,16 @@
     "summary": "يرصد التقرير ما تغيّر في سوريا خلال 2026، من مشروعات الألياف الضوئية وترخيص «ستارلينك» إلى قبول بطاقات الدفع الدولية ورقمنة الخدمات الحكومية، وما بقي قيد…",
     "article_id": "64454674ded724b1057b",
     "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+    "title": "The Arc browser is dead. It’s also everywhere",
+    "source": "theverge.com",
+    "ts": 1797907089,
+    "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five…",
+    "article_id": "49736c2e384e4d65c6ba",
+    "lang": "en",
     "kind": "media"
   },
   {
