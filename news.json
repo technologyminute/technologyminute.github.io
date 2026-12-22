@@ -1,5 +1,55 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+    "title": "German police investigate teen behind AI-built Prime Market drug platform",
+    "source": "bleepingcomputer.com",
+    "ts": 1797965458,
+    "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+    "article_id": "93602a7abf7a5d91c946",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+    "title": "The danger in Surprise",
+    "source": "theverge.com",
+    "ts": 1797964966,
+    "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School,…",
+    "article_id": "2857d9c06c04854bcce6",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+    "source": "theverge.com",
+    "ts": 1797963454,
+    "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices,…",
+    "article_id": "ba9cbd0d1dabc4cfcc98",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+    "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+    "source": "theverge.com",
+    "ts": 1797961784,
+    "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th…",
+    "article_id": "d44d065cf4172604ad8b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "source": "theverge.com",
+    "ts": 1797960804,
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud…",
+    "article_id": "2167129a8f63685250a0",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
     "title": "Uber and WeRide expand self-driving vehicle partnership to London",
     "source": "techcrunch.com",
@@ -210,16 +260,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-    "source": "theverge.com",
-    "ts": 1797952780,
-    "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices,…",
-    "article_id": "ba9cbd0d1dabc4cfcc98",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
     "title": "Are we in the middle of the next crypto war?",
     "source": "techcrunch.com",
@@ -276,16 +316,6 @@
     "ts": 1797948741,
     "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
     "article_id": "47245b4c3d628f47ba29",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-    "source": "theverge.com",
-    "ts": 1797946899,
-    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud…",
-    "article_id": "2167129a8f63685250a0",
     "lang": "en",
     "kind": "media"
   },
@@ -527,16 +557,6 @@
     "summary": "يتيح تطبيق Antigravity لمستخدمي آيفون وأندرويد تشغيل مهام البرمجة سحابيًا ومراجعة تعديلات الشيفرة ونتائج الاختبارات والموافقة على الأوامر من الهاتف. نُشر المقال جوجل تطلق Antigravity…",
     "article_id": "e9f43e0ae2db51719b05",
     "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-    "title": "The danger in Surprise",
-    "source": "theverge.com",
-    "ts": 1797889479,
-    "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School,…",
-    "article_id": "2857d9c06c04854bcce6",
-    "lang": "en",
     "kind": "media"
   },
   {
