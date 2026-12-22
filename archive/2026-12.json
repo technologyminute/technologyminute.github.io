@@ -1,5 +1,55 @@
 [
   {
+    "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+    "title": "Xbox is down, stopping users from signing in and playing games",
+    "source": "theverge.com",
+    "ts": 1797951237,
+    "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported…",
+    "article_id": "b2cc23a48d7bd792f219",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+    "title": "Cheap stuff that doesn’t suck, take 4",
+    "source": "theverge.com",
+    "ts": 1797950651,
+    "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some…",
+    "article_id": "8a01bee9d327cf720ce4",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+    "title": "Bringing real-time security oversight to AI agents",
+    "source": "blog.google",
+    "ts": 1797949800,
+    "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+    "article_id": "31933db189ff79c6e067",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+    "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+    "source": "theverge.com",
+    "ts": 1797949069,
+    "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming…",
+    "article_id": "e88e12d069ac702f9fc0",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+    "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+    "source": "arstechnica.com",
+    "ts": 1797948741,
+    "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+    "article_id": "47245b4c3d628f47ba29",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
     "source": "theverge.com",
@@ -16,16 +66,6 @@
     "ts": 1797946398,
     "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
     "article_id": "fd11a2c641581e401db4",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-    "title": "Xbox is down, stopping users from signing in and playing games",
-    "source": "theverge.com",
-    "ts": 1797944853,
-    "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported…",
-    "article_id": "b2cc23a48d7bd792f219",
     "lang": "en",
     "kind": "media"
   },
@@ -128,6 +168,16 @@
     "article_id": "49736c2e384e4d65c6ba",
     "lang": "en",
     "kind": "media"
+  },
+  {
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "title": "Opening an OpenAI Office in Canada",
+    "source": "openai.com",
+    "ts": 1797897600,
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "article_id": "f0d10c2831494cc6f6ac",
+    "lang": "en",
+    "kind": "official"
   },
   {
     "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d8%aa%d9%82%d8%a7%d8%b7-%d9%85%d8%b9%d8%b2%d8%b2-%d8%a7%d9%84%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/",
