@@ -104,7 +104,7 @@
     "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
     "source": "techcrunch.com",
     "ts": 1797889562,
-    "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+    "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
     "article_id": "1d698408f801d81eea21",
     "lang": "en",
     "kind": "media"
@@ -816,6 +816,16 @@
     "ts": 1797811200,
     "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
     "article_id": "7bcfd617ed679f324479",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "source": "openai.com",
+    "ts": 1797811200,
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "article_id": "8d12fe1fc95325c9ac77",
     "lang": "en",
     "kind": "official"
   },
