@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+    "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+    "source": "theverge.com",
+    "ts": 1798044415,
+    "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In…",
+    "article_id": "6a6763d36c90f7bdcfb7",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "source": "techcrunch.com",
+    "ts": 1798044209,
+    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "article_id": "97f29dd5695c59fe0b20",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "source": "theverge.com",
+    "ts": 1798043041,
+    "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to…",
+    "article_id": "80a48f888933360da5d0",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+    "title": "US AI regulations, from principles to (a lack of) actions",
+    "source": "arstechnica.com",
+    "ts": 1798041667,
+    "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+    "article_id": "427fda9871f4f408903b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
     "title": "Friend’s AI pendant is now $999 per month",
     "source": "theverge.com",
@@ -366,6 +406,16 @@
     "ts": 1797978726,
     "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
     "article_id": "f3449fcf073e300b23ab",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+    "title": "2026, shipped",
+    "source": "theverge.com",
+    "ts": 1797978628,
+    "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come…",
+    "article_id": "aab4d1f5e380426b900a",
     "lang": "en",
     "kind": "media"
   },
