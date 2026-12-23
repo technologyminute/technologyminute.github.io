@@ -1,5 +1,85 @@
 [
   {
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "source": "techcrunch.com",
+    "ts": 1798051870,
+    "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two…",
+    "article_id": "0b064ee74d93b6c6daa4",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+    "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+    "source": "theverge.com",
+    "ts": 1798051655,
+    "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo…",
+    "article_id": "bbd694cad8aed0be2df8",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+    "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
+    "source": "theverge.com",
+    "ts": 1798051345,
+    "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this…",
+    "article_id": "bca8baf21235b53dc9f0",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "source": "bleepingcomputer.com",
+    "ts": 1798050794,
+    "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+    "article_id": "fd56b5cbea44658e9b09",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "source": "arstechnica.com",
+    "ts": 1798050632,
+    "summary": "Without good prompts, AI writes too many words too quickly.",
+    "article_id": "0c03e5f7c0aca42bceb1",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "source": "techcrunch.com",
+    "ts": 1798049530,
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "article_id": "1cc0345fc45a9f5e190f",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+    "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+    "source": "theverge.com",
+    "ts": 1798048950,
+    "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of…",
+    "article_id": "59cb0a8965e8d3606ff0",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+    "title": "Hundreds of papers include randomly generated data",
+    "source": "arstechnica.com",
+    "ts": 1798048251,
+    "summary": "Only a subset of cases present the random data as genuine, though.",
+    "article_id": "a7021bb8f8f2d65bc569",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
     "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
     "source": "bleepingcomputer.com",
@@ -120,32 +200,12 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-    "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-    "source": "theverge.com",
-    "ts": 1798039646,
-    "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of…",
-    "article_id": "59cb0a8965e8d3606ff0",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
     "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
     "source": "theverge.com",
     "ts": 1798039614,
     "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the…",
     "article_id": "d0e507b00bde448364df",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-    "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
-    "source": "theverge.com",
-    "ts": 1798038942,
-    "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this…",
-    "article_id": "bca8baf21235b53dc9f0",
     "lang": "en",
     "kind": "media"
   },
@@ -2330,16 +2390,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "title": "ChatGPT’s Skydive voice control is now on Windows",
-    "source": "theverge.com",
-    "ts": 1797635048,
-    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for…",
-    "article_id": "a6e5a764e5dc6f4a235d",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
     "source": "arstechnica.com",
@@ -2660,16 +2710,6 @@
     "kind": "media"
   },
   {
-    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "source": "techcrunch.com",
-    "ts": 1797555720,
-    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "article_id": "19a6b5fb8cba925f38d1",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
     "source": "openai.com",
@@ -2708,16 +2748,6 @@
     "article_id": "30bc467cf00aa22895aa",
     "lang": "en",
     "kind": "official"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-    "source": "techcrunch.com",
-    "ts": 1797548145,
-    "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-    "article_id": "92a3a67a6a2dcc051846",
-    "lang": "en",
-    "kind": "media"
   },
   {
     "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
