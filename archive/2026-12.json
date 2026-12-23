@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+    "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "source": "theverge.com",
+    "ts": 1798062044,
+    "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the…",
+    "article_id": "6578fc459ec331d77c6e",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "source": "theverge.com",
+    "ts": 1798060548,
+    "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery…",
+    "article_id": "b1ced047a1e26a5c7919",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+    "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+    "source": "arstechnica.com",
+    "ts": 1798059650,
+    "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+    "article_id": "48aa3a61bb19605f0800",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+    "source": "bleepingcomputer.com",
+    "ts": 1798059389,
+    "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+    "article_id": "8d6fb431b6771e507464",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
     "title": "Australian agencies pause online services over holidays to thwart hackers",
     "source": "bleepingcomputer.com",
