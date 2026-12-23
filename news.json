@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+    "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+    "source": "blog.google",
+    "ts": 1797991200,
+    "summary": "How we partnered with Japan’s creative community to explore generative AI, while building responsibly and respecting creators.",
+    "article_id": "2c6e2407c6177a6a7e19",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
     "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
     "source": "theverge.com",
@@ -84,7 +94,7 @@
     "title": "AI agents are asking questions about their consciousness",
     "source": "techcrunch.com",
     "ts": 1797972231,
-    "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us…",
+    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us…",
     "article_id": "5ba9d45ee51988b74181",
     "lang": "en",
     "kind": "media"
