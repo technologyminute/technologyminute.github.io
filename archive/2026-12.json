@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+    "title": "No human in the loop",
+    "source": "theverge.com",
+    "ts": 1798027352,
+    "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are…",
+    "article_id": "6b157c7757c3d78cfa8c",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+    "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+    "source": "arstechnica.com",
+    "ts": 1798027255,
+    "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+    "article_id": "ad118dc142fcbe4d253e",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+    "title": "Ars Technica's top video games of 2026",
+    "source": "arstechnica.com",
+    "ts": 1798027248,
+    "summary": "Wait, were there games released this year that weren't GTA VI ?",
+    "article_id": "a08bb94bc525a0a4effa",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
     "title": "Financial services giant Voya discloses data breach affecting advisors",
     "source": "bleepingcomputer.com",
@@ -146,6 +176,16 @@
     "ts": 1797978619,
     "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
     "article_id": "aac9ac2416e8adc2832f",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "title": "Meta is glasslighting me on smart glasses privacy",
+    "source": "theverge.com",
+    "ts": 1797977194,
+    "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a…",
+    "article_id": "7caa49f7c80008790854",
     "lang": "en",
     "kind": "media"
   },
