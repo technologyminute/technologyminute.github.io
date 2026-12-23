@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+    "source": "bleepingcomputer.com",
+    "ts": 1798047649,
+    "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.…",
+    "article_id": "789d5377403fddd6ccbd",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+    "title": "2026, shipped",
+    "source": "theverge.com",
+    "ts": 1798046999,
+    "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come…",
+    "article_id": "aab4d1f5e380426b900a",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+    "source": "arstechnica.com",
+    "ts": 1798046523,
+    "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+    "article_id": "f3dfeb78785951eb6d0c",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+    "title": "Roku's home screen is recommending Fox apps following acquisition",
+    "source": "arstechnica.com",
+    "ts": 1798046438,
+    "summary": "Users can opt out of recommendations.",
+    "article_id": "6cb7df4943869e6cd080",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
     "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
     "source": "theverge.com",
@@ -380,6 +420,16 @@
     "kind": "official"
   },
   {
+    "url": "https://openai.com/index/animating-worlds",
+    "title": "Animating worlds",
+    "source": "openai.com",
+    "ts": 1797984000,
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "article_id": "7c825765ca7384c2b9af",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
     "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
     "source": "theverge.com",
@@ -406,16 +456,6 @@
     "ts": 1797978726,
     "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
     "article_id": "f3449fcf073e300b23ab",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-    "title": "2026, shipped",
-    "source": "theverge.com",
-    "ts": 1797978628,
-    "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come…",
-    "article_id": "aab4d1f5e380426b900a",
     "lang": "en",
     "kind": "media"
   },
