@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "source": "techcrunch.com",
+    "ts": 1798064378,
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "article_id": "e9de73f7f78de2081870",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
     "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
     "source": "theverge.com",
@@ -74,7 +84,7 @@
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "source": "techcrunch.com",
     "ts": 1798051870,
-    "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two…",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and…",
     "article_id": "0b064ee74d93b6c6daa4",
     "lang": "en",
     "kind": "media"
@@ -2636,16 +2646,6 @@
     "ts": 1797613217,
     "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
     "article_id": "6ccbd78e87bbc27d93b7",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "source": "techcrunch.com",
-    "ts": 1797609600,
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "article_id": "89e5ed66400dbe232190",
     "lang": "en",
     "kind": "media"
   },
