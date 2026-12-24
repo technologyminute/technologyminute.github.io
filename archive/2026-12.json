@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "source": "theverge.com",
+    "ts": 1798115695,
+    "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards…",
+    "article_id": "f316dda5f9c36a5ec7af",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+    "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+    "source": "arstechnica.com",
+    "ts": 1798113610,
+    "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+    "article_id": "771bc689e3390b821d3b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
     "title": "The FCC is retroactively banning ‘DJI white-label’ products",
     "source": "theverge.com",
@@ -2996,6 +3016,16 @@
     "ts": 1797538763,
     "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
     "article_id": "bcd2b6e5002fddf87108",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "title": "The night sky is not your server farm",
+    "source": "theverge.com",
+    "ts": 1797538483,
+    "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so…",
+    "article_id": "34700f698502ae967394",
     "lang": "en",
     "kind": "media"
   },
