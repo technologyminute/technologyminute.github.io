@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "source": "bleepingcomputer.com",
+    "ts": 1798120843,
+    "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+    "article_id": "a71864a518900ff6a13f",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+    "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+    "source": "techcrunch.com",
+    "ts": 1798119926,
+    "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+    "article_id": "eee9b0780fa8f195b0da",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "source": "theverge.com",
+    "ts": 1798117683,
+    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the…",
+    "article_id": "82d3a79dd2bc06d71683",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/24/%d9%87%d9%88%d9%84%d9%86%d8%af%d8%a7-%d8%ad%d8%b8%d8%b1-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%8a%d8%aa%d8%a7/",
+    "title": "محكمة هولندية تحظر بيع نظارات ميتا الذكية بسبب مخاطر التصوير الخفي",
+    "source": "aitnews.com",
+    "ts": 1798117376,
+    "summary": "رأت محكمة أمستردام أن ضوء التسجيل في نظارات ميتا لا يكفي لتنبيه المارّة، وقيّدت استخدام تسجيلاتهم في تدريب الذكاء الاصطناعي. وتعتزم الشركة الاستئناف. نُشر المقال…",
+    "article_id": "3b603694dad92f02b88d",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "source": "bleepingcomputer.com",
+    "ts": 1798117370,
+    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+    "article_id": "af18d1c017e4f059956c",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+    "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+    "source": "arstechnica.com",
+    "ts": 1798117241,
+    "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+    "article_id": "b674bae6cf69338374d4",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
     "title": "Meta ordered to stop selling smart glasses in the Netherlands",
     "source": "theverge.com",
@@ -61,7 +121,7 @@
   },
   {
     "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-    "title": "In Memoriam: Clint Eastwood",
+    "title": "In Memoriam: Our top 12 Clint Eastwood films",
     "source": "arstechnica.com",
     "ts": 1798067459,
     "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
@@ -628,6 +688,16 @@
     "article_id": "2c6e2407c6177a6a7e19",
     "lang": "en",
     "kind": "official"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+    "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+    "source": "theverge.com",
+    "ts": 1797985878,
+    "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree.…",
+    "article_id": "113c9e09523670583be8",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://openai.com/index/animating-worlds",
@@ -2320,26 +2390,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "title": "Our favorite Installer things of 2026",
-    "source": "theverge.com",
-    "ts": 1797705725,
-    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm,…",
-    "article_id": "b90502634573b200514b",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-    "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-    "source": "theverge.com",
-    "ts": 1797703218,
-    "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday…",
-    "article_id": "a653e8f5d852eb30f0d0",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
     "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
     "source": "techcrunch.com",
@@ -2666,26 +2716,6 @@
     "ts": 1797614632,
     "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
     "article_id": "1afaa5f070ef643bd410",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-    "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-    "source": "techcrunch.com",
-    "ts": 1797613455,
-    "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-    "article_id": "12f0df82160800b3acf6",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-    "source": "arstechnica.com",
-    "ts": 1797613222,
-    "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-    "article_id": "fac4abea06e12d06f2c6",
     "lang": "en",
     "kind": "media"
   },
