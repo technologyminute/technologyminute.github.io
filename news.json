@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "source": "bleepingcomputer.com",
+    "ts": 1798105791,
+    "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+    "article_id": "1b7ae7f779631e123a84",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
     "title": "In Memoriam: Clint Eastwood",
     "source": "arstechnica.com",
