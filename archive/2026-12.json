@@ -1,11 +1,41 @@
 [
   {
+    "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+    "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+    "source": "arstechnica.com",
+    "ts": 1798137878,
+    "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+    "article_id": "de8b1ed54f509748d661",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/24/%d9%82%d9%84%d8%a7%d8%af%d8%a9-friend-%d8%aa%d8%aa%d8%b3%d9%88%d9%91%d9%82-%d9%86%d9%8a%d8%a7%d8%a8%d8%a9-%d8%b9%d9%86-%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a%d9%87%d8%a7-%d9%85%d9%82%d8%a7%d8%a8/",
+    "title": "قلادة Friend تتسوّق نيابة عن مستخدميها مقابل 12 ألف دولار سنوياً",
+    "source": "tech-wd.com",
+    "ts": 1798135510,
+    "summary": "تراهن شركة Friend الناشئة على قدرات وكلاء الذكاء الاصطناعي لإحياء الاهتمام بقلادتها الذكية التي لم تلقى رواجاً واسعاً منذ إطلاقها، لكن الاستفادة من قدراتها الجديدة…",
+    "article_id": "aedcb071710ff24ffaf0",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
     "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
     "source": "techcrunch.com",
     "ts": 1798130282,
     "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
     "article_id": "da9a4b7a530897f24cc2",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "source": "theverge.com",
+    "ts": 1798128797,
+    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for…",
+    "article_id": "3a72219d3dbc15acd3c9",
     "lang": "en",
     "kind": "media"
   },
