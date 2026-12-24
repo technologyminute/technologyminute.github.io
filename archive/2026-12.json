@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+    "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+    "source": "theverge.com",
+    "ts": 1798112256,
+    "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including…",
+    "article_id": "84741cb529567be332b5",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "source": "theverge.com",
+    "ts": 1798109437,
+    "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents…",
+    "article_id": "70b6a6367853d148c515",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
     "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
     "source": "bleepingcomputer.com",

@@ -1,10 +1,10 @@
 {
-  "updated_at": 1798109724,
+  "updated_at": 1798112960,
   "sources": [
     {
       "domain": "aitnews.com",
-      "status": "error",
-      "entries": 0
+      "status": "ok",
+      "entries": 10
     },
     {
       "domain": "tech-wd.com",
