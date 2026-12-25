@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "source": "bleepingcomputer.com",
+    "ts": 1798212092,
+    "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux…",
+    "article_id": "e20a35b45bf7aaf4769a",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d9%88%d8%b9%d8%af-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-nova-17-%d9%88%d8%aa%d8%b1%d9%82%d8%a8-%d9%84%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81/",
+    "title": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
+    "source": "tech-wd.com",
+    "ts": 1798209328,
+    "summary": "أعلنت شركة هواوي الصينية رسمياً إطلاق سلسلة هواتفها Nova 17 في 5 يناير 2027، خلال حدث يُعقد في الثانية والنصف ظهراً بتوقيت بكين، وقد يشهد…",
+    "article_id": "d00623103720dda757e5",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-12-%d8%ac%d9%8a%d8%ac%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa/",
+    "title": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
+    "source": "tech-wd.com",
+    "ts": 1798209062,
+    "summary": "فتحت شركة هواوي الصينية باب الحجز المسبق لهاتفها ذي الشاشة العريضة Nova 17 View عبر متجرها الإلكتروني VMall ومنصات تسوّق أخرى، قبل إطلاقه رسمياً في…",
+    "article_id": "bc7e58b9d370defa9dff",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d9%82%d8%a8-%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d8%af%d9%85-%d8%b9%d9%84%d9%89/",
+    "title": "هواوي تطلق ساعة ذكية تراقب ضغط الدم على مدار 24 ساعة ببطارية تدوم 6 أيام",
+    "source": "tech-wd.com",
+    "ts": 1798208850,
+    "summary": "أطلقت شركة هواوي الصينية ساعة Qingyun H9D30 الذكية الموجهة لقطاع الأعمال، مع إمكانية مراقبة ضغط الدم على مدار 24 ساعة، حتى أثناء النوم، وبطارية تدوم…",
+    "article_id": "c447fee3b43239c2d4c8",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
     "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7-%d8%aa%d8%b9%d8%aa%d9%85%d8%af-%d8%a3%d9%86%d8%b8%d9%85%d8%a9-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%84%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7/",
     "title": "تويوتا تعتمد أنظمة هواوي لمساعدة السائق لأول مرة في الصين",
     "source": "tech-wd.com",
