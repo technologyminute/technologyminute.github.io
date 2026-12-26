@@ -940,6 +940,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+    "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+    "source": "theverge.com",
+    "ts": 1798031428,
+    "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla…",
+    "article_id": "a1864552dfcfb50c076d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
     "title": "No human in the loop",
     "source": "theverge.com",
@@ -2386,16 +2396,6 @@
     "ts": 1797860401,
     "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for…",
     "article_id": "8eb530568dbecf8eab5c",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-    "source": "theverge.com",
-    "ts": 1797860376,
-    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday…",
-    "article_id": "07e44abd1b4fe77c2225",
     "lang": "en",
     "kind": "media"
   },
