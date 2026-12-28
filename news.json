@@ -1,5 +1,75 @@
 [
   {
+    "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+    "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+    "source": "theverge.com",
+    "ts": 1798469081,
+    "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at…",
+    "article_id": "a87483e22b0e0a9fe9d9",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "title": "Microsoft to disable Exchange Online basic auth by default in January",
+    "source": "bleepingcomputer.com",
+    "ts": 1798468758,
+    "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+    "article_id": "8acc890e49f2f1721bd7",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%85%d9%8a%d8%aa%d8%a7-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d9%88%d8%b1%d8%a7%d8%aa/",
+    "title": "الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام",
+    "source": "aitnews.com",
+    "ts": 1798467930,
+    "summary": "تعترض الحكومة الهندية على حذف مقاطع قد يكفي وسمها، فيما تعزو ميتا ارتفاع عدد المواد المقيّدة إلى تطبيق القواعد المحلية وإزالة نسخ متطابقة. نُشر المقال…",
+    "article_id": "c325baf0014182b19a67",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa/",
+    "title": "بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية",
+    "source": "aitnews.com",
+    "ts": 1798467905,
+    "summary": "قيود على بعض التحويلات الليلية وموافقات إضافية للمستفيدين الجدد، وبنك هانغتشو يدعو الشركات إلى إجراء مراجعة بشرية لأوامر الدفع قبل التنفيذ. نُشر المقال بنوك صينية…",
+    "article_id": "fddea404055300bb70f3",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/28/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%ae%d9%88%d8%a7%d8%af%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7/",
+    "title": "سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا",
+    "source": "aitnews.com",
+    "ts": 1798467875,
+    "summary": "تواجه «ميجاسبيد» تهمتين في سنغافورة تتعلّقان بنقل خوادم قيمتها نحو 161.84 مليون دولار. وأجّلت المحكمة النظر في القضية إلى 22 فبراير 2027. نُشر المقال سنغافورة…",
+    "article_id": "7d44f83237cdad38ecbf",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+    "title": "الصين تبدأ مراجعة مشروع قانون شامل للذكاء الاصطناعي",
+    "source": "aitnews.com",
+    "ts": 1798467854,
+    "summary": "يقترح المشروع الصيني، في 81 مادة، تصنيف أنظمة الذكاء الاصطناعي وإخضاعها لرقابة متدرّجة، ويحدّد المسؤولية عن الإخلال بواجبات السلامة. نُشر المقال الصين تبدأ مراجعة مشروع…",
+    "article_id": "020840dbe0705c2ba0de",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/28/%d8%b9%d9%88%d8%af%d8%a9-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82/",
+    "title": "«بلاك بورد» تعود لمعظم المؤسسات.. وخدمتها السحابية تعمل في السعودية",
+    "source": "aitnews.com",
+    "ts": 1798467828,
+    "summary": "أظهرت لوحة «بلاك بورد» عودة خدمتها السحابية المخصّصة للسعودية، مع استمرار تعطل بعض الخدمات المساندة. وأكدت جامعة فاروس بالإسكندرية عودة المنصّة بالكامل لديها. نُشر المقال…",
+    "article_id": "12ee6352458db2900cc1",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
     "url": "https://aitnews.com/2026/12/28/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%a8%d8%b4%d8%a3%d9%86-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86/",
     "title": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
     "source": "aitnews.com",
@@ -26,16 +96,6 @@
     "ts": 1798466434,
     "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
     "article_id": "341679192bd1b8ebb838",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-    "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-    "source": "theverge.com",
-    "ts": 1798466362,
-    "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at…",
-    "article_id": "a87483e22b0e0a9fe9d9",
     "lang": "en",
     "kind": "media"
   },
@@ -2250,16 +2310,6 @@
     "kind": "media"
   },
   {
-    "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%88%d9%82%d9%8a%d9%88%d8%af-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
-    "title": "الكونغرس يقرّ قيودًا على تصدير رقاقات الذكاء الاصطناعي واستخدامها عبر السحابة",
-    "source": "aitnews.com",
-    "ts": 1797894216,
-    "summary": "وافق مجلس النواب الأمريكي بأغلبية 331 صوتًا مقابل صفر على مشروع يقيّد شحنات الرقاقات إلى الصين ويمتد إلى استخدام قدراتها عبر السحابة. وينتظر المشروع توقيع…",
-    "article_id": "381c09df239b30a4ceb0",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
     "title": "Yazio data breach exposes personal data of 26.5 million users",
     "source": "bleepingcomputer.com",
@@ -2300,26 +2350,6 @@
     "kind": "media"
   },
   {
-    "url": "https://aitnews.com/2026/12/22/%d9%83%d9%84%d9%88%d8%af-5-6-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%ab%d9%84%d8%a7%d8%ab%d9%8a-%d8%a7%d9%84%d8%a3%d8%a8%d8%b9%d8%a7%d8%af/",
-    "title": "أنثروبيك تطلق «كلود 5.6» وتتيح تصميم مجسّمات قابلة للطباعة",
-    "source": "aitnews.com",
-    "ts": 1797889718,
-    "summary": "اعتمدت أنثروبيك «سونِت 5.6» نموذجًا افتراضيًا للخطة المجانية، وأتاحت لمشتركي ثلاث خطط مدفوعة تحويل الرسوم والأوصاف إلى مجسّمات قابلة للتعديل والطباعة. نُشر المقال أنثروبيك تطلق…",
-    "article_id": "f1259778cc57eef1d454",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/22/%d8%af%d8%b3%d8%aa%d9%88%d8%b1-%d9%83%d9%84%d9%88%d8%af-%d8%b5%d9%84%d8%a7%d8%ad%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%88%d9%83%d9%84%d8%a7%d8%a1/",
-    "title": "أنثروبيك تعدّل «دستور كلود» لضبط صلاحيات وكلاء الذكاء الاصطناعي",
-    "source": "aitnews.com",
-    "ts": 1797889564,
-    "summary": "توصي النسخة الثانية من «دستور كلود» بالتحقق من الموافقات التي ينقلها وكلاء آخرون قبل تنفيذ إجراءات حساسة، وتوضح متى ينبغي الرجوع إلى المستخدم. نُشر المقال…",
-    "article_id": "30fcf4293d38c318fc05",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
     "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
     "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
     "source": "techcrunch.com",
@@ -2330,16 +2360,6 @@
     "kind": "media"
   },
   {
-    "url": "https://aitnews.com/2026/12/22/%d8%ac%d9%88%d8%ac%d9%84-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%87%d8%a7%d8%aa%d9%81/",
-    "title": "جوجل تطلق Antigravity لهواتف آيفون وأندرويد لإدارة وكلاء البرمجة",
-    "source": "aitnews.com",
-    "ts": 1797889507,
-    "summary": "يتيح تطبيق Antigravity لمستخدمي آيفون وأندرويد تشغيل مهام البرمجة سحابيًا ومراجعة تعديلات الشيفرة ونتائج الاختبارات والموافقة على الأوامر من الهاتف. نُشر المقال جوجل تطلق Antigravity…",
-    "article_id": "e9f43e0ae2db51719b05",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
     "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
     "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
     "source": "arstechnica.com",
@@ -2347,16 +2367,6 @@
     "summary": "Developers are turning free data export into shareable cards.",
     "article_id": "3ecd191bae41a4bdba1d",
     "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/22/%d9%88%d8%a7%d8%aa%d8%b3%d8%a7%d8%a8-%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d8%a7%d9%84%d9%81%d8%b1%d8%af%d9%8a%d8%a9/",
-    "title": "واتساب يبدأ تعزيز تشفير الرسائل الفردية لمواجهة مخاطر الحوسبة الكمّية",
-    "source": "aitnews.com",
-    "ts": 1797889399,
-    "summary": "بدأت ميتا تعزيز التشفير التام بين الطرفين في رسائل واتساب الفردية على الهواتف والويب، وتعتزم توسيع نطاق الحماية في النصف الأول من 2027. نُشر المقال…",
-    "article_id": "8eccab93fb7f78c895ad",
-    "lang": "ar",
     "kind": "media"
   },
   {
@@ -3158,16 +3168,6 @@
     "article_id": "88f5bfc0a828ea1a25fb",
     "lang": "en",
     "kind": "official"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-    "source": "bleepingcomputer.com",
-    "ts": 1797593088,
-    "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-    "article_id": "f9a8b23a89fb60bde628",
-    "lang": "en",
-    "kind": "media"
   },
   {
     "url": "https://openai.com/index/how-we-built-intelligent-ui",
