@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "title": "Academic publishing giant Springer Nature hit by cyberattack",
+    "source": "bleepingcomputer.com",
+    "ts": 1798460621,
+    "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+    "article_id": "017f14f3972ee8ebbda9",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+    "title": "TV Technica: Our picks for best 2026 shows",
+    "source": "arstechnica.com",
+    "ts": 1798459205,
+    "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+    "article_id": "1265a94f1eed19cd23a2",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "source": "techcrunch.com",
@@ -1000,6 +1020,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "title": "The year AI broke our faith in the written world",
+    "source": "theverge.com",
+    "ts": 1798049213,
+    "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you…",
+    "article_id": "9cddf240f6998b29f6b7",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
     "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
     "source": "theverge.com",
@@ -1648,6 +1678,16 @@
     "article_id": "3dfee51dbd73b060c5cb",
     "lang": "en",
     "kind": "official"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "title": "The AI race to where?",
+    "source": "theverge.com",
+    "ts": 1797966290,
+    "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great…",
+    "article_id": "7998aa4757501d6d13b4",
+    "lang": "en",
+    "kind": "media"
   },
   {
     "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -2430,6 +2470,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+    "title": "The Pixel Tag is almost the best Android tracker around",
+    "source": "theverge.com",
+    "ts": 1797878417,
+    "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after…",
+    "article_id": "a357d33196b81183c676",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
     "title": "Another AI employee leaves Google over frontier pacing concerns",
     "source": "techcrunch.com",
@@ -2467,16 +2517,6 @@
     "summary": "أشارت مصادر تقنية إلى أن معالج كوالكوم الرائد القادم، والذي يُتوقع أن يحمل اسم Snapdragon 8 Elite Extreme Gen 7، قد يصدر دون ترقية منتظرة…",
     "article_id": "280297380912d4d07650",
     "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-    "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-    "source": "theverge.com",
-    "ts": 1797875849,
-    "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite…",
-    "article_id": "0c0730cd14b6c1c4aba5",
-    "lang": "en",
     "kind": "media"
   },
   {
@@ -2608,26 +2648,6 @@
     "article_id": "71e961dcc15b7cd5546b",
     "lang": "en",
     "kind": "official"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-    "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-    "source": "theverge.com",
-    "ts": 1797867926,
-    "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to…",
-    "article_id": "0f09c722e1f112c86f39",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-    "title": "The AirPods Max 2 are still down to their lowest price",
-    "source": "theverge.com",
-    "ts": 1797867744,
-    "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in…",
-    "article_id": "9563db2297d84edd732e",
-    "lang": "en",
-    "kind": "media"
   },
   {
     "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
@@ -3090,16 +3110,6 @@
     "kind": "media"
   },
   {
-    "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-    "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-    "source": "arstechnica.com",
-    "ts": 1797619314,
-    "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-    "article_id": "8938ba185c47231cdbdd",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
     "source": "blog.google",
@@ -3156,16 +3166,6 @@
     "ts": 1797589240,
     "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September…",
     "article_id": "9081b49b64df400b36bd",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-    "source": "bleepingcomputer.com",
-    "ts": 1797585392,
-    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-    "article_id": "397dab330672dc330fbf",
     "lang": "en",
     "kind": "media"
   },
