@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "source": "bleepingcomputer.com",
+    "ts": 1798498268,
+    "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+    "article_id": "60cc62fe113ab322c08d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "source": "techcrunch.com",
+    "ts": 1798497028,
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against…",
+    "article_id": "107c36ddee9dc6cb5720",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
     "title": "Blackboard confirms security breach behind global LMS outage",
     "source": "bleepingcomputer.com",

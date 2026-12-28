@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "source": "bleepingcomputer.com",
+    "ts": 1798498268,
+    "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+    "article_id": "60cc62fe113ab322c08d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "source": "techcrunch.com",
+    "ts": 1798497028,
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against…",
+    "article_id": "107c36ddee9dc6cb5720",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
     "title": "Blackboard confirms security breach behind global LMS outage",
     "source": "bleepingcomputer.com",
@@ -2700,16 +2720,6 @@
     "kind": "media"
   },
   {
-    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "source": "techcrunch.com",
-    "ts": 1797884087,
-    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "article_id": "8beb6d76e9cfa41a0f6d",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
     "title": "Azure Functions Hosted Skills, Meet The Squish",
     "source": "devblogs.microsoft.com",
@@ -3166,16 +3176,6 @@
     "ts": 1797682532,
     "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
     "article_id": "24956d640872dca656ca",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-    "source": "bleepingcomputer.com",
-    "ts": 1797633687,
-    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million…",
-    "article_id": "d457d4f47937b0f77f31",
     "lang": "en",
     "kind": "media"
   },
