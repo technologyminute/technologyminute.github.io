@@ -1,11 +1,71 @@
 [
   {
+    "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+    "source": "theverge.com",
+    "ts": 1798472799,
+    "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping…",
+    "article_id": "d4272dc551ebccbead8f",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "source": "bleepingcomputer.com",
+    "ts": 1798472722,
+    "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+    "article_id": "253a7835f2b990457fa3",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
     "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
     "source": "theverge.com",
-    "ts": 1798469081,
+    "ts": 1798472117,
     "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at…",
     "article_id": "a87483e22b0e0a9fe9d9",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "source": "bleepingcomputer.com",
+    "ts": 1798471434,
+    "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+    "article_id": "d4219c9c6918bb93f8cc",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "source": "theverge.com",
+    "ts": 1798470790,
+    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law,…",
+    "article_id": "cff45173d5416087ebe5",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+    "title": "Big scientific publisher down for five days due to cybersecurity incident",
+    "source": "arstechnica.com",
+    "ts": 1798470785,
+    "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+    "article_id": "a8a5b10d9ee9313f471b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+    "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+    "source": "techcrunch.com",
+    "ts": 1798470000,
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200…",
+    "article_id": "752047f3aa227d57ae25",
     "lang": "en",
     "kind": "media"
   },
