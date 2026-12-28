@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "title": "Blackboard confirms security breach behind global LMS outage",
+    "source": "bleepingcomputer.com",
+    "ts": 1798493861,
+    "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+    "article_id": "fe0500f066b85751ee35",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "title": "Can a word-guessing game keep AI under control?",
+    "source": "techcrunch.com",
+    "ts": 1798493220,
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "article_id": "018aafb49a16e42e3851",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    "title": "Megaspeed now faces criminal charges in Singapore",
+    "source": "techcrunch.com",
+    "ts": 1798493077,
+    "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips.…",
+    "article_id": "50bfb3efa26d49f89b30",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+    "title": "Trump's attempts to prop up coal aren't working",
+    "source": "arstechnica.com",
+    "ts": 1798491964,
+    "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+    "article_id": "f348a95526f80240feff",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "source": "techcrunch.com",

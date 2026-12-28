@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "title": "Blackboard confirms security breach behind global LMS outage",
+    "source": "bleepingcomputer.com",
+    "ts": 1798493861,
+    "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+    "article_id": "fe0500f066b85751ee35",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "title": "Can a word-guessing game keep AI under control?",
+    "source": "techcrunch.com",
+    "ts": 1798493220,
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "article_id": "018aafb49a16e42e3851",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    "title": "Megaspeed now faces criminal charges in Singapore",
+    "source": "techcrunch.com",
+    "ts": 1798493077,
+    "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips.…",
+    "article_id": "50bfb3efa26d49f89b30",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+    "title": "Trump's attempts to prop up coal aren't working",
+    "source": "arstechnica.com",
+    "ts": 1798491964,
+    "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+    "article_id": "f348a95526f80240feff",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "source": "techcrunch.com",
@@ -2680,16 +2720,6 @@
     "kind": "official"
   },
   {
-    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "source": "techcrunch.com",
-    "ts": 1797881400,
-    "summary": "Pricing will remain the same for both models.",
-    "article_id": "6838d88b404768ba945f",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
     "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
     "source": "arstechnica.com",
@@ -2716,16 +2746,6 @@
     "ts": 1797879779,
     "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
     "article_id": "64d0ad083c16361eb640",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "title": "Another AI employee leaves Google over frontier pacing concerns",
-    "source": "techcrunch.com",
-    "ts": 1797876817,
-    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety…",
-    "article_id": "d750636f42c297e10119",
     "lang": "en",
     "kind": "media"
   },
@@ -3150,32 +3170,12 @@
     "kind": "media"
   },
   {
-    "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-    "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-    "source": "arstechnica.com",
-    "ts": 1797636182,
-    "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-    "article_id": "5a4aabd9d1c060c314d8",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
     "source": "bleepingcomputer.com",
     "ts": 1797633687,
     "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million…",
     "article_id": "d457d4f47937b0f77f31",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-    "title": "FreshBooks takes accounting platform offline after security threat",
-    "source": "bleepingcomputer.com",
-    "ts": 1797628291,
-    "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for…",
-    "article_id": "a9d9c2845c9fdb0b41b5",
     "lang": "en",
     "kind": "media"
   },
