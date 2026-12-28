@@ -1,13 +1,63 @@
 [
   {
+    "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+    "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+    "source": "theverge.com",
+    "ts": 1798476890,
+    "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at…",
+    "article_id": "a87483e22b0e0a9fe9d9",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+    "title": "The Pixel Tag is almost the best Android tracker around",
+    "source": "theverge.com",
+    "ts": 1798475643,
+    "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after…",
+    "article_id": "a357d33196b81183c676",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "title": "I’m ready to hand my inbox over to AI",
+    "source": "theverge.com",
+    "ts": 1798475584,
+    "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I…",
+    "article_id": "5a5a3ce35c17703f7934",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
     "title": "Springer Nature’s websites have been offline for days after a cyberattack",
     "source": "theverge.com",
-    "ts": 1798472799,
+    "ts": 1798474775,
     "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping…",
     "article_id": "d4272dc551ebccbead8f",
     "lang": "en",
     "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "source": "techcrunch.com",
+    "ts": 1798473600,
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield…",
+    "article_id": "0ec5388c1ee11f971f6b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "source": "blog.google",
+    "ts": 1798473600,
+    "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+    "article_id": "bb655b0433d72ed23b91",
+    "lang": "en",
+    "kind": "official"
   },
   {
     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
@@ -16,16 +66,6 @@
     "ts": 1798472722,
     "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
     "article_id": "253a7835f2b990457fa3",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-    "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-    "source": "theverge.com",
-    "ts": 1798472117,
-    "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at…",
-    "article_id": "a87483e22b0e0a9fe9d9",
     "lang": "en",
     "kind": "media"
   },
@@ -1056,16 +1096,6 @@
     "ts": 1798068353,
     "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern…",
     "article_id": "5033ff6cca0bb9661e77",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-    "title": "I’m ready to hand my inbox over to AI",
-    "source": "theverge.com",
-    "ts": 1798067956,
-    "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I…",
-    "article_id": "5a5a3ce35c17703f7934",
     "lang": "en",
     "kind": "media"
   },
@@ -2430,16 +2460,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-    "source": "theverge.com",
-    "ts": 1797889340,
-    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1.…",
-    "article_id": "dce3c12c9b39a129f27e",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
     "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
     "source": "techcrunch.com",
@@ -2696,16 +2716,6 @@
     "ts": 1797872071,
     "summary": "The earliest stars were built with little beyond hydrogen and helium.",
     "article_id": "3a291070e24369600646",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-    "source": "techcrunch.com",
-    "ts": 1797871331,
-    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as…",
-    "article_id": "b7ae0ce2c9fb739e5aa3",
     "lang": "en",
     "kind": "media"
   },
