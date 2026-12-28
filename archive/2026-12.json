@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://aitnews.com/2026/12/28/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%a8%d8%b4%d8%a3%d9%86-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86/",
+    "title": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
+    "source": "aitnews.com",
+    "ts": 1798466732,
+    "summary": "أمام ترامب حتى نهاية الأول من يناير بتوقيت واشنطن لتوقيع المشروع أو نقضه. وإذا انقضت المهلة من دون أيٍّ منهما، يُتوقّع أن يسري شرط الترخيص…",
+    "article_id": "92579a8c69b6065c0ae2",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+    "title": "Energy storage had a big 2026. Its future looks even brighter.",
+    "source": "techcrunch.com",
+    "ts": 1798466640,
+    "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+    "article_id": "fbb16b555618382a742c",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+    "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+    "source": "arstechnica.com",
+    "ts": 1798466434,
+    "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+    "article_id": "341679192bd1b8ebb838",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+    "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+    "source": "theverge.com",
+    "ts": 1798466362,
+    "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at…",
+    "article_id": "a87483e22b0e0a9fe9d9",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "title": "Microsoft Teams now lets admins block custom file extensions",
+    "source": "bleepingcomputer.com",
+    "ts": 1798464536,
+    "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+    "article_id": "a10e6d78103dae6e5562",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "title": "2026 was the year that AI changed security forever",
+    "source": "arstechnica.com",
+    "ts": 1798462838,
+    "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+    "article_id": "0dedfcf6a7e464994fe2",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
     "title": "Academic publishing giant Springer Nature hit by cyberattack",
     "source": "bleepingcomputer.com",
@@ -126,6 +186,16 @@
     "ts": 1798380953,
     "summary": "شهدت صناعة المنتجات الاستهلاكية تحولاً ملحوظاً خلال العام الجاري مع تصاعد حركة جديدة أطلق عليها اسم “Vibe Printing”، وهي توجه يعتمد على الجمع بين تقنيات…",
     "article_id": "bde1cd045a160ca5a194",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/27/%d8%b9%d8%b7%d9%84-%d9%83%d9%84%d9%88%d8%af-%d9%81%d8%ad%d8%b5-%d8%a7%d9%84%d9%85%d9%84%d9%81%d8%a7%d8%aa/",
+    "title": "أنثروبيك تحذّر من احتمال فقدان ملفات أو تلفها بعد عطل في «كلود»",
+    "source": "aitnews.com",
+    "ts": 1798380138,
+    "summary": "دعت أنثروبيك إلى فحص ملفات جلسات «كلود» المستخدمة بين 14:40 و15:30 بتوقيت الإمارات يوم 27 ديسمبر، بما فيها الملفات التي حُفظت لاحقًا في الجلسات نفسها.…",
+    "article_id": "b9f7360dfa15817f854e",
     "lang": "ar",
     "kind": "media"
   },
@@ -866,6 +936,16 @@
     "ts": 1798068353,
     "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern…",
     "article_id": "5033ff6cca0bb9661e77",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "title": "I’m ready to hand my inbox over to AI",
+    "source": "theverge.com",
+    "ts": 1798067956,
+    "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I…",
+    "article_id": "5a5a3ce35c17703f7934",
     "lang": "en",
     "kind": "media"
   },
