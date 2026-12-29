@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+    "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+    "source": "techcrunch.com",
+    "ts": 1798573470,
+    "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now…",
+    "article_id": "eda3f939bf9f13e1c694",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "source": "bleepingcomputer.com",
+    "ts": 1798571852,
+    "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+    "article_id": "eaf74871c5d0baa0cae3",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
     "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
     "source": "arstechnica.com",
