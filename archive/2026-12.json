@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.tech-wd.com/wd/2026/12/29/%d9%87%d8%a7%d8%aa%d9%81-galaxy-a18-5g-%d9%8a%d8%aa%d9%81%d9%88%d9%82-%d8%b9%d9%84%d9%89-a17-5g-%d8%a8%d9%86%d8%ad%d9%88-17-%d9%81%d9%8a-%d8%b9%d9%85%d8%b1-%d8%a7%d9%84%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a/",
+    "title": "هاتف Galaxy A18 5G يتفوق على A17 5G بنحو 17% في عمر البطارية",
+    "source": "tech-wd.com",
+    "ts": 1798538015,
+    "summary": "يمنح ملصق الطاقة الأوروبي هاتف Galaxy A18 5G المرتقب من Samsung تحملاً يبلغ 51 ساعة و10 دقائق، مقابل 43 ساعة و52 دقيقة لهاتف Galaxy A17…",
+    "article_id": "24086ab02d7739f404f8",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/29/%d9%87%d8%a7%d8%aa%d9%81%d8%a7-honor-800-%d9%88honor-800-pro-max-%d9%8a%d8%b8%d9%87%d8%b1%d8%a7%d9%86-%d8%a8%d8%b1%d9%85%d9%88%d8%b2-%d8%a7%d9%84%d9%86%d8%b3%d8%ae-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/",
+    "title": "هاتفا Honor 800 وHonor 800 Pro Max يظهران برموز النسخ العالمية",
+    "source": "tech-wd.com",
+    "ts": 1798537853,
+    "summary": "ظهر هاتفا Honor 800 وHonor 800 Pro Max في قاعدة بيانات GSMA IMEI برقمي الطراز LIN-NX9 وLNP-NX9 على الترتيب، ما يرجح إعداد نسخ منهما للأسواق…",
+    "article_id": "924f5235c8ebae6fbba9",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.tech-wd.com/wd/2026/12/29/%d9%85%d9%82%d8%a7%d8%b1%d9%86%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-honor-x90-pro-max-%d9%88oppo-a7-ultra-%d9%88huawei-nova-17-se/",
+    "title": "مقارنة بين بطاريات Honor X90 Pro Max وOPPO A7 Ultra وHuawei Nova 17 SE",
+    "source": "tech-wd.com",
+    "ts": 1798537663,
+    "summary": "تتجه الشركات الصينية إلى بطاريات غير مألوفة في الهواتف الذكية، إذ تتجاوز السعة 11,000mAh في ثلاثة أجهزة بين مطروح ومرتقب، هي Honor X90 Pro Max…",
+    "article_id": "0669aa2edc0627e912cd",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "source": "bleepingcomputer.com",
+    "ts": 1798535792,
+    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and…",
+    "article_id": "f1b4936fcbbad5c8f66f",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
     "title": "Citrix discloses breach, urges customers to rotate credentials",
     "source": "bleepingcomputer.com",
