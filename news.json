@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+    "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+    "source": "arstechnica.com",
+    "ts": 1798567801,
+    "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+    "article_id": "c72f9d0df8ea6cc2ebbc",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
     "title": "Wyoming declares state of emergency after flood of cyberattacks",
     "source": "bleepingcomputer.com",
@@ -88,6 +98,26 @@
     "article_id": "64a5817d4bf0081474d5",
     "lang": "en",
     "kind": "media"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "title": "60 of our biggest announcements in 2026",
+    "source": "blog.google",
+    "ts": 1798556400,
+    "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "article_id": "2270658696fa7f50e7b7",
+    "lang": "en",
+    "kind": "official"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "title": "The latest AI news we announced in December 2026",
+    "source": "blog.google",
+    "ts": 1798556400,
+    "summary": "Here are Google’s latest AI updates from December 2026",
+    "article_id": "3a38614c1e110685cf66",
+    "lang": "en",
+    "kind": "official"
   },
   {
     "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
@@ -3177,16 +3207,6 @@
     "summary": "سامسونج تجهّز لإطلاق برنامج One UI 9.5 التجريبي لـ11 هاتف Galaxy جديد من مختلف الفئات، والطرح الرسمي ينتظر إعلان الشركة. التدوينة تحديث One UI 9.5…",
     "article_id": "f3db62ff005de932cc2b",
     "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-    "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-    "source": "arstechnica.com",
-    "ts": 1797768336,
-    "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
-    "article_id": "c50df3ec948c9e90edf9",
-    "lang": "en",
     "kind": "media"
   },
   {
