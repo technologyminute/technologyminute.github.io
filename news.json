@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "title": "Wyoming declares state of emergency after flood of cyberattacks",
+    "source": "bleepingcomputer.com",
+    "ts": 1798561963,
+    "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+    "article_id": "20719502430677a89b8d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+    "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+    "source": "theverge.com",
+    "ts": 1798561389,
+    "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped…",
+    "article_id": "403870212f3c798094aa",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+    "title": "Why nuclear startups are supersizing their small modular reactors",
+    "source": "techcrunch.com",
+    "ts": 1798561020,
+    "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost…",
+    "article_id": "69d3ac50a28095ea5e8e",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "source": "techcrunch.com",
+    "ts": 1798560300,
+    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest…",
+    "article_id": "21022bb6a336fa501dc3",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+    "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+    "source": "theverge.com",
+    "ts": 1798560290,
+    "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is…",
+    "article_id": "eb38f4030a2b0e16cab5",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+    "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+    "source": "techcrunch.com",
+    "ts": 1798560000,
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200…",
+    "article_id": "7fe297aeb7809d882a45",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
     "source": "techcrunch.com",
@@ -2620,16 +2680,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-    "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-    "source": "theverge.com",
-    "ts": 1797953934,
-    "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming…",
-    "article_id": "e88e12d069ac702f9fc0",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
     "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
     "source": "bleepingcomputer.com",
@@ -2656,16 +2706,6 @@
     "ts": 1797951600,
     "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing…",
     "article_id": "9b477168eaddfa0822e2",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-    "title": "How China’s EVs became an existential threat to the US",
-    "source": "theverge.com",
-    "ts": 1797951440,
-    "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim…",
-    "article_id": "8f6a8caeaae5522c1271",
     "lang": "en",
     "kind": "media"
   },
@@ -2790,42 +2830,12 @@
     "kind": "media"
   },
   {
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "source": "techcrunch.com",
-    "ts": 1797890148,
-    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in…",
-    "article_id": "d6a857fefe9d04c76ddc",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-    "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-    "source": "techcrunch.com",
-    "ts": 1797889562,
-    "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-    "article_id": "1d698408f801d81eea21",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
     "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
     "source": "arstechnica.com",
     "ts": 1797889478,
     "summary": "Developers are turning free data export into shareable cards.",
     "article_id": "3ecd191bae41a4bdba1d",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-    "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-    "source": "techcrunch.com",
-    "ts": 1797889260,
-    "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even…",
-    "article_id": "f2d160170a4bb9f2a6d3",
     "lang": "en",
     "kind": "media"
   },
@@ -3056,16 +3066,6 @@
     "ts": 1797866350,
     "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
     "article_id": "fb3ed392f9ffda6902e4",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-    "source": "bleepingcomputer.com",
-    "ts": 1797865271,
-    "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials…",
-    "article_id": "656b04257dac10fd5b0d",
     "lang": "en",
     "kind": "media"
   },
