@@ -1,13 +1,53 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "source": "bleepingcomputer.com",
+    "ts": 1798555390,
+    "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+    "article_id": "2f3dff4861db88dad43e",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+    "title": "A new app tries to redefine your relationship with phone calls",
+    "source": "theverge.com",
+    "ts": 1798554955,
+    "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's…",
+    "article_id": "34a2a7d0fa9c1b56b9ba",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "source": "theverge.com",
+    "ts": 1798553879,
+    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put…",
+    "article_id": "4ba18e54e15e3f2b188d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
     "title": "PlayStation has been training AI on your personal data for months",
     "source": "theverge.com",
-    "ts": 1798552634,
-    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only…",
+    "ts": 1798553643,
+    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing…",
     "article_id": "410813efb31a7a331ce8",
     "lang": "en",
     "kind": "media"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "source": "blog.google",
+    "ts": 1798552800,
+    "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+    "article_id": "06faff96d109c16e45df",
+    "lang": "en",
+    "kind": "official"
   },
   {
     "url": "https://aitnews.com/2026/12/29/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%82%d8%a7%d8%a8%d8%b6-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8-%d8%aa%d8%b3%d9%84%d8%a7/",
@@ -196,16 +236,6 @@
     "ts": 1798497028,
     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against…",
     "article_id": "107c36ddee9dc6cb5720",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-    "title": "A new app wants to redefine your relationship with phone calls",
-    "source": "theverge.com",
-    "ts": 1798493900,
-    "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's…",
-    "article_id": "34a2a7d0fa9c1b56b9ba",
     "lang": "en",
     "kind": "media"
   },
@@ -1556,16 +1586,6 @@
     "ts": 1798057162,
     "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
     "article_id": "fbf40d3e5166d55d4ef4",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-    "title": "A guide to Congress’ big plans for Big Tech",
-    "source": "theverge.com",
-    "ts": 1798056991,
-    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put…",
-    "article_id": "4ba18e54e15e3f2b188d",
     "lang": "en",
     "kind": "media"
   },
@@ -3086,16 +3106,6 @@
     "ts": 1797854451,
     "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
     "article_id": "d38cc4fdf18feafc4e4f",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-    "title": "European railway operator Eurostar discloses data breach",
-    "source": "bleepingcomputer.com",
-    "ts": 1797853082,
-    "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number…",
-    "article_id": "bc5697cd3cf6469ea80d",
     "lang": "en",
     "kind": "media"
   },
