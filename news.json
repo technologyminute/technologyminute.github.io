@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+    "title": "RFK Jr. may have exacerbated partisan polarization on antidepressants",
+    "source": "arstechnica.com",
+    "ts": 1798576900,
+    "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+    "article_id": "27fc28df53624caf404e",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "source": "bleepingcomputer.com",
+    "ts": 1798576605,
+    "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed…",
+    "article_id": "4366badecf792280f136",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "source": "techcrunch.com",
+    "ts": 1798575300,
+    "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within…",
+    "article_id": "aedbdae572fdea415c62",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
     "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
     "source": "techcrunch.com",
@@ -2750,16 +2780,6 @@
     "kind": "media"
   },
   {
-    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "title": "Are we in the middle of the next crypto war?",
-    "source": "techcrunch.com",
-    "ts": 1797951600,
-    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing…",
-    "article_id": "9b477168eaddfa0822e2",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
     "title": "Bringing real-time security oversight to AI agents",
     "source": "blog.google",
@@ -3080,16 +3100,6 @@
     "kind": "official"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-    "title": "Coinbase data breach exposes customer KYC verification information",
-    "source": "bleepingcomputer.com",
-    "ts": 1797866815,
-    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know…",
-    "article_id": "5a3717a4d30f89e08ca3",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
     "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
     "source": "arstechnica.com",
@@ -3128,16 +3138,6 @@
     "article_id": "9935b53850acd7226995",
     "lang": "en",
     "kind": "official"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-    "source": "arstechnica.com",
-    "ts": 1797854451,
-    "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-    "article_id": "d38cc4fdf18feafc4e4f",
-    "lang": "en",
-    "kind": "media"
   },
   {
     "url": "https://openai.com/index/gpt-ada-physics",
