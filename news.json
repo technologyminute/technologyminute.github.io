@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "source": "bleepingcomputer.com",
+    "ts": 1798532098,
+    "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+    "article_id": "e19ccfcf9c60494b20ad",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.tech-wd.com/wd/2026/12/29/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-redmi-turbo-6-%d9%82%d8%af-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-200mp-%d9%88%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-9000mah/",
     "title": "تسريب: Redmi Turbo 6 قد يأتي بكاميرا 200MP وبطارية 9,000mAh",
     "source": "tech-wd.com",
@@ -3156,16 +3166,6 @@
     "ts": 1797693992,
     "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments…",
     "article_id": "69409391dcca332bda76",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-    "source": "bleepingcomputer.com",
-    "ts": 1797693454,
-    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-    "article_id": "6ef2aa8a40362a04aa78",
     "lang": "en",
     "kind": "media"
   },
