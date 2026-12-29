@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "title": "PlayStation has been training AI on your personal data for months",
+    "source": "theverge.com",
+    "ts": 1798552634,
+    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only…",
+    "article_id": "410813efb31a7a331ce8",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/29/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%82%d8%a7%d8%a8%d8%b6-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8-%d8%aa%d8%b3%d9%84%d8%a7/",
+    "title": "تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة تسلا",
+    "source": "aitnews.com",
+    "ts": 1798552212,
+    "summary": "يشمل التحقيق الأمريكي خمسة طرز من تسلا بعدما أبلغ أهالٍ عن تعذّر فتح الأبواب من الخارج للوصول إلى أطفالهم. ولم يصدر قرار استدعاء في هذا…",
+    "article_id": "5f86f054fca2bf2ee84e",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/29/%d9%83%d9%84%d9%88%d8%af-%d9%81%d8%ad%d8%b5-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9/",
+    "title": "أنثروبيك توقف فحص أجهزة مستخدمي «كلود» وتكشف ما جمعته من الحواسيب",
+    "source": "aitnews.com",
+    "ts": 1798551948,
+    "summary": "أوقفت أنثروبيك اختبارًا شمل أقل من 10% من الحسابات الشخصية في «كلود» للحاسوب. وظهرت تحديثات لآيفون وأندرويد لم توضّح الشركة إن كانت تزيل شفرة الفحص.…",
+    "article_id": "e2b2747f83943a405163",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/29/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b3%d9%8a%d8%aa%d8%b1%d9%8a%d9%83%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9/",
+    "title": "سيتريكس تدعو إلى تغيير مفاتيح الوصول بعد اختراق خدمتها",
+    "source": "aitnews.com",
+    "ts": 1798551535,
+    "summary": "نسخ مهاجم بيانات بعض عملاء خدمة «سيتريكس» لإدارة الأجهزة. ودعت الشركة جميع مستخدمي النسخة السحابية إلى استبدال مفاتيح الوصول ومراجعة نشاط الحسابات منذ 24 ديسمبر.…",
+    "article_id": "c25c4b1c12be5f978c75",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/29/%d8%b3%d8%b1%d8%b9%d8%a9-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+    "title": "«هيومين شات» يتصدر سرعة استجابة خدمات الذكاء الاصطناعي في السعودية",
+    "source": "aitnews.com",
+    "ts": 1798549416,
+    "summary": "تقرير هيئة الاتصالات لعام 2026 يرصد تصدّر هيومين شات سرعة استجابة خدمات الذكاء الاصطناعي في السعودية، وديب سيك زمن الوصول إلى الواجهات البرمجية. نُشر المقال…",
+    "article_id": "31304da0248896119ca5",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+    "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+    "source": "arstechnica.com",
+    "ts": 1798549218,
+    "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+    "article_id": "37b7c787d55b20ed8bc6",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
     "title": "Red Hat takes Ansible Galaxy offline following security breach",
     "source": "bleepingcomputer.com",
@@ -136,6 +196,16 @@
     "ts": 1798497028,
     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against…",
     "article_id": "107c36ddee9dc6cb5720",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+    "title": "A new app wants to redefine your relationship with phone calls",
+    "source": "theverge.com",
+    "ts": 1798493900,
+    "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's…",
+    "article_id": "34a2a7d0fa9c1b56b9ba",
     "lang": "en",
     "kind": "media"
   },
@@ -1490,6 +1560,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "source": "theverge.com",
+    "ts": 1798056991,
+    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put…",
+    "article_id": "4ba18e54e15e3f2b188d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
     "title": "Tesla delivers its first Cybercab to a private customer",
     "source": "techcrunch.com",
@@ -1616,6 +1696,16 @@
     "ts": 1798046999,
     "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come…",
     "article_id": "aab4d1f5e380426b900a",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "source": "theverge.com",
+    "ts": 1798046922,
+    "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do,…",
+    "article_id": "b693adb911cd1e4fee1b",
     "lang": "en",
     "kind": "media"
   },
@@ -2016,6 +2106,16 @@
     "ts": 1797985878,
     "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree.…",
     "article_id": "113c9e09523670583be8",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+    "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+    "source": "theverge.com",
+    "ts": 1797984578,
+    "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it…",
+    "article_id": "61143574474330525ec6",
     "lang": "en",
     "kind": "media"
   },
@@ -2520,26 +2620,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
-    "title": "Amazon is now knocking more than 80 percent off select streaming services",
-    "source": "theverge.com",
-    "ts": 1797951212,
-    "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week…",
-    "article_id": "b5f6f2518aff68648a99",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-    "title": "Cheap stuff that doesn’t suck, take 4",
-    "source": "theverge.com",
-    "ts": 1797950651,
-    "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some…",
-    "article_id": "8a01bee9d327cf720ce4",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
     "title": "Bringing real-time security oversight to AI agents",
     "source": "blog.google",
@@ -2580,16 +2660,6 @@
     "kind": "media"
   },
   {
-    "url": "https://aitnews.com/2026/12/22/%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%a6%d9%82-%d8%af%d9%88%d9%86-%d8%a7%d9%84%d9%8a%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
-    "title": "جنرال موتورز تتيح «سوبر كروز» لمساعدة السائق في السعودية",
-    "source": "aitnews.com",
-    "ts": 1797941498,
-    "summary": "جنرال موتورز تتيح «سوبر كروز» في السعودية على أكثر من 36 ألف كيلومتر من الطرق المتوافقة، مع ضرورة انتباه السائق للطريق واستعداده للتحكم بالمركبة. نُشر…",
-    "article_id": "f42e57266fe53b8c7b90",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
     "url": "https://openai.com/index/openai-safety-cases-update",
     "title": "An update on OpenAI’s approach to safety cases",
     "source": "openai.com",
@@ -2600,32 +2670,12 @@
     "kind": "official"
   },
   {
-    "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-    "title": "The smart home in 2026 was all talk",
-    "source": "theverge.com",
-    "ts": 1797938225,
-    "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once…",
-    "article_id": "09c1fcf9a84d5331ee81",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
     "source": "bleepingcomputer.com",
     "ts": 1797937891,
     "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center…",
     "article_id": "a975261c6ae60f38284c",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-    "title": "Meta Muses can now talk to each other",
-    "source": "theverge.com",
-    "ts": 1797936082,
-    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your…",
-    "article_id": "cc1108cc3182595c3385",
     "lang": "en",
     "kind": "media"
   },
@@ -2660,26 +2710,6 @@
     "kind": "media"
   },
   {
-    "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%85%d8%b4%d9%87%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%86%d9%8a-%d9%81%d9%8a-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-2026/",
-    "title": "سوريا في 2026.. كيف تغيّر المشهد التقني؟",
-    "source": "aitnews.com",
-    "ts": 1797911050,
-    "summary": "يرصد التقرير ما تغيّر في سوريا خلال 2026، من مشروعات الألياف الضوئية وترخيص «ستارلينك» إلى قبول بطاقات الدفع الدولية ورقمنة الخدمات الحكومية، وما بقي قيد…",
-    "article_id": "64454674ded724b1057b",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-    "title": "The Arc browser is dead. It’s also everywhere",
-    "source": "theverge.com",
-    "ts": 1797907089,
-    "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five…",
-    "article_id": "49736c2e384e4d65c6ba",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://openai.com/index/opening-an-openai-office-in-canada",
     "title": "Opening an OpenAI Office in Canada",
     "source": "openai.com",
@@ -2688,26 +2718,6 @@
     "article_id": "f0d10c2831494cc6f6ac",
     "lang": "en",
     "kind": "official"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d8%aa%d9%82%d8%a7%d8%b7-%d9%85%d8%b9%d8%b2%d8%b2-%d8%a7%d9%84%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/",
-    "title": "سبيس إكس تلتقط معزّز «سوبر هيفي» من الجيل الثالث للمرة الأولى",
-    "source": "aitnews.com",
-    "ts": 1797894356,
-    "summary": "التقطت سبيس إكس معزّز «سوبر هيفي» من الجيل الثالث لأول مرة، وأكملت «ستارشيب» نشر 24 قمرًا لشبكة «ستارلينك» واجتازت أول فحص في المدار. نُشر المقال…",
-    "article_id": "dde46328c14c03d18535",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/22/%d8%a5%d8%aa%d8%a7%d8%ad%d8%a9-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a7%d9%84%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a/",
-    "title": "OpenAI تتيح نموذج GPT-6.2 Cyber لمؤسسات مختارة بموافقة خاصة",
-    "source": "aitnews.com",
-    "ts": 1797894294,
-    "summary": "تشترط OpenAI موافقة إضافية لاستخدام GPT-6.2 Cyber حتى للمؤسسات المنضمّة إلى برنامجها الأمني. وتقول إن النموذج يستطيع اختبار الإصلاحات دون الحاجة إلى الشيفرة المصدرية. نُشر…",
-    "article_id": "fc00a3f37aa7559c58a6",
-    "lang": "ar",
-    "kind": "media"
   },
   {
     "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
@@ -3166,16 +3176,6 @@
     "ts": 1797768336,
     "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
     "article_id": "c50df3ec948c9e90edf9",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-    "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-    "source": "arstechnica.com",
-    "ts": 1797716790,
-    "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.",
-    "article_id": "0c3f8b3731467d2c4d15",
     "lang": "en",
     "kind": "media"
   },
