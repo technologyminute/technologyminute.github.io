@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "source": "theverge.com",
+    "ts": 1798542689,
+    "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that…",
+    "article_id": "5f7be6b405c87c77a556",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "title": "Microsoft Defender fails to block malicious sites on iPhones",
+    "source": "bleepingcomputer.com",
+    "ts": 1798541810,
+    "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web…",
+    "article_id": "78317cad05ec47a923fe",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.tech-wd.com/wd/2026/12/29/%d9%87%d8%a7%d8%aa%d9%81-galaxy-a18-5g-%d9%8a%d8%aa%d9%81%d9%88%d9%82-%d8%b9%d9%84%d9%89-a17-5g-%d8%a8%d9%86%d8%ad%d9%88-17-%d9%81%d9%8a-%d8%b9%d9%85%d8%b1-%d8%a7%d9%84%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a/",
     "title": "هاتف Galaxy A18 5G يتفوق على A17 5G بنحو 17% في عمر البطارية",
     "source": "tech-wd.com",

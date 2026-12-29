@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "source": "theverge.com",
+    "ts": 1798542689,
+    "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that…",
+    "article_id": "5f7be6b405c87c77a556",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "title": "Microsoft Defender fails to block malicious sites on iPhones",
+    "source": "bleepingcomputer.com",
+    "ts": 1798541810,
+    "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web…",
+    "article_id": "78317cad05ec47a923fe",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.tech-wd.com/wd/2026/12/29/%d9%87%d8%a7%d8%aa%d9%81-galaxy-a18-5g-%d9%8a%d8%aa%d9%81%d9%88%d9%82-%d8%b9%d9%84%d9%89-a17-5g-%d8%a8%d9%86%d8%ad%d9%88-17-%d9%81%d9%8a-%d8%b9%d9%85%d8%b1-%d8%a7%d9%84%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a/",
     "title": "هاتف Galaxy A18 5G يتفوق على A17 5G بنحو 17% في عمر البطارية",
     "source": "tech-wd.com",
@@ -2660,16 +2680,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-    "title": "Nvidia scandal propels Congress to crack down on chip exports",
-    "source": "theverge.com",
-    "ts": 1797894326,
-    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united…",
-    "article_id": "aa140ca0ac26bc4af93f",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://aitnews.com/2026/12/22/%d8%a5%d8%aa%d8%a7%d8%ad%d8%a9-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a7%d9%84%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a/",
     "title": "OpenAI تتيح نموذج GPT-6.2 Cyber لمؤسسات مختارة بموافقة خاصة",
     "source": "aitnews.com",
@@ -3137,16 +3147,6 @@
     "summary": "سامسونج تجهّز لإطلاق برنامج One UI 9.5 التجريبي لـ11 هاتف Galaxy جديد من مختلف الفئات، والطرح الرسمي ينتظر إعلان الشركة. التدوينة تحديث One UI 9.5…",
     "article_id": "f3db62ff005de932cc2b",
     "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-    "source": "bleepingcomputer.com",
-    "ts": 1797780404,
-    "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil…",
-    "article_id": "64c9a29ff2bc00dc7a36",
-    "lang": "en",
     "kind": "media"
   },
   {
