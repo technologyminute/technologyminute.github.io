@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "title": "Red Hat takes Ansible Galaxy offline following security breach",
+    "source": "bleepingcomputer.com",
+    "ts": 1798547322,
+    "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+    "article_id": "384c237ec4143596b020",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+    "title": "Film Technica: Our top picks for the best films of 2026",
+    "source": "arstechnica.com",
+    "ts": 1798545615,
+    "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+    "article_id": "197790bfb527e37fb06d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "title": "Anthropic removes Claude feature that silently scanned your devices",
     "source": "theverge.com",
@@ -2906,6 +2926,16 @@
     "ts": 1797886975,
     "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and…",
     "article_id": "6bbd18f9053e9eff3f20",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+    "title": "The movies we couldn’t stop talking about in 2026",
+    "source": "theverge.com",
+    "ts": 1797886607,
+    "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone -…",
+    "article_id": "b0a03eb6cb41adb4d637",
     "lang": "en",
     "kind": "media"
   },
