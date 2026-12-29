@@ -1,11 +1,31 @@
 [
   {
-    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "source": "techcrunch.com",
+    "ts": 1798559100,
+    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where…",
+    "article_id": "9029bbdd3760f7fef05a",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
     "source": "bleepingcomputer.com",
-    "ts": 1798555390,
-    "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-    "article_id": "2f3dff4861db88dad43e",
+    "ts": 1798556416,
+    "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence…",
+    "article_id": "61e898a4bad8cab8ca99",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+    "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+    "source": "techcrunch.com",
+    "ts": 1798556400,
+    "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here…",
+    "article_id": "64a5817d4bf0081474d5",
     "lang": "en",
     "kind": "media"
   },
@@ -13,9 +33,19 @@
     "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
     "title": "A new app tries to redefine your relationship with phone calls",
     "source": "theverge.com",
-    "ts": 1798554955,
+    "ts": 1798555490,
     "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's…",
     "article_id": "34a2a7d0fa9c1b56b9ba",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "source": "bleepingcomputer.com",
+    "ts": 1798555390,
+    "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+    "article_id": "2f3dff4861db88dad43e",
     "lang": "en",
     "kind": "media"
   },
@@ -2800,26 +2830,6 @@
     "kind": "media"
   },
   {
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "source": "techcrunch.com",
-    "ts": 1797888940,
-    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "article_id": "66b63f25964e89ff2227",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-    "source": "techcrunch.com",
-    "ts": 1797888669,
-    "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in…",
-    "article_id": "4b23715598a5dd837cb3",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
     "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
     "source": "arstechnica.com",
@@ -3088,16 +3098,6 @@
     "article_id": "9935b53850acd7226995",
     "lang": "en",
     "kind": "official"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-    "title": "Nestlé data breach exposed information of 1 million accounts",
-    "source": "bleepingcomputer.com",
-    "ts": 1797857784,
-    "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses…",
-    "article_id": "b2bcd6346d2677357b26",
-    "lang": "en",
-    "kind": "media"
   },
   {
     "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
