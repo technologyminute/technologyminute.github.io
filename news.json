@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "source": "bleepingcomputer.com",
+    "ts": 1798622192,
+    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+    "article_id": "e302be09ecac19b06e7d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
     "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
     "source": "bleepingcomputer.com",
@@ -2976,16 +2986,6 @@
     "ts": 1797880084,
     "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
     "article_id": "ca91afae2c586c19c11d",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-    "source": "bleepingcomputer.com",
-    "ts": 1797879779,
-    "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-    "article_id": "64d0ad083c16361eb640",
     "lang": "en",
     "kind": "media"
   },
