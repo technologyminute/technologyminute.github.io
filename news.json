@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "source": "bleepingcomputer.com",
+    "ts": 1798635112,
+    "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux…",
+    "article_id": "3adb4cae8fc3e5631508",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/30/%d8%ac%d9%88%d8%ac%d9%84-%d8%b3%d8%b1%d9%82%d8%a9-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-%d8%ac%d9%8a%d9%85%d9%8a%d9%86%d9%8a-4/",
+    "title": "جوجل تكشف سرقة أجزاء من شيفرة نموذجين لـ«جيميني 4»",
+    "source": "aitnews.com",
+    "ts": 1798632536,
+    "summary": "حصل مهاجم على شيفرة من «هيدروجين» و«كربون» بعد اختراق بيئة اختبار سحابية. ولم ترصد جوجل وصولًا إلى بيانات المستخدمين أو التدريب، فيما لم تحسم مصير…",
+    "article_id": "04c219963c8b06684c8f",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/30/%d8%a7%d9%84%d8%ab%d9%82%d8%a9-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%88%d9%83%d9%8a%d9%84/",
+    "title": "ما الذي يمنح الذكاء الاصطناعي قيمته الحقيقية",
+    "source": "aitnews.com",
+    "ts": 1798632317,
+    "summary": "يتناول تي إم روه في مقال رأي حدود تفويض المهام إلى الذكاء الاصطناعي الوكيل، ويشرح كيف تعتزم سامسونج مراعاة تفضيلات أفراد الأسرة في جهاز تلفاز…",
+    "article_id": "52664929fc25db58abbf",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+    "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+    "source": "arstechnica.com",
+    "ts": 1798632004,
+    "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+    "article_id": "da75935d44115504efcc",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
     "source": "theverge.com",
@@ -1840,6 +1880,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "title": "The year AI hacked it all",
+    "source": "theverge.com",
+    "ts": 1798052942,
+    "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters…",
+    "article_id": "0663f045dc6f9026c94b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
     "title": "One of the most intricate planetary missions ever stung by its own complexity",
     "source": "arstechnica.com",
@@ -2590,16 +2640,6 @@
     "kind": "official"
   },
   {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-    "title": "The AI race to where?",
-    "source": "theverge.com",
-    "ts": 1797966290,
-    "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great…",
-    "article_id": "7998aa4757501d6d13b4",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://openai.com/index/chatgpt-financial-services-updates",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "source": "openai.com",
@@ -2756,26 +2796,6 @@
     "ts": 1797954375,
     "summary": "قدّر مصدر لرويترز قيمة تعهّدات شراء رقاقات إنتل في الصين بما بين 16 و22 مليار دولار. وتقدّمت شركات حوسبة سحابية بطلبيات لم يُكشف عن حجمها.…",
     "article_id": "e45e47c5978c1a080013",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/22/%d9%83%d9%8a%d9%85%d9%8a-%d9%81%d9%84%d8%a7%d8%b4-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a/",
-    "title": "مون شوت تطرح Kimi K3.2 Flash بسياق مليون رمز ودعم لرقاقات هواوي",
-    "source": "aitnews.com",
-    "ts": 1797954272,
-    "summary": "بدأ طرح Kimi K3.2 Flash في تطبيقات كيمي، فيما يترقّب المطوّرون إتاحة واجهة البرمجة خلال أسابيع بسعر 30 سنتًا لكل مليون رمز إدخال و1.20 دولار…",
-    "article_id": "d24162b12990d80a2de9",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/22/%d8%b9%d8%b7%d9%84-%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%af%d8%ae%d9%88%d9%84/",
-    "title": "خدمات إكس بوكس تبدأ بالتعافي بعد عطل منع لاعبين من تسجيل الدخول",
-    "source": "aitnews.com",
-    "ts": 1797954102,
-    "summary": "انقطع اتصال بعض اللاعبين بإكس بوكس لايف، وتعذّر على آخرين تشغيل ألعابهم. وبعد نحو أربع ساعات من البلاغات الأولى، أعلنت مايكروسوفت بدء تعافي الخدمة تدريجيًا.…",
-    "article_id": "741b7aac9f2dec438e3c",
     "lang": "ar",
     "kind": "media"
   },
@@ -2940,16 +2960,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-    "source": "bleepingcomputer.com",
-    "ts": 1797886975,
-    "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and…",
-    "article_id": "6bbd18f9053e9eff3f20",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
     "title": "Robots build solar farms as US solar power growth faces labor shortage",
     "source": "arstechnica.com",
@@ -3106,16 +3116,6 @@
     "ts": 1797866350,
     "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
     "article_id": "fb3ed392f9ffda6902e4",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-    "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-    "source": "arstechnica.com",
-    "ts": 1797864067,
-    "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
-    "article_id": "5d5b229ad01fe96a3027",
     "lang": "en",
     "kind": "media"
   },

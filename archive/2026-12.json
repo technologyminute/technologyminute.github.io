@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "source": "bleepingcomputer.com",
+    "ts": 1798635112,
+    "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux…",
+    "article_id": "3adb4cae8fc3e5631508",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/30/%d8%ac%d9%88%d8%ac%d9%84-%d8%b3%d8%b1%d9%82%d8%a9-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-%d8%ac%d9%8a%d9%85%d9%8a%d9%86%d9%8a-4/",
+    "title": "جوجل تكشف سرقة أجزاء من شيفرة نموذجين لـ«جيميني 4»",
+    "source": "aitnews.com",
+    "ts": 1798632536,
+    "summary": "حصل مهاجم على شيفرة من «هيدروجين» و«كربون» بعد اختراق بيئة اختبار سحابية. ولم ترصد جوجل وصولًا إلى بيانات المستخدمين أو التدريب، فيما لم تحسم مصير…",
+    "article_id": "04c219963c8b06684c8f",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2026/12/30/%d8%a7%d9%84%d8%ab%d9%82%d8%a9-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%88%d9%83%d9%8a%d9%84/",
+    "title": "ما الذي يمنح الذكاء الاصطناعي قيمته الحقيقية",
+    "source": "aitnews.com",
+    "ts": 1798632317,
+    "summary": "يتناول تي إم روه في مقال رأي حدود تفويض المهام إلى الذكاء الاصطناعي الوكيل، ويشرح كيف تعتزم سامسونج مراعاة تفضيلات أفراد الأسرة في جهاز تلفاز…",
+    "article_id": "52664929fc25db58abbf",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+    "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+    "source": "arstechnica.com",
+    "ts": 1798632004,
+    "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+    "article_id": "da75935d44115504efcc",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
     "source": "theverge.com",
@@ -1836,6 +1876,16 @@
     "ts": 1798054021,
     "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing…",
     "article_id": "b7ce40b51f2cb612504e",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "title": "The year AI hacked it all",
+    "source": "theverge.com",
+    "ts": 1798052942,
+    "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters…",
+    "article_id": "0663f045dc6f9026c94b",
     "lang": "en",
     "kind": "media"
   },
