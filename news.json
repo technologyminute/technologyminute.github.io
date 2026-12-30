@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "source": "bleepingcomputer.com",
+    "ts": 1798618451,
+    "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like…",
+    "article_id": "587a6d821979789c22b5",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "source": "techcrunch.com",
@@ -3066,16 +3076,6 @@
     "ts": 1797872071,
     "summary": "The earliest stars were built with little beyond hydrogen and helium.",
     "article_id": "3a291070e24369600646",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-    "title": "LastPass warns of new phishing attacks targeting master passwords",
-    "source": "bleepingcomputer.com",
-    "ts": 1797868881,
-    "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-    "article_id": "70e7cc9552d3c1ac57bd",
     "lang": "en",
     "kind": "media"
   },
