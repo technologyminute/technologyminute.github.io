@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+    "title": "Is Kalshi stacked against the little guy?",
+    "source": "techcrunch.com",
+    "ts": 1798656586,
+    "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+    "article_id": "d67d72da1e035c40b8f6",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "title": "Trump signs ban on prediction market gambling involving war and death",
+    "source": "theverge.com",
+    "ts": 1798655125,
+    "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered…",
+    "article_id": "222bf6488e27452ecea4",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
     "title": "The worst hacks, breaches, and cyberattacks of 2026",
     "source": "techcrunch.com",
@@ -2310,16 +2330,6 @@
     "kind": "media"
   },
   {
-    "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-    "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-    "source": "techcrunch.com",
-    "ts": 1798035872,
-    "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-    "article_id": "be0fc0f8f0748a0e7fdb",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://www.tech-wd.com/wd/2026/12/23/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%a4%d9%83%d8%af-%d9%88%d8%b5%d9%88%d9%84-%d8%b3%d8%b7%d9%88%d8%b9-%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-qd-oled-%d8%a5%d9%84%d9%89-5200-%d8%b4%d9%85%d8%b9/",
     "title": "سامسونج تؤكد وصول سطوع شاشات QD-OLED إلى 5200 شمعة في 2027",
     "source": "tech-wd.com",
@@ -2636,16 +2646,6 @@
     "ts": 1797978619,
     "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
     "article_id": "aac9ac2416e8adc2832f",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-    "title": "Meta is glasslighting me on smart glasses privacy",
-    "source": "theverge.com",
-    "ts": 1797977194,
-    "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a…",
-    "article_id": "7caa49f7c80008790854",
     "lang": "en",
     "kind": "media"
   },
