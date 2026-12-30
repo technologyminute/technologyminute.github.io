@@ -1,5 +1,55 @@
 [
   {
+    "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+    "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+    "source": "techcrunch.com",
+    "ts": 1798645398,
+    "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+    "article_id": "8fae897d2c03e4c0baa8",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "source": "theverge.com",
+    "ts": 1798644421,
+    "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the…",
+    "article_id": "ba7e50009db05936b359",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "source": "techcrunch.com",
+    "ts": 1798644420,
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "article_id": "abdceff32b3e1f275acb",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "source": "bleepingcomputer.com",
+    "ts": 1798644378,
+    "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about…",
+    "article_id": "57c79ee1ef3be58aa47d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+    "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+    "source": "techcrunch.com",
+    "ts": 1798642800,
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield…",
+    "article_id": "8d63cb3f561577088edd",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
     "source": "theverge.com",
@@ -2570,16 +2620,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-    "title": "The year wearables got creepy",
-    "source": "theverge.com",
-    "ts": 1797977123,
-    "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum…",
-    "article_id": "dd29c0e1b5bd88c9b76e",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
     "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
     "source": "bleepingcomputer.com",
@@ -2626,16 +2666,6 @@
     "ts": 1797971445,
     "summary": "The privilege escalation flaw dates back to December 2018.",
     "article_id": "f05c85e3c5b7cc31a36d",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-    "title": "SpaceX recovered Starship and its booster together for the first time",
-    "source": "techcrunch.com",
-    "ts": 1797971412,
-    "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-    "article_id": "6e7783f34ffab886e99d",
     "lang": "en",
     "kind": "media"
   },
@@ -2690,16 +2720,6 @@
     "kind": "media"
   },
   {
-    "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-    "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-    "source": "techcrunch.com",
-    "ts": 1797960073,
-    "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-    "article_id": "2d4228406d3d1017a600",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
     "source": "arstechnica.com",
@@ -2717,16 +2737,6 @@
     "summary": "اختار «LAB7» التابع لأرامكو 10 شركات من أكثر من 2500 شركة ناشئة، ضمن تحدي الذكاء الاصطناعي الصناعي وأشباه الموصلات، بالتعاون مع منصة «UpLink». نُشر المقال…",
     "article_id": "2bd6a98c4995a6fe49b5",
     "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-    "source": "techcrunch.com",
-    "ts": 1797957710,
-    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-    "article_id": "4f28525cabac4d26b028",
-    "lang": "en",
     "kind": "media"
   },
   {
@@ -2896,16 +2906,6 @@
     "ts": 1797937891,
     "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center…",
     "article_id": "a975261c6ae60f38284c",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-    "source": "bleepingcomputer.com",
-    "ts": 1797933905,
-    "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-    "article_id": "274032c4af2c78e38291",
     "lang": "en",
     "kind": "media"
   },
