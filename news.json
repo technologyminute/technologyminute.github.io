@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "source": "theverge.com",
+    "ts": 1798640927,
+    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person…",
+    "article_id": "8fc32d8966601f43d36d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
     "title": "Apache Software Foundation discloses breach, resets credentials",
     "source": "bleepingcomputer.com",
@@ -1850,6 +1860,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+    "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+    "source": "theverge.com",
+    "ts": 1798066330,
+    "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette…",
+    "article_id": "ad66a668ea4722baedb2",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "source": "techcrunch.com",
@@ -2560,16 +2580,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-    "source": "theverge.com",
-    "ts": 1797974832,
-    "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices,…",
-    "article_id": "ba9cbd0d1dabc4cfcc98",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
     "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
     "source": "bleepingcomputer.com",
@@ -2636,16 +2646,6 @@
     "ts": 1797969305,
     "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
     "article_id": "fb38a45e5bf937bfb54d",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-    "title": "Mathematicians challenge OpenAI to show its receipts",
-    "source": "theverge.com",
-    "ts": 1797969264,
-    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal…",
-    "article_id": "649f4c9ce0404bf60b01",
     "lang": "en",
     "kind": "media"
   },
