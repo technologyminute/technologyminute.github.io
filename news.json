@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "source": "bleepingcomputer.com",
+    "ts": 1798670848,
+    "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that…",
+    "article_id": "3fee2b81669429e6ae3d",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%b4%d8%b1%d9%83%d8%a9-spacex-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d8%aa-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-anthropic-%d8%b3%d8%b1%d8%a7%d9%8b-%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-grok/",
     "title": "شركة SpaceX استخدمت نماذج Anthropic سراً لتدريب Grok",
     "source": "tech-wd.com",
@@ -2996,16 +3006,6 @@
     "ts": 1797948741,
     "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
     "article_id": "47245b4c3d628f47ba29",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-    "title": "Archetyp dark web marketplace admin gets nine years in prison",
-    "source": "bleepingcomputer.com",
-    "ts": 1797941854,
-    "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison…",
-    "article_id": "3e2165c83fe6763132b3",
     "lang": "en",
     "kind": "media"
   },
