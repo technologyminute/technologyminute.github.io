@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+    "title": "The worst hacks, breaches, and cyberattacks of 2026",
+    "source": "techcrunch.com",
+    "ts": 1798650300,
+    "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents…",
+    "article_id": "3ca67f596e0ba31678ed",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "source": "theverge.com",
+    "ts": 1798650249,
+    "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the…",
+    "article_id": "ba7e50009db05936b359",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
     "title": "Geothermal promises to start reshaping the grid in 2027",
     "source": "techcrunch.com",
@@ -26,16 +46,6 @@
     "ts": 1798645398,
     "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
     "article_id": "8fae897d2c03e4c0baa8",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-    "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-    "source": "theverge.com",
-    "ts": 1798644421,
-    "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the…",
-    "article_id": "ba7e50009db05936b359",
     "lang": "en",
     "kind": "media"
   },
