@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "source": "bleepingcomputer.com",
+    "ts": 1798733651,
+    "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini…",
+    "article_id": "58c9aaacdb16caa325b2",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+    "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+    "source": "techcrunch.com",
+    "ts": 1798733400,
+    "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+    "article_id": "789ba53d43d9107d8a31",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+    "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+    "source": "techcrunch.com",
+    "ts": 1798732800,
+    "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as…",
+    "article_id": "0574c65b252db219f11b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "source": "bleepingcomputer.com",
+    "ts": 1798732187,
+    "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+    "article_id": "58bff2b7022783af726e",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
     "title": "Zoho confirms data breach after hackers compromise employee accounts",
     "source": "bleepingcomputer.com",
@@ -2360,16 +2400,6 @@
     "kind": "media"
   },
   {
-    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "source": "techcrunch.com",
-    "ts": 1798049530,
-    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "article_id": "1cc0345fc45a9f5e190f",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
     "title": "The year AI broke our faith in the written world",
     "source": "theverge.com",
@@ -2456,16 +2486,6 @@
     "ts": 1798044415,
     "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In…",
     "article_id": "6a6763d36c90f7bdcfb7",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "source": "techcrunch.com",
-    "ts": 1798044209,
-    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "article_id": "97f29dd5695c59fe0b20",
     "lang": "en",
     "kind": "media"
   },
@@ -2860,16 +2880,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-    "source": "bleepingcomputer.com",
-    "ts": 1797974712,
-    "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several…",
-    "article_id": "f3f81b378d71d086fc07",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
     "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
     "source": "arstechnica.com",
@@ -2928,16 +2938,6 @@
     "article_id": "485b3725f878d0a2ea3e",
     "lang": "en",
     "kind": "official"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-    "title": "German police investigate teen behind AI-built Prime Market drug platform",
-    "source": "bleepingcomputer.com",
-    "ts": 1797965458,
-    "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-    "article_id": "93602a7abf7a5d91c946",
-    "lang": "en",
-    "kind": "media"
   },
   {
     "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",

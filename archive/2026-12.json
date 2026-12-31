@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "source": "bleepingcomputer.com",
+    "ts": 1798733651,
+    "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini…",
+    "article_id": "58c9aaacdb16caa325b2",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+    "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+    "source": "techcrunch.com",
+    "ts": 1798733400,
+    "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+    "article_id": "789ba53d43d9107d8a31",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+    "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+    "source": "techcrunch.com",
+    "ts": 1798732800,
+    "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as…",
+    "article_id": "0574c65b252db219f11b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "source": "bleepingcomputer.com",
+    "ts": 1798732187,
+    "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+    "article_id": "58bff2b7022783af726e",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
     "title": "Zoho confirms data breach after hackers compromise employee accounts",
     "source": "bleepingcomputer.com",
