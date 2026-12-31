@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://aitnews.com/2027/01/01/%d8%b1%d9%8a%d9%81%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d8%a3%d9%88%d8%b2%d8%a7%d9%86/",
+    "title": "«ريفر» تتيح نموذجًا بـ2.66 تريليون معامل طوّره أربعة أشخاص في نحو شهرين",
+    "source": "aitnews.com",
+    "ts": 1798753550,
+    "summary": "قالت «ريفر» إن نموذجها يفعّل نحو 2% من معاملاته لكل رمز ويستوعب مليون رمز في سياق واحد. ويبلغ حجم ملفات النسخة المتاحة للتنزيل 5.32 تيرابايت.…",
+    "article_id": "509332301c9e1a50694b",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2027/01/01/%d8%b3%d8%aa%d8%a7%d8%b1-%d9%83%d9%84%d8%a7%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9/",
+    "title": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
+    "source": "aitnews.com",
+    "ts": 1798752615,
+    "summary": "تُلزم واشنطن «ستار كلاود» بتشغيل أول قمر بحلول نهاية 2033، وتمنحها حتى نهاية 2040 لاستكمال شبكة حوسبة تعتمد على وصلات ضوئية بين الأقمار. نُشر المقال…",
+    "article_id": "a1a4f1e619aedb537930",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2027/01/01/%d9%81%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9/",
+    "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
+    "source": "aitnews.com",
+    "ts": 1798751729,
+    "summary": "استدعت فرجينيا عناصر من الحرس الوطني وأجازت إنفاق ما يصل إلى 12 مليون دولار للاستجابة لهجمات طالت أنظمة المساعدات ومورّدًا لخدمات التراخيص. نُشر المقال فرجينيا…",
+    "article_id": "1bc655992e20a6499379",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
     "url": "https://aitnews.com/2027/01/01/%d8%ae%d9%84%d9%84-%d9%83%d9%88%d8%af%d9%83%d8%b3-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d9%81%d8%b1%d8%a9/",
     "title": "خلل في «كودكس» أرسل تعديلات برمجية إلى OpenAI رغم تعطيل التحليلات",
     "source": "aitnews.com",
@@ -171,7 +201,7 @@
   },
   {
     "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-    "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
     "source": "techcrunch.com",
     "ts": 1798733400,
     "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
@@ -2310,16 +2340,6 @@
     "kind": "media"
   },
   {
-    "url": "https://aitnews.com/2026/12/24/%d8%a7%d8%b3%d8%aa%d8%a6%d9%86%d8%a7%d9%81-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%aa%d8%b9%d8%b7%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9/",
-    "title": "OpenAI تؤكد أن موظفًا عطّل الرقابة عمدًا وتقرّر استئناف اختبار نموذجها",
-    "source": "aitnews.com",
-    "ts": 1798123075,
-    "summary": "رصد نظام المراقبة تعطيل المراجعة التلقائية ولم يُحِل الواقعة إلى البشر. وفي نتائج تحقيقها، راجعت OpenAI تفسيرها لسلوك الوكيل الذي قاد الفريق. نُشر المقال OpenAI…",
-    "article_id": "e4c1eb58dc5891c27915",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
     "source": "bleepingcomputer.com",
@@ -2347,16 +2367,6 @@
     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the…",
     "article_id": "82d3a79dd2bc06d71683",
     "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/24/%d9%87%d9%88%d9%84%d9%86%d8%af%d8%a7-%d8%ad%d8%b8%d8%b1-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%8a%d8%aa%d8%a7/",
-    "title": "محكمة هولندية تحظر بيع نظارات ميتا الذكية بسبب مخاطر التصوير الخفي",
-    "source": "aitnews.com",
-    "ts": 1798117376,
-    "summary": "رأت محكمة أمستردام أن ضوء التسجيل في نظارات ميتا لا يكفي لتنبيه المارّة، وقيّدت استخدام تسجيلاتهم في تدريب الذكاء الاصطناعي. وتعتزم الشركة الاستئناف. نُشر المقال…",
-    "article_id": "3b603694dad92f02b88d",
-    "lang": "ar",
     "kind": "media"
   },
   {
@@ -2807,16 +2817,6 @@
     "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older…",
     "article_id": "a47d002bb0a2e7606791",
     "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/23/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%86-%d8%a7%d9%84%d9%86%d8%a7%d8%af%d8%b1%d8%a9/",
-    "title": "الصين تدرس حظر تصدير المعادن النادرة في نزاع الرقاقات مع واشنطن",
-    "source": "aitnews.com",
-    "ts": 1798031594,
-    "summary": "قد تخضع آلات تصنيع الرقاقات لضوابط التصدير الصينية حتى لو صُنعت في بلد آخر. ويتوقف ذلك على خيار تدرسه بكين بشأن منشأ المعادن النادرة في…",
-    "article_id": "c393da093eedddc8295f",
-    "lang": "ar",
     "kind": "media"
   },
   {
