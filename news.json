@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+    "title": "The best cars Ars Technica drove in 2026",
+    "source": "arstechnica.com",
+    "ts": 1798718403,
+    "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+    "article_id": "2d49ece9193f64c555aa",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
     "title": "New Vim flaw allows Linux, macOS command execution when opening files",
     "source": "bleepingcomputer.com",
@@ -830,6 +840,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+    "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+    "source": "theverge.com",
+    "ts": 1798505727,
+    "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's…",
+    "article_id": "3f1565351946c671a127",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
     "title": "Japan suspends some online services after My Number Portal breach",
     "source": "bleepingcomputer.com",
@@ -1106,6 +1126,16 @@
     "ts": 1798472722,
     "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
     "article_id": "253a7835f2b990457fa3",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "title": "2026’s biggest power play",
+    "source": "theverge.com",
+    "ts": 1798472487,
+    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that…",
+    "article_id": "f1ae40b8f953705dd003",
     "lang": "en",
     "kind": "media"
   },
@@ -2760,16 +2790,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-    "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-    "source": "theverge.com",
-    "ts": 1797984578,
-    "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it…",
-    "article_id": "61143574474330525ec6",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://openai.com/index/animating-worlds",
     "title": "Animating worlds",
     "source": "openai.com",
@@ -2788,16 +2808,6 @@
     "article_id": "4fab33da78714cc20d4d",
     "lang": "en",
     "kind": "official"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-    "source": "theverge.com",
-    "ts": 1797982085,
-    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used…",
-    "article_id": "b3ec849ea60b66db5588",
-    "lang": "en",
-    "kind": "media"
   },
   {
     "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
@@ -3106,16 +3116,6 @@
     "ts": 1797880278,
     "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
     "article_id": "3949b015f5d0fba34502",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-    "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-    "source": "arstechnica.com",
-    "ts": 1797880084,
-    "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-    "article_id": "ca91afae2c586c19c11d",
     "lang": "en",
     "kind": "media"
   },
