@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "title": "Vim flaw lets a crafted text file run commands when opened",
+    "source": "bleepingcomputer.com",
+    "ts": 1798704923,
+    "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open…",
+    "article_id": "16068588fa302a3db17c",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
     "title": "The EPA won’t pull the plug on its online archive just yet",
     "source": "theverge.com",
@@ -2968,16 +2978,6 @@
     "article_id": "1defb686200bc265d74e",
     "lang": "en",
     "kind": "official"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-    "source": "bleepingcomputer.com",
-    "ts": 1797953807,
-    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen…",
-    "article_id": "2b58a55869d5c2f8abc9",
-    "lang": "en",
-    "kind": "media"
   },
   {
     "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
