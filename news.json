@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "source": "bleepingcomputer.com",
+    "ts": 1798728330,
+    "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+    "article_id": "016367f8df8f297f514b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
     "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
     "source": "arstechnica.com",
@@ -2936,16 +2946,6 @@
     "ts": 1797960026,
     "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
     "article_id": "71c683c4ef2f7c32c37b",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-    "source": "bleepingcomputer.com",
-    "ts": 1797957128,
-    "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data,…",
-    "article_id": "bf5cae539fd59ecf62b2",
     "lang": "en",
     "kind": "media"
   },
