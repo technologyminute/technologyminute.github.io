@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+    "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+    "source": "arstechnica.com",
+    "ts": 1798830110,
+    "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+    "article_id": "d69c4eb4108d94bdc43b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
     "title": "Google raises Pixel 11 prices by up to $350",
     "source": "theverge.com",
@@ -3108,16 +3118,6 @@
     "article_id": "bcb138e2775990be6991",
     "lang": "en",
     "kind": "official"
-  },
-  {
-    "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-    "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-    "source": "arstechnica.com",
-    "ts": 1797911379,
-    "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
-    "article_id": "97c24acb71cf76f653f5",
-    "lang": "en",
-    "kind": "media"
   },
   {
     "url": "https://openai.com/index/opening-an-openai-office-in-canada",
