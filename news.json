@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+    "title": "Bacterial debris can reset cells' internal clocks",
+    "source": "arstechnica.com",
+    "ts": 1798822862,
+    "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+    "article_id": "4f8e4f7bf4bd086e6e53",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+    "title": "SPACs are back, and robot makers are lining up to use them",
+    "source": "techcrunch.com",
+    "ts": 1798822800,
+    "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+    "article_id": "a9f1d83cf9360d798693",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "source": "theverge.com",
+    "ts": 1798822607,
+    "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an…",
+    "article_id": "84992e71ae9fb1443ab5",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
     "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
     "source": "arstechnica.com",
@@ -2410,16 +2440,6 @@
     "kind": "media"
   },
   {
-    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-    "source": "techcrunch.com",
-    "ts": 1798124400,
-    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-    "article_id": "ffc4db7543a2a95299df",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
     "source": "bleepingcomputer.com",
@@ -2810,16 +2830,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "title": "Claude is refusing to do a ton of math now",
-    "source": "theverge.com",
-    "ts": 1798039808,
-    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly…",
-    "article_id": "51a741208226a7658724",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
     "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
     "source": "bleepingcomputer.com",
@@ -3118,16 +3128,6 @@
     "article_id": "f0d10c2831494cc6f6ac",
     "lang": "en",
     "kind": "official"
-  },
-  {
-    "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-    "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-    "source": "arstechnica.com",
-    "ts": 1797891116,
-    "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-    "article_id": "cf29934cb3b2b59739ea",
-    "lang": "en",
-    "kind": "media"
   },
   {
     "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
