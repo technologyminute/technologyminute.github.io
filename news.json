@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+    "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+    "source": "arstechnica.com",
+    "ts": 1798820475,
+    "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+    "article_id": "8631616d2d3d0e846131",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://aitnews.com/2027/01/01/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1-%d9%85%d9%81%d8%a7%d8%aa%d9%8a%d8%ad-%d8%a7%d9%84%d9%88%d8%b5%d9%88%d9%84/",
     "title": "اختراق «زابير» يعرّض مفاتيح الوصول للخطر حتى بعد حذف المهام",
     "source": "aitnews.com",
@@ -3116,16 +3126,6 @@
     "ts": 1797891116,
     "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
     "article_id": "cf29934cb3b2b59739ea",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-    "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-    "source": "arstechnica.com",
-    "ts": 1797889478,
-    "summary": "Developers are turning free data export into shareable cards.",
-    "article_id": "3ecd191bae41a4bdba1d",
     "lang": "en",
     "kind": "media"
   },
