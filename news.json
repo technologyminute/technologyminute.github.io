@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "source": "bleepingcomputer.com",
+    "ts": 1798810299,
+    "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session…",
+    "article_id": "96c37ed15d188963116b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+    "title": "What to expect at CES 2027",
+    "source": "theverge.com",
+    "ts": 1798809937,
+    "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to…",
+    "article_id": "bd284e6c4ff1b3346e99",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+    "title": "Strange prehistoric squid was the chunkiest of its kind",
+    "source": "arstechnica.com",
+    "ts": 1798808400,
+    "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+    "article_id": "64cff4f5d0de3b2e0b74",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
     "source": "arstechnica.com",
@@ -2490,6 +2520,16 @@
     "kind": "media"
   },
   {
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "title": "Meet the new tech laws of 2027",
+    "source": "theverge.com",
+    "ts": 1798064343,
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy…",
+    "article_id": "739a2bee42024203329b",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
     "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
     "source": "theverge.com",
@@ -2830,26 +2870,6 @@
     "kind": "media"
   },
   {
-    "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-    "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-    "source": "theverge.com",
-    "ts": 1798031428,
-    "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla…",
-    "article_id": "a1864552dfcfb50c076d",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-    "title": "No human in the loop",
-    "source": "theverge.com",
-    "ts": 1798027352,
-    "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are…",
-    "article_id": "6b157c7757c3d78cfa8c",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
     "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
     "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
     "source": "arstechnica.com",
@@ -2886,16 +2906,6 @@
     "ts": 1798018457,
     "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
     "article_id": "3380de9b3fc1eca463c9",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-    "source": "bleepingcomputer.com",
-    "ts": 1798014649,
-    "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of…",
-    "article_id": "4dd3bd62ddb05d2790b4",
     "lang": "en",
     "kind": "media"
   },
@@ -3116,16 +3126,6 @@
     "ts": 1797888665,
     "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
     "article_id": "94e30b55b412fe5a14e5",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-    "title": "When AI can outthink us, what still makes humans special?",
-    "source": "arstechnica.com",
-    "ts": 1797887283,
-    "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-    "article_id": "32295bde6758c43119c9",
     "lang": "en",
     "kind": "media"
   },
