@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+    "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+    "source": "bleepingcomputer.com",
+    "ts": 1798905884,
+    "summary": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials…",
+    "article_id": "1fb3509333180367f02c",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2027/01/02/%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%85-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%a8%d8%ad%d8%b1%d9%8a%d9%86-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa/",
+    "title": "البحرين تنقل الدراسة والامتحانات إلى الإنترنت والكويت تعتمد التعلّم عن بُعد في مدارس محدّدة",
+    "source": "aitnews.com",
+    "ts": 1798904883,
+    "summary": "تنتقل جميع المدارس ومؤسسات التعليم العالي في البحرين إلى المنصات الإلكترونية بدءًا من الاثنين. وفي الكويت، يشمل القرار مدارس محددة لثلاثة أيام، مع تأجيل عدد…",
+    "article_id": "3d3d677f873594f2fcc7",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2027/01/02/%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%82%d9%88%d8%a7%d9%84%d8%a8/",
+    "title": "وكلاء ذكاء اصطناعي ينشرون قوالب اختبار لمستخدمي Nuclei دون موافقة بشرية",
+    "source": "aitnews.com",
+    "ts": 1798904836,
+    "summary": "ظلّ إصدار القوالب متاحًا للتنزيل 88 دقيقة. وتوصي الشركة جميع مستخدمي أداة الفحص الأمني بتحديثها بعد انكشاف مفتاح التوقيع، حتى مَن لم يشغّلوا القوالب المتأثرة.…",
+    "article_id": "0fd44e1a65ed70eb1152",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2027/01/02/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a3%d9%84%d8%a8%d9%8a-%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%a8%d9%8a%d8%aa%d9%83%d9%88%d9%8a%d9%86/",
+    "title": "«ألبي» تؤكّد سرقة بيتكوين من بعض المحافظ السحابية بعد اختراق أنظمتها",
+    "source": "aitnews.com",
+    "ts": 1798904798,
+    "summary": "أوقفت «ألبي» خدماتها، وأوصت مَن يشغّلون محفظة Alby Hub على أجهزتهم ويربطونها بحساب الشركة بإيقافها مؤقتًا. ولم تعلن عدد المتضررين أو قيمة الخسائر. نُشر المقال…",
+    "article_id": "cdf6a488379370401b0b",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
     "title": "The biggest cybersecurity and cyberattack stories of 2026",
     "source": "bleepingcomputer.com",
@@ -2000,36 +2040,6 @@
     "kind": "media"
   },
   {
-    "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
-    "title": "الصين تبدأ مراجعة مشروع قانون شامل للذكاء الاصطناعي",
-    "source": "aitnews.com",
-    "ts": 1798467854,
-    "summary": "يقترح المشروع الصيني، في 81 مادة، تصنيف أنظمة الذكاء الاصطناعي وإخضاعها لرقابة متدرّجة، ويحدّد المسؤولية عن الإخلال بواجبات السلامة. نُشر المقال الصين تبدأ مراجعة مشروع…",
-    "article_id": "020840dbe0705c2ba0de",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/28/%d8%b9%d9%88%d8%af%d8%a9-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82/",
-    "title": "«بلاك بورد» تعود لمعظم المؤسسات.. وخدمتها السحابية تعمل في السعودية",
-    "source": "aitnews.com",
-    "ts": 1798467828,
-    "summary": "أظهرت لوحة «بلاك بورد» عودة خدمتها السحابية المخصّصة للسعودية، مع استمرار تعطل بعض الخدمات المساندة. وأكدت جامعة فاروس بالإسكندرية عودة المنصّة بالكامل لديها. نُشر المقال…",
-    "article_id": "12ee6352458db2900cc1",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/28/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%a8%d8%b4%d8%a3%d9%86-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86/",
-    "title": "ترامب يتراجع عن توقيع مشروع تقييد صادرات الرقاقات إلى الصين.. وبكين تلوّح بالرد",
-    "source": "aitnews.com",
-    "ts": 1798466732,
-    "summary": "أمام ترامب حتى نهاية الأول من يناير بتوقيت واشنطن لتوقيع المشروع أو نقضه. وإذا انقضت المهلة من دون أيٍّ منهما، يُتوقّع أن يسري شرط الترخيص…",
-    "article_id": "92579a8c69b6065c0ae2",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
     "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
     "title": "Energy storage had a big 2026. Its future looks even brighter.",
     "source": "techcrunch.com",
@@ -2936,16 +2946,6 @@
     "ts": 1798027248,
     "summary": "Wait, were there games released this year that weren't GTA VI ?",
     "article_id": "a08bb94bc525a0a4effa",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-    "title": "Financial services giant Voya discloses data breach affecting advisors",
-    "source": "bleepingcomputer.com",
-    "ts": 1798022405,
-    "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial…",
-    "article_id": "0abda17ccc7f50053c94",
     "lang": "en",
     "kind": "media"
   },

@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+    "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+    "source": "bleepingcomputer.com",
+    "ts": 1798905884,
+    "summary": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials…",
+    "article_id": "1fb3509333180367f02c",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2027/01/02/%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%85-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%a8%d8%ad%d8%b1%d9%8a%d9%86-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa/",
+    "title": "البحرين تنقل الدراسة والامتحانات إلى الإنترنت والكويت تعتمد التعلّم عن بُعد في مدارس محدّدة",
+    "source": "aitnews.com",
+    "ts": 1798904883,
+    "summary": "تنتقل جميع المدارس ومؤسسات التعليم العالي في البحرين إلى المنصات الإلكترونية بدءًا من الاثنين. وفي الكويت، يشمل القرار مدارس محددة لثلاثة أيام، مع تأجيل عدد…",
+    "article_id": "3d3d677f873594f2fcc7",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2027/01/02/%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%82%d9%88%d8%a7%d9%84%d8%a8/",
+    "title": "وكلاء ذكاء اصطناعي ينشرون قوالب اختبار لمستخدمي Nuclei دون موافقة بشرية",
+    "source": "aitnews.com",
+    "ts": 1798904836,
+    "summary": "ظلّ إصدار القوالب متاحًا للتنزيل 88 دقيقة. وتوصي الشركة جميع مستخدمي أداة الفحص الأمني بتحديثها بعد انكشاف مفتاح التوقيع، حتى مَن لم يشغّلوا القوالب المتأثرة.…",
+    "article_id": "0fd44e1a65ed70eb1152",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2027/01/02/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a3%d9%84%d8%a8%d9%8a-%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%a8%d9%8a%d8%aa%d9%83%d9%88%d9%8a%d9%86/",
+    "title": "«ألبي» تؤكّد سرقة بيتكوين من بعض المحافظ السحابية بعد اختراق أنظمتها",
+    "source": "aitnews.com",
+    "ts": 1798904798,
+    "summary": "أوقفت «ألبي» خدماتها، وأوصت مَن يشغّلون محفظة Alby Hub على أجهزتهم ويربطونها بحساب الشركة بإيقافها مؤقتًا. ولم تعلن عدد المتضررين أو قيمة الخسائر. نُشر المقال…",
+    "article_id": "cdf6a488379370401b0b",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
     "title": "The biggest cybersecurity and cyberattack stories of 2026",
     "source": "bleepingcomputer.com",
