@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://aitnews.com/2027/01/02/%d8%aa%d8%b3%d9%84%d9%8a%d9%85%d8%a7%d8%aa-%d8%aa%d8%b3%d9%84%d8%a7-2026/",
+    "title": "تسلا تسجّل أعلى تسليمات سنوية في تاريخها بعد عامين من التراجع",
+    "source": "aitnews.com",
+    "ts": 1798902298,
+    "summary": "تجاوزت تسليمات تسلا نصف مليون سيارة في ربع واحد للمرة الأولى. وشكّل طرازا «موديل 3» و«موديل واي» 98.5% منها، فيما هبطت تسليمات بقية الطرز بنحو…",
+    "article_id": "cba9cb5c5ae72d5af199",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2027/01/02/%d9%86%d9%8a%d9%88-%d9%85%d9%83%d8%b3%d9%8a%d9%83%d9%88-%d8%aa%d8%b1%d8%a7%d8%ae%d9%8a%d8%b5-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa/",
+    "title": "نيو مكسيكو تعلّق الموافقات على مشروعات مراكز البيانات الكبيرة",
+    "source": "aitnews.com",
+    "ts": 1798902277,
+    "summary": "يشمل التعليق مراكز البيانات التي يتجاوز طلبها على الكهرباء وقت الذروة 20 ميجاواط. وتستمر أعمال بناء مجمّع «جوبيتر» لصالح أوراكل وOpenAI. نُشر المقال نيو مكسيكو…",
+    "article_id": "b6de4ca483a678ec2a1b",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://aitnews.com/2027/01/02/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%81%d9%88%d9%83%d8%b3%d9%8a%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a/",
+    "title": "«فوكسيت» تكشف عن اختراق 920 حسابًا للتوقيع الإلكتروني",
+    "source": "aitnews.com",
+    "ts": 1798902138,
+    "summary": "نحو 889 من الحسابات المخترقة تجريبية. وأبلغت 114 مؤسسة على الأقل عن استخدام بيانات دخولها دون إذن أو محاولة استخدامها، ولا تزال «فوكسيت» تحقّق في…",
+    "article_id": "dd1cc5475484729fa218",
+    "lang": "ar",
+    "kind": "media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+    "title": "What to expect at CES 2027",
+    "source": "theverge.com",
+    "ts": 1798901309,
+    "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to…",
+    "article_id": "bd284e6c4ff1b3346e99",
+    "lang": "en",
+    "kind": "media"
+  },
+  {
     "url": "https://aitnews.com/2027/01/02/%d8%ac%d9%8a%d9%81%d8%b1%d9%8a%d8%b2-%d9%88%d9%82%d9%81-%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
     "title": "جيفريز يدعو إلى وقف تطوير نماذج الذكاء الاصطناعي المتقدمة مؤقتًا",
     "source": "aitnews.com",
@@ -376,16 +416,6 @@
     "ts": 1798810299,
     "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session…",
     "article_id": "96c37ed15d188963116b",
-    "lang": "en",
-    "kind": "media"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-    "title": "What to expect at CES 2027",
-    "source": "theverge.com",
-    "ts": 1798809937,
-    "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to…",
-    "article_id": "bd284e6c4ff1b3346e99",
     "lang": "en",
     "kind": "media"
   },
@@ -2160,42 +2190,12 @@
     "kind": "media"
   },
   {
-    "url": "https://aitnews.com/2026/12/27/%d8%b9%d8%b7%d9%84-%d9%83%d9%84%d9%88%d8%af-%d9%81%d8%ad%d8%b5-%d8%a7%d9%84%d9%85%d9%84%d9%81%d8%a7%d8%aa/",
-    "title": "أنثروبيك تحذّر من احتمال فقدان ملفات أو تلفها بعد عطل في «كلود»",
-    "source": "aitnews.com",
-    "ts": 1798380138,
-    "summary": "دعت أنثروبيك إلى فحص ملفات جلسات «كلود» المستخدمة بين 14:40 و15:30 بتوقيت الإمارات يوم 27 ديسمبر، بما فيها الملفات التي حُفظت لاحقًا في الجلسات نفسها.…",
-    "article_id": "b9f7360dfa15817f854e",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/27/%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
-    "title": "انقطاع «بلاك بورد» يتجاوز 24 ساعة ويشمل خدمتها السحابية في السعودية",
-    "source": "aitnews.com",
-    "ts": 1798378692,
-    "summary": "أوقفت «بلاك بورد» منصّتها التعليمية عالميًا للتحقيق في حادث أمني. وأتاحت جامعة لوفان البلجيكية أرشيفًا مؤقتًا للمقرّرات والتسجيلات، وأبقت مواعيد الاختبارات والتسليم من دون تغيير.…",
-    "article_id": "8fb06eacafe2af898a07",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
     "url": "https://www.tech-wd.com/wd/2026/12/27/%d9%87%d8%a7%d8%aa%d9%81-huawei-nova-17-se-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%85%d8%b9%d8%a7%d9%84%d8%ac-kirin-%d9%82%d8%af%d9%8a%d9%85-%d9%88%d9%81%d8%b9%d9%91%d8%a7%d9%84-%d9%85%d8%b9-%d8%a8%d8%b7/",
     "title": "هاتف Huawei Nova 17 SE يأتي بمعالج Kirin قديم وفعّال مع بطارية ضخمة",
     "source": "tech-wd.com",
     "ts": 1798378619,
     "summary": "كشفت تسريبات جديدة أن هاتف Huawei Nova 17 SE سيعتمد على معالج Kirin 8020 الداعم لشبكات الجيل الخامس 5G، رغم أنه ليس الأخير من هواوي،…",
     "article_id": "53ea2dd9855f3ec5e1f2",
-    "lang": "ar",
-    "kind": "media"
-  },
-  {
-    "url": "https://aitnews.com/2026/12/27/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%88%d9%8a%d8%ac%d9%88-%d8%ad%d8%ac%d9%88%d8%b2%d8%a7%d8%aa-%d8%a7%d9%84%d9%81%d9%86%d8%a7%d8%af%d9%82/",
-    "title": "«ويجو» تحذّر من استغلال بيانات حجوزات الفنادق لطلب الدفع مجددًا",
-    "source": "aitnews.com",
-    "ts": 1798378433,
-    "summary": "اطّلع متسلّل على أسماء نزلاء الفنادق ومواعيد إقامتهم وآخر أربعة أرقام من بطاقات الائتمان، وفقًا لرسالة من «ويجو». وقالت الشركة إنها أصلحت الثغرة في نظام…",
-    "article_id": "5d2f4bec0615ae83ab87",
     "lang": "ar",
     "kind": "media"
   },
